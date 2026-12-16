@@ -29,26 +29,15 @@ const supabase = createClient(url, serviceKey, {
 const OWNER_EL = (process.env.OWNER_EL || "daniel").trim();
 const OWNER_ELLA = (process.env.OWNER_ELLA || "ELENA").trim();
 
-async function ensureSingleLegPress() {
-  const { data: source, error: sourceError } = await supabase
-    .from("exercises")
-    .select(
-      "force, level, mechanic, equipment, primary_muscles, secondary_muscles, category, image_start, image_end, video_url",
-    )
-    .eq("slug", "Leg_Press")
-    .single();
-  if (sourceError) throw sourceError;
-
-  const values = {
+// Ejercicios propios que no están en Free Exercise DB (o variantes de uno que sí).
+// `base` copia músculos/imágenes de un ejercicio del catálogo; `images` usa
+// ilustraciones servidas desde /public/exercises.
+const CUSTOM_EXERCISES = [
+  {
+    base: "Leg_Press",
     slug: "Single-Leg_Leg_Press",
     name: "Single-Leg Leg Press",
     name_es: "Prensa unilateral",
-    force: source.force,
-    level: source.level,
-    mechanic: source.mechanic,
-    equipment: source.equipment,
-    primary_muscles: source.primary_muscles,
-    secondary_muscles: source.secondary_muscles,
     instructions: [
       "Sit on the machine and place one foot in the center of the platform.",
       "Release the safety catches while keeping your back and hips supported.",
@@ -61,26 +50,106 @@ async function ensureSingleLegPress() {
       "Baja de forma controlada hasta una profundidad cómoda.",
       "Empuja con todo el pie sin bloquear la rodilla y repite con la otra pierna.",
     ],
-    category: source.category,
-    image_start: source.image_start,
-    image_end: source.image_end,
-    video_url: source.video_url,
     tips: "Usa bastante menos peso que en la prensa bilateral. Mantén la rodilla alineada con el pie y no levantes la cadera del respaldo.",
-    is_custom: false,
-    owner_id: null,
-  };
+  },
+  {
+    slug: "Towel_Hang",
+    name: "Towel Hang",
+    name_es: "Colgarse de toalla",
+    force: "static",
+    level: "intermediate",
+    mechanic: "isolation",
+    equipment: "other",
+    category: "strength",
+    primary_muscles: ["forearms"],
+    secondary_muscles: ["lats", "middle back"],
+    images: ["/exercises/towel-hang-1.svg", "/exercises/towel-hang-2.svg"],
+    instructions: [
+      "Loop one or two towels over a pull-up bar.",
+      "Grip one end in each hand, squeezing as if holding a gi collar.",
+      "Lift your feet and hang with shoulders engaged, not shrugged.",
+      "Hold for the target time and step down under control.",
+    ],
+    instructions_es: [
+      "Pasa una o dos toallas por encima de la barra de dominadas.",
+      "Agarra un extremo con cada mano, apretando como si cogieras el cuello del kimono.",
+      "Levanta los pies y cuélgate con los hombros activos, sin encogerlos.",
+      "Aguanta el tiempo marcado y baja controlando.",
+    ],
+    tips: "Sin toalla: cuélgate de la barra normal o con agarres gruesos. Si aguantas más de 45 s, súbete un poco y haz pull-ups parciales con la toalla.",
+  },
+  {
+    slug: "Copenhagen_Plank",
+    name: "Copenhagen Plank",
+    name_es: "Plancha Copenhague",
+    force: "static",
+    level: "intermediate",
+    mechanic: "isolation",
+    equipment: "body only",
+    category: "strength",
+    primary_muscles: ["adductors"],
+    secondary_muscles: ["abdominals"],
+    images: ["/exercises/copenhagen-plank-1.svg", "/exercises/copenhagen-plank-2.svg"],
+    instructions: [
+      "Lie on your side next to a bench, supported on your forearm.",
+      "Place the inside of your top leg on the bench (knee for the easy version, ankle for the hard one).",
+      "Lift your hips until your body forms a straight line; the bottom leg hangs free or lifts to the bench.",
+      "Hold, then switch sides.",
+    ],
+    instructions_es: [
+      "Túmbate de lado junto a un banco, apoyado en el antebrazo.",
+      "Apoya la cara interna de la pierna de arriba en el banco (rodilla = fácil, tobillo = difícil).",
+      "Sube la cadera hasta formar una línea recta; la pierna de abajo cuelga o sube hacia el banco.",
+      "Aguanta y cambia de lado.",
+    ],
+    tips: "Empieza con la rodilla apoyada. Protege la ingle y fortalece el aductor para cerrar la guardia.",
+  },
+];
 
-  const { data: existing, error: existingError } = await supabase
-    .from("exercises")
-    .select("id")
-    .eq("slug", values.slug)
-    .maybeSingle();
-  if (existingError) throw existingError;
+async function ensureCustomExercises() {
+  for (const def of CUSTOM_EXERCISES) {
+    let source = {};
+    if (def.base) {
+      const { data, error } = await supabase
+        .from("exercises")
+        .select(
+          "force, level, mechanic, equipment, primary_muscles, secondary_muscles, category, image_start, image_end, video_url",
+        )
+        .eq("slug", def.base)
+        .single();
+      if (error) throw error;
+      source = data;
+    }
+    const { base, images, ...rest } = def;
+    const values = {
+      force: null,
+      level: null,
+      mechanic: null,
+      equipment: null,
+      primary_muscles: [],
+      secondary_muscles: [],
+      category: "strength",
+      video_url: null,
+      ...source,
+      ...rest,
+      image_start: images?.[0] ?? source.image_start ?? null,
+      image_end: images?.[1] ?? source.image_end ?? null,
+      is_custom: false,
+      owner_id: null,
+    };
 
-  const { error } = existing
-    ? await supabase.from("exercises").update(values).eq("id", existing.id)
-    : await supabase.from("exercises").insert({ id: randomUUID(), ...values });
-  if (error) throw error;
+    const { data: existing, error: existingError } = await supabase
+      .from("exercises")
+      .select("id")
+      .eq("slug", values.slug)
+      .maybeSingle();
+    if (existingError) throw existingError;
+
+    const { error } = existing
+      ? await supabase.from("exercises").update(values).eq("id", existing.id)
+      : await supabase.from("exercises").insert({ id: randomUUID(), ...values });
+    if (error) throw error;
+  }
 }
 
 // Día de cardio compartido (catálogo cardio; sin series/reps, duración en notes).
@@ -99,56 +168,58 @@ const ROUTINES = [
   {
     username: OWNER_EL,
     name: "Entreno · Él",
-    description: "Fuerza e hipertrofia compatibles con BJJ/MMA. Cuatro días coordinados con Elena, con énfasis en espalda y pierna.",
+    description: "Fuerza para BJJ: 3 días mixtos (+1 opcional) compatibles con 3 sesiones de tatami. Cadena posterior, agarre, aductor y gemelo. Ejercicios principales compartidos con Elena.",
     days: [
       {
-        name: "Día 1 — Tirón y bíceps",
-        focus: "5 ejercicios compartidos · extra de antebrazo para Daniel",
+        name: "Día 1 — Tirón y bisagra",
+        focus: "Cadena posterior y agarre · jalón y remo compartidos con Elena",
         exercises: [
+          ["Romanian_Deadlift", 3, 6, 8, "Cadera atrás, espalda neutra, barra pegada a las piernas. Para el puente y la postura en guardia. Evítalo pesado el día antes de BJJ duro."],
           ["Wide-Grip_Lat_Pulldown", 4, 6, 10, ""],
-          ["Leverage_Iso_Row", 4, 8, 12, "Misma máquina que Elena; ajustad asiento y carga para cada uno."],
-          ["Reverse_Machine_Flyes", 3, 12, 20, "Peck deck al revés: deltoide posterior. Misma máquina que pecho, ejecución distinta."],
+          ["Leverage_Iso_Row", 3, 8, 12, "Misma máquina que Elena; ajustad asiento y carga para cada uno."],
           ["Barbell_Curl", 3, 8, 12, ""],
-          ["Hammer_Curls", 2, 10, 12, ""],
-          ["Reverse_Cable_Curl", 2, 10, 15, "Agarre prono. Controla la bajada; énfasis en braquiorradial y antebrazo."],
+          ["Farmers_Walk", 3, null, null, "30-40 m por serie con mancuernas o kettlebells pesadas. Erguido, hombros abajo, aprieta fuerte."],
+          ["Standing_Calf_Raises", 3, 10, 15, "Pausa 1 s abajo en estiramiento y 1 s arriba."],
         ],
       },
       {
-        name: "Día 2 — Pierna A",
-        focus: "5 ejercicios compartidos · hip thrust incluido",
+        name: "Día 2 — Pierna y core",
+        focus: "Pierna, aductor para la guardia y core anti-rotación",
         exercises: [
-          ["Leg_Press", 4, 8, 12, ""],
-          ["Barbell_Hip_Thrust", 3, 8, 12, "Pausa un segundo arriba. Si el banco no es cómodo, pide al monitor que te coloque la barra."],
+          ["Leg_Press", 4, 6, 10, ""],
+          ["Barbell_Hip_Thrust", 3, 8, 12, "Pausa un segundo arriba."],
           ["Lying_Leg_Curls", 3, 10, 12, ""],
-          ["Leg_Extensions", 3, 12, 15, ""],
-          ["Standing_Calf_Raises", 3, 12, 20, ""],
+          ["Thigh_Adductor", 3, 12, 15, "Guardia cerrada y triángulos. Controla la apertura."],
+          ["Seated_Calf_Raise", 3, 12, 20, "Sóleo. Rango completo, sin rebotes."],
           ["Pallof_Press", 3, null, null, "30-45 s por lado. Core anti-rotación."],
         ],
       },
       {
-        name: "Día 3 — Empuje",
-        focus: "5 ejercicios compartidos · extra de pecho y core para Daniel",
+        name: "Día 3 — Empuje y espalda",
+        focus: "Pecho, hombro, dominadas y agarre de kimono",
         exercises: [
           ["Leverage_Incline_Chest_Press", 4, 6, 10, "Ajusta el asiento para que las asas queden a la altura del pecho superior. No eleves los hombros."],
+          ["Pullups", 3, 5, 10, "Si no llegas a 5, usa goma o la máquina asistida. Si pasas de 10, añade lastre."],
           ["Leverage_Shoulder_Press", 3, 8, 12, ""],
-          ["Butterfly", 3, 10, 15, ""],
-          ["Side_Lateral_Raise", 3, 12, 20, ""],
-          ["Triceps_Pushdown", 2, 12, 15, ""],
-          ["Parallel_Bar_Dip", 3, 8, 12, ""],
+          ["Seated_Cable_Rows", 3, 8, 12, ""],
+          ["Side_Lateral_Raise", 3, 12, 20, "En máquina o polea si está disponible; no encojas los hombros."],
           ["Hanging_Leg_Raise", 3, 10, 15, ""],
+          ["Towel_Hang", 2, null, null, "30-45 s. Toalla propia en la barra de dominadas; sin toalla, cuélgate de la barra."],
         ],
       },
       {
-        name: "Día 4 — Espalda y pierna B",
-        focus: "Espalda y pierna · segundo estímulo de hombro y muñeca",
+        name: "Día 4 — Opcional · Accesorios",
+        focus: "Solo semanas de 4 días · unilateral, brazos, gemelo y prevención",
         exercises: [
-          ["Seated_Cable_Rows", 3, 8, 12, ""],
-          ["Close-Grip_Front_Lat_Pulldown", 3, 10, 12, "Agarre distinto al día principal."],
           ["Single-Leg_Leg_Press", 3, 10, 12, "Por pierna. Empieza con bastante menos peso que en la prensa normal y no levantes la cadera del respaldo."],
-          ["Seated_Leg_Curl", 3, 10, 15, "Segundo estímulo semanal de isquios en máquina."],
-          ["Palms-Up_Barbell_Wrist_Curl_Over_A_Bench", 2, 12, 20, "Flexores de muñeca."],
-          ["Palms-Down_Wrist_Curl_Over_A_Bench", 2, 12, 20, "Extensores de muñeca. Usa poco peso."],
-          ["Side_Lateral_Raise", 3, 12, 20, "Segundo estímulo semanal de deltoide lateral. Hazlas en máquina o polea si está disponible; no encojas los hombros."],
+          ["Seated_Leg_Curl", 3, 10, 15, ""],
+          ["Butterfly", 3, 10, 15, ""],
+          ["Parallel_Bar_Dip", 3, 8, 12, ""],
+          ["Hammer_Curls", 2, 10, 12, ""],
+          ["Reverse_Cable_Curl", 2, 10, 15, "Agarre prono. Antebrazo y braquiorradial."],
+          ["Standing_Calf_Raises", 3, 10, 15, "Tercer estímulo semanal de gemelo."],
+          ["Copenhagen_Plank", 2, null, null, "20-30 s por lado. Empieza con la rodilla en el banco."],
+          ["Isometric_Neck_Exercise_-_Front_And_Back", 2, null, null, "Opcional. 15-20 s por dirección empujando con la mano, sin mover la cabeza."],
         ],
       },
       CARDIO_DAY,
@@ -214,7 +285,7 @@ const ROUTINES = [
   },
 ];
 
-await ensureSingleLegPress();
+await ensureCustomExercises();
 
 for (const routine of ROUTINES) {
   console.log(`\n── ${routine.name} (@${routine.username}) ──`);
