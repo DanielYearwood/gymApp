@@ -87,8 +87,8 @@ function Chip({
       onClick={onClick}
       className={
         selected
-          ? "inline-flex min-h-10 shrink-0 items-center border border-ink bg-inverse px-3 text-xs font-semibold text-[var(--inverse-text)] transition active:translate-y-px"
-          : "inline-flex min-h-10 shrink-0 items-center border border-border bg-bg-0 px-3 text-xs font-medium text-ink-mute transition hover:border-ink hover:text-ink active:translate-y-px"
+          ? "inline-flex min-h-10 shrink-0 items-center border border-border bg-inverse px-3 text-xs font-semibold text-[var(--inverse-text)] transition active:translate-y-px"
+          : "inline-flex min-h-10 shrink-0 items-center border border-border bg-bg-0 px-3 text-xs font-medium text-ink-mute transition hover:border-border hover:text-ink active:translate-y-px"
       }
     >
       {children}

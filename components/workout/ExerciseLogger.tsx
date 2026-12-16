@@ -13,9 +13,9 @@ export type SetRow = {
 };
 
 const inp =
-  "min-h-10 w-full border border-border bg-bg-0 px-1 py-1.5 text-center font-mono text-[14px] tabular-nums text-ink outline-none focus:border-signal focus:shadow-focusring";
+  "min-h-10 w-full border border-border bg-bg-0 px-1 py-1.5 text-center text-[14px] tabular-nums text-ink outline-none focus:border-signal focus:shadow-focusring";
 const head =
-  "text-center font-mono text-[10px] uppercase tracking-[0.08em] text-ink-faint";
+  "text-center text-xs text-ink-faint";
 const grid = "grid grid-cols-[24px_1fr_1fr_1fr_34px] items-center gap-2";
 
 export function ExerciseLogger({
@@ -48,18 +48,18 @@ export function ExerciseLogger({
     <div className="mb-3 flex items-center gap-3">
       <Link
         href={ex.slug ? exerciseDetailHref(ex.slug, returnTo) : "#"}
-        className="h-14 w-14 shrink-0 overflow-hidden border border-ink/20 bg-surface-3"
+        className="h-14 w-14 shrink-0 overflow-hidden rounded-lg border border-border bg-surface-3"
       >
         {ex.image_start && (
           <img src={ex.image_start} alt="" className="h-full w-full object-cover" />
         )}
       </Link>
       <div className="min-w-0">
-        <div className="line-clamp-2 font-display text-lg font-extrabold leading-[1.05] tracking-[-0.04em] text-ink">
+        <div className="line-clamp-2 text-lg font-semibold leading-[1.05] tracking-[-0.025em] text-ink">
           {name}
         </div>
         {(target || isCardio) && (
-          <div className="font-mono text-[10px] uppercase tracking-[0.1em] text-ink-mute">
+          <div className="text-xs text-ink-mute">
             {isCardio ? "Cardio · duración" : target}
           </div>
         )}
@@ -76,7 +76,7 @@ export function ExerciseLogger({
       done: false,
     };
     return (
-      <section className="border border-ink bg-surface p-4 shadow-card">
+      <section className="rounded-xl border border-border bg-surface p-4 shadow-card">
         {Header}
         {ex.notes && <p className="mb-3 text-xs text-ink-mute">{ex.notes}</p>}
         <div className="flex items-center gap-3">
@@ -86,19 +86,17 @@ export function ExerciseLogger({
             onChange={(e) => onChange([{ ...row, minutes: e.target.value }])}
             placeholder="—"
             aria-label="Minutos"
-            className="min-h-11 w-20 border border-border bg-bg-0 px-2 py-2 text-center font-mono text-base tabular-nums text-ink outline-none focus:border-signal focus:shadow-focusring"
+            className="min-h-11 w-20 rounded-lg border border-border bg-bg-0 px-2 py-2 text-center text-base tabular-nums text-ink outline-none focus:border-signal focus:shadow-focusring"
           />
-          <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink-mute">
+          <span className="text-[13px] text-ink-mute">
             minutos
           </span>
           <button
             onClick={() => onChange([{ ...row, done: !row.done }])}
             aria-label="Marcar hecho"
-            className={`ml-auto flex h-11 w-11 items-center justify-center border font-mono text-sm transition ${
-              row.done
-                ? "border-ink bg-accent text-accent-ink"
-                : "border-border bg-bg-0 text-ink-mute hover:border-ink hover:text-ink"
-            }`}
+            className={`rounded-lg ml-auto flex h-11 w-11 items-center justify-center border text-sm transition ${
+ row.done ? "border-border bg-accent text-accent-ink" : "border-border bg-bg-0 text-ink-mute hover:border-border hover:text-ink"
+ }`}
           >
             ✓
           </button>
@@ -108,12 +106,12 @@ export function ExerciseLogger({
   }
 
   return (
-    <section className="border border-ink bg-surface p-4 shadow-card sm:p-5">
+    <section className="rounded-xl border border-border bg-surface p-4 shadow-card sm:p-5">
       {Header}
       {ex.notes && <p className="mb-3 text-xs text-ink-mute">{ex.notes}</p>}
 
       <div className={`${grid} mb-1 px-1`}>
-        <span className="text-center font-mono text-[10px] text-ink-faint">
+        <span className="text-center text-xs text-ink-faint">
           #
         </span>
         <span className={head}>Kg</span>
@@ -127,10 +125,10 @@ export function ExerciseLogger({
           <div
             key={i}
             className={`${grid} rounded-md p-1 transition ${
-              r.done ? "bg-accent-soft" : ""
-            }`}
+ r.done ? "bg-accent-soft" : ""
+ }`}
           >
-            <span className="text-center font-mono text-[13px] tabular-nums text-ink-faint">
+            <span className="text-center text-[13px] tabular-nums text-ink-faint">
               {i + 1}
             </span>
             <input
@@ -157,11 +155,9 @@ export function ExerciseLogger({
             <button
               onClick={() => update(i, { done: !r.done })}
               aria-label="Marcar serie hecha"
-              className={`flex h-10 w-10 items-center justify-center border font-mono text-sm transition ${
-                r.done
-                  ? "border-ink bg-accent text-accent-ink"
-                  : "border-border bg-bg-0 text-ink-mute hover:border-ink hover:text-ink"
-              }`}
+              className={`rounded-lg flex h-10 w-10 items-center justify-center border text-sm transition ${
+ r.done ? "border-border bg-accent text-accent-ink" : "border-border bg-bg-0 text-ink-mute hover:border-border hover:text-ink"
+ }`}
             >
               ✓
             </button>
@@ -177,14 +173,14 @@ export function ExerciseLogger({
               { weight: "", reps: "", rpe: "", minutes: "", done: false },
             ])
           }
-          className="min-h-10 font-mono text-[9px] font-semibold uppercase tracking-[0.1em] text-ink-mute transition hover:text-signal"
+          className="min-h-10 text-xs font-semibold text-ink-mute transition hover:text-signal"
         >
           + Serie
         </button>
         {rows.length > 1 && (
           <button
             onClick={() => onChange(rows.slice(0, -1))}
-            className="min-h-10 font-mono text-[9px] font-semibold uppercase tracking-[0.1em] text-ink-mute transition hover:text-danger"
+            className="min-h-10 text-xs font-semibold text-ink-mute transition hover:text-danger"
           >
             − Serie
           </button>

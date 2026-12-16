@@ -62,11 +62,11 @@ function EditorBody({ routine }: { routine: RoutineDetail }) {
   }
 
   const arrowCls =
-    "flex h-7 w-7 items-center justify-center rounded-sm border border-border bg-surface-2 font-mono text-sm text-ink-mute transition hover:text-ink disabled:opacity-30";
+    "flex h-7 w-7 items-center justify-center rounded-sm border border-border bg-surface-2 text-sm text-ink-mute transition hover:text-ink disabled:opacity-30";
 
   return (
     <div className="flex flex-col gap-8">
-      <div className="flex min-h-11 items-center justify-between border-b border-ink/20 pb-3">
+      <div className="flex min-h-11 items-center justify-between border-b border-border pb-3">
         <Link href="/routines" className="kicker-accent">
           ← Volver al plan
         </Link>
@@ -81,17 +81,17 @@ function EditorBody({ routine }: { routine: RoutineDetail }) {
                 window.alert("No se pudo borrar la rutina.");
               }
             }}
-            className="min-h-10 font-mono text-[9px] font-semibold uppercase tracking-[0.12em] text-ink-mute transition hover:text-danger"
+            className="min-h-10 text-xs font-semibold text-ink-mute transition hover:text-danger"
           >
             Borrar rutina
           </button>
         )}
       </div>
 
-      <div className="border-b border-ink pb-6">
+      <div className="border-b border-border pb-6">
         {routine.is_shared ? (
           <>
-            <p className="mb-4 inline-flex border-l-4 border-signal bg-signal-soft px-3 py-2 font-mono text-[9px] font-semibold uppercase tracking-[0.12em] text-signal">
+            <p className="mb-4 inline-flex border-l-4 border-signal bg-signal-soft px-3 py-2 text-xs font-semibold text-signal">
               Rutina compartida · solo lectura
             </p>
             <h1 className="page-title">

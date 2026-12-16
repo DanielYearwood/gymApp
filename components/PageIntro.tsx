@@ -6,7 +6,7 @@ export function PageIntro({
   description,
   action,
 }: {
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   count?: number | string;
   countLabel?: string;
@@ -14,29 +14,25 @@ export function PageIntro({
   action?: React.ReactNode;
 }) {
   return (
-    <header className="grid gap-5 border-b border-ink pb-6 sm:grid-cols-[1fr_auto] sm:items-end">
-      <div>
-        <p className="kicker-accent">{eyebrow}</p>
-        <h1 className="page-title mt-3">{title}</h1>
+    <header className="flex flex-wrap items-end justify-between gap-4 animate-subir">
+      <div className="min-w-0">
+        {eyebrow && <p className="kicker">{eyebrow}</p>}
+        <h1 className="page-title mt-0.5">{title}</h1>
         {description && (
-          <p className="mt-4 max-w-[48ch] text-sm leading-6 text-ink-mute">
+          <p className="mt-1.5 max-w-[52ch] text-[15px] leading-6 text-ink-mute">
             {description}
           </p>
         )}
       </div>
       {(count !== undefined || action) && (
-        <div className="flex items-end justify-between gap-6 sm:flex-col sm:items-end">
+        <div className="flex items-center gap-4">
           {count !== undefined && (
-            <div className="text-left sm:text-right">
-              <span className="font-display text-4xl font-black leading-none tracking-[-0.06em] text-ink">
+            <p className="text-[13px] text-ink-mute">
+              <span className="text-[17px] font-semibold tabular-nums text-ink">
                 {count}
               </span>
-              {countLabel && (
-                <span className="ml-2 font-mono text-[9px] font-semibold uppercase tracking-[0.12em] text-ink-mute">
-                  {countLabel}
-                </span>
-              )}
-            </div>
+              {countLabel && <span className="ml-1">{countLabel}</span>}
+            </p>
           )}
           {action}
         </div>

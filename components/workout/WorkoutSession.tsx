@@ -273,21 +273,21 @@ function SessionBody({ day }: { day: WorkoutDay }) {
 
   return (
     <div className="flex flex-col gap-7">
-      <div className="flex min-h-11 items-center justify-between border-b border-ink/20 pb-3">
+      <div className="flex min-h-11 items-center justify-between border-b border-border pb-3">
         <Link href="/routines" className="kicker-accent">
           ← Salir del modo sesión
         </Link>
-        <span className="border border-ink bg-inverse px-3 py-2 font-mono text-sm font-semibold tabular-nums text-[var(--inverse-text)]">
+        <span className="rounded-lg border border-border bg-inverse px-3 py-2 text-sm font-semibold tabular-nums text-[var(--inverse-text)]">
           {mm}:{ss}
         </span>
       </div>
 
-      <div className="border-b border-ink pb-6">
+      <div className="border-b border-border pb-6">
         <p className="kicker-accent">Sesión en curso · {day.routineName}</p>
-        <h1 className="mt-3 font-display text-[clamp(2.5rem,10vw,4.75rem)] font-black leading-[0.88] tracking-[-0.065em] text-ink">
+        <h1 className="mt-3 text-[28px] font-semibold leading-tight tracking-[-0.025em] text-ink">
           {day.name}
         </h1>
-        <p className="mt-5 border-l-4 border-signal pl-3 font-mono text-[9px] font-semibold uppercase leading-5 tracking-[0.12em] text-ink-mute">
+        <p className="mt-5 border-l-4 border-signal pl-3 text-xs font-semibold leading-5 text-ink-mute">
           Borrador automático · puedes salir y volver sin perder series
         </p>
       </div>
@@ -308,7 +308,7 @@ function SessionBody({ day }: { day: WorkoutDay }) {
         </div>
       )}
 
-      <div className="sticky bottom-[calc(12px+env(safe-area-inset-bottom))] z-20 border border-ink bg-inverse p-2 shadow-hero">
+      <div className="sticky bottom-[calc(12px+env(safe-area-inset-bottom))] z-20 rounded-xl border border-border bg-inverse p-2 shadow-card">
         <button
           onClick={onFinish}
           disabled={save.isPending}
@@ -319,14 +319,14 @@ function SessionBody({ day }: { day: WorkoutDay }) {
             : `Finalizar · ${totalWithData} ${totalWithData === 1 ? "serie" : "series"}`}
         </button>
         {totalDone > totalWithData && (
-          <p className="px-2 pb-1 pt-2 text-center font-mono text-[8px] uppercase tracking-[0.08em] text-[#b8beb9]">
+          <p className="px-2 pb-1 pt-2 text-center text-xs text-[#b8beb9]">
             Las filas vacías marcadas no se guardarán
           </p>
         )}
       </div>
       <button
         onClick={onDiscard}
-        className="mx-auto min-h-11 -mt-3 font-mono text-[9px] font-semibold uppercase tracking-[0.12em] text-ink-mute transition hover:text-danger"
+        className="mx-auto min-h-11 -mt-3 text-xs font-semibold text-ink-mute transition hover:text-danger"
       >
         Descartar entreno
       </button>

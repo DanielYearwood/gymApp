@@ -37,10 +37,10 @@ export default function LoginPage() {
     >
       <form
         onSubmit={onSubmit}
-        className="flex flex-col gap-5 border-t border-ink pt-6"
+        className="flex flex-col gap-5 border-t border-border pt-6"
       >
         <div>
-          <label className="mb-1.5 block font-mono text-[11px] uppercase tracking-kicker text-ink-mute">
+          <label className="mb-1.5 block text-[13px] text-ink-mute">
             Usuario
           </label>
           <input
@@ -55,7 +55,7 @@ export default function LoginPage() {
         </div>
         <div>
           <div className="mb-1.5 flex items-center justify-between gap-3">
-            <label className="font-mono text-[11px] uppercase tracking-kicker text-ink-mute">
+            <label className="text-[13px] text-ink-mute">
               Contraseña
             </label>
             <Link

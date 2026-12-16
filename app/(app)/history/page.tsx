@@ -20,11 +20,10 @@ export default function HistoryPage() {
   return (
     <div className="flex flex-col gap-8">
       <PageIntro
-        eyebrow="Archivo personal"
-        title="El diario."
+        title="Diario"
         count={data ? data.length : "—"}
         countLabel={data && data.length === 1 ? "sesión" : "sesiones"}
-        description="Cada entrenamiento queda aquí: consulta, corrige o elimina sus series."
+        description="Tus entrenamientos guardados. Toca uno para revisarlo o corregirlo."
       />
 
       {error && (
@@ -38,17 +37,17 @@ export default function HistoryPage() {
           ))}
         </div>
       ) : data && data.length > 0 ? (
-        <div className="flex flex-col border-t border-ink">
+        <div className="flex flex-col border-t border-border">
           {data.map((s, index) => (
             <div
               key={s.id}
-              className="grid grid-cols-[42px_1fr_auto] items-center gap-3 border-b border-ink/25 py-5"
+              className="grid grid-cols-[42px_1fr_auto] items-center gap-3 border-b border-border py-5"
             >
-              <span className="font-mono text-[10px] font-bold text-accent-press">
+              <span className="text-xs font-bold text-accent-press">
                 {String(index + 1).padStart(2, "0")}
               </span>
               <Link href={`/history/${s.id}`} className="min-w-0 flex-1">
-                <div className="truncate font-display text-xl font-extrabold tracking-[-0.04em] text-ink">
+                <div className="truncate text-xl font-semibold tracking-[-0.025em] text-ink">
                   {s.dayName ?? "Sesión"}
                 </div>
                 {s.routineName && (
@@ -56,7 +55,7 @@ export default function HistoryPage() {
                     {s.routineName}
                   </div>
                 )}
-                <div className="mt-2 font-mono text-[9px] font-semibold uppercase tracking-[0.12em] text-ink-mute">
+                <div className="mt-2 text-xs font-semibold text-ink-mute">
                   {fmt(s.performed_at)} · {s.setCount}{" "}
                   {s.setCount === 1 ? "serie" : "series"}
                   {s.duration_seconds
@@ -73,7 +72,7 @@ export default function HistoryPage() {
                     window.alert("No se pudo borrar la sesión.");
                   }
                 }}
-                className="min-h-11 shrink-0 border-l border-ink/20 pl-3 font-mono text-[9px] font-semibold uppercase tracking-[0.1em] text-ink-mute transition hover:text-danger"
+                className="min-h-11 shrink-0 border-l border-border pl-3 text-xs font-semibold text-ink-mute transition hover:text-danger"
               >
                 Borrar
               </button>

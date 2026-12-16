@@ -19,9 +19,9 @@ export function LogoutButton() {
     <button
       onClick={onClick}
       disabled={loading}
-      className="min-h-11 border-l border-ink/20 pl-4 font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-ink-mute transition hover:text-accent-press disabled:opacity-50"
+      className="panel min-h-12 w-full text-[15px] font-medium text-danger transition-colors hover:bg-danger-soft disabled:opacity-50"
     >
-      {loading ? "Saliendo" : "Salir"}
+      {loading ? "Cerrando sesión…" : "Cerrar sesión"}
     </button>
   );
 }

@@ -49,28 +49,28 @@ export default async function DashboardPage() {
 
   return (
     <div className="flex flex-col gap-10">
-      <div className="grid gap-5 border-b border-ink pb-6 sm:grid-cols-[1fr_auto] sm:items-end">
+      <div className="grid gap-5 border-b border-border pb-6 sm:grid-cols-[1fr_auto] sm:items-end">
         <div>
           <p className="kicker-accent">Cuaderno de entrenamiento</p>
           <h1 className="page-title mt-3">Hola,<br />{name}.</h1>
         </div>
-        <div className="w-fit border-l-4 border-signal pl-3 font-mono text-[10px] font-semibold uppercase leading-5 tracking-[0.12em] text-ink-mute">
+        <div className="w-fit border-l-4 border-signal pl-3 text-xs font-semibold leading-5 text-ink-mute">
           Próximo bloque<br />calculado por historial
         </div>
       </div>
 
       <Link
         href={trainHref}
-        className="group relative block overflow-hidden border border-ink bg-inverse p-6 text-[var(--inverse-text)] shadow-hero transition hover:-translate-y-0.5 active:translate-y-0 sm:p-8"
+        className="group relative block overflow-hidden rounded-xl border border-border bg-inverse p-6 text-[var(--inverse-text)] shadow-card transition hover:-translate-y-0.5 active:translate-y-0 sm:p-8"
       >
         <div className="pointer-events-none absolute inset-0 bg-[var(--grain)] bg-[length:28px_28px] opacity-20" />
         <div className="absolute right-0 top-0 h-16 w-16 bg-accent" aria-hidden />
         <div className="relative grid gap-7 sm:grid-cols-[1fr_auto] sm:items-end">
           <div>
-          <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.15em] text-[#aeb5b0]">
+          <p className="text-xs font-semibold text-[#aeb5b0]">
             Próxima sesión
           </p>
-          <h2 className="mt-3 max-w-[12ch] font-display text-[clamp(2rem,8vw,4.1rem)] font-black leading-[0.9] tracking-[-0.06em]">
+          <h2 className="mt-3 max-w-[12ch] text-[28px] font-semibold leading-tight tracking-[-0.025em]">
             {nextDay?.name ?? "Prepara tu plan"}
           </h2>
           <p className="mt-4 max-w-[36ch] text-sm leading-6 text-[#b9c0bc]">
@@ -79,7 +79,7 @@ export default async function DashboardPage() {
               : "Crea una rutina para empezar a registrar tu trabajo."}
           </p>
           </div>
-          <span className="inline-flex min-h-12 w-fit items-center gap-3 border border-accent bg-accent px-5 font-mono text-[11px] font-bold uppercase tracking-[0.08em] text-accent-ink transition group-hover:bg-white">
+          <span className="inline-flex min-h-12 w-fit items-center gap-3 rounded-lg border border-accent bg-accent px-5 text-[13px] font-bold text-accent-ink transition group-hover:bg-white">
             Abrir sesión <span className="text-base" aria-hidden>↗</span>
           </span>
         </div>
@@ -87,44 +87,44 @@ export default async function DashboardPage() {
 
       <Link
         href="/coach"
-        className="group grid gap-4 border border-ink bg-surface p-5 shadow-card transition hover:-translate-y-0.5 hover:bg-white sm:grid-cols-[auto_1fr_auto] sm:items-center"
+        className="group grid gap-4 rounded-xl border border-border bg-surface p-5 shadow-card transition hover:-translate-y-0.5 hover:bg-white sm:grid-cols-[auto_1fr_auto] sm:items-center"
       >
-        <span className="flex h-12 w-12 items-center justify-center bg-signal font-display text-xl font-black text-white">
+        <span className="flex h-12 w-12 items-center justify-center bg-signal text-xl font-semibold text-white">
           C
         </span>
         <div>
-          <p className="font-mono text-[9px] font-bold uppercase tracking-[0.14em] text-signal">
+          <p className="text-xs font-bold text-signal">
             Coach contextual
           </p>
-          <h2 className="mt-1 font-display text-xl font-black tracking-[-0.04em] text-ink">
+          <h2 className="mt-1 text-xl font-semibold tracking-[-0.025em] text-ink">
             Pregunta sobre tu rutina. Cambia solo lo que confirmes.
           </h2>
         </div>
-        <span className="font-mono text-xl text-ink transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-press">
+        <span className="text-xl text-ink transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-press">
           ↗
         </span>
       </Link>
 
       <div>
-        <div className="mb-4 flex items-baseline justify-between border-b border-ink/20 pb-3">
+        <div className="mb-4 flex items-baseline justify-between border-b border-border pb-3">
           <span className="rule-label">Índice</span>
-          <span className="font-mono text-[9px] uppercase tracking-[0.14em] text-ink-faint">Edición actual</span>
+          <span className="text-xs text-ink-faint">Edición actual</span>
         </div>
-        <div className="grid grid-cols-1 border-t border-ink sm:grid-cols-2">
+        <div className="grid grid-cols-1 border-t border-border sm:grid-cols-2">
           {sections.map((s) => (
             <Link
               key={s.href}
               href={s.href}
-              className="group grid min-h-[112px] grid-cols-[36px_1fr_auto] items-center gap-3 border-b border-ink/25 bg-transparent p-4 transition hover:bg-surface sm:odd:border-r"
+              className="group grid min-h-[112px] grid-cols-[36px_1fr_auto] items-center gap-3 border-b border-border bg-transparent p-4 transition hover:bg-surface sm:odd:border-r"
             >
-              <span className="self-start pt-1 font-mono text-[9px] font-semibold text-accent-press">{s.index}</span>
+              <span className="self-start pt-1 text-xs font-semibold text-accent-press">{s.index}</span>
               <div>
-                <div className="font-display text-lg font-extrabold tracking-[-0.04em] text-ink">
+                <div className="text-lg font-semibold tracking-[-0.025em] text-ink">
                   {s.title}
                 </div>
                 <div className="mt-1 text-sm text-ink-mute">{s.desc}</div>
               </div>
-              <span className="font-mono text-xl text-ink transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-press">
+              <span className="text-xl text-ink transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-press">
                 ↗
               </span>
             </Link>

@@ -35,11 +35,11 @@ export default function ForgotPasswordPage() {
   return (
     <AuthFrame eyebrow="Recuperar acceso" title={<>Cambia tu<br />contraseña.</>} description="Introduce tu usuario. Te enviaremos un enlace al correo asociado; nunca mostraremos esa dirección aquí.">
       {sent ? (
-        <section className="border border-ink bg-surface p-5 shadow-card">
+        <section className="rounded-xl border border-border bg-surface p-5 shadow-card">
           <div className="flex h-11 w-11 items-center justify-center bg-inverse text-xl text-accent">
             ✓
           </div>
-          <h2 className="mt-4 font-display text-xl font-bold text-ink">
+          <h2 className="mt-4 text-xl font-bold text-ink">
             Revisa tu correo
           </h2>
           <p className="mt-2 text-sm leading-6 text-ink-mute">
@@ -57,12 +57,12 @@ export default function ForgotPasswordPage() {
       ) : (
         <form
           onSubmit={onSubmit}
-          className="flex flex-col gap-4 border-t border-ink pt-6"
+          className="flex flex-col gap-4 border-t border-border pt-6"
         >
           <div>
             <label
               htmlFor="recovery-username"
-              className="mb-1.5 block font-mono text-[11px] uppercase tracking-kicker text-ink-mute"
+              className="mb-1.5 block text-[13px] text-ink-mute"
             >
               Usuario
             </label>

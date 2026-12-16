@@ -108,7 +108,7 @@ export default function UpdatePasswordPage() {
   if (status === "checking") {
     return (
       <main className="flex min-h-[100dvh] items-center justify-center bg-inverse p-6">
-        <p role="status" className="border-l-4 border-accent pl-4 font-mono text-sm text-[var(--inverse-text)]">Validando el enlace…</p>
+        <p role="status" className="border-l-4 border-accent pl-4 text-sm text-[var(--inverse-text)]">Validando el enlace…</p>
       </main>
     );
   }
@@ -132,12 +132,12 @@ export default function UpdatePasswordPage() {
     <AuthFrame eyebrow="Último paso" title={<>Nueva<br />contraseña.</>} description="Usa al menos 8 caracteres y no reutilices la contraseña anterior.">
       <form
         onSubmit={onSubmit}
-        className="flex flex-col gap-4 border-t border-ink pt-6"
+        className="flex flex-col gap-4 border-t border-border pt-6"
       >
         <div>
           <label
             htmlFor="new-password"
-            className="mb-1.5 block font-mono text-[11px] uppercase tracking-kicker text-ink-mute"
+            className="mb-1.5 block text-[13px] text-ink-mute"
           >
             Nueva contraseña
           </label>
@@ -155,7 +155,7 @@ export default function UpdatePasswordPage() {
         <div>
           <label
             htmlFor="confirm-password"
-            className="mb-1.5 block font-mono text-[11px] uppercase tracking-kicker text-ink-mute"
+            className="mb-1.5 block text-[13px] text-ink-mute"
           >
             Repite la contraseña
           </label>
