@@ -1,7 +1,7 @@
 // Seed de las 2 rutinas reales.
 // Sincroniza en el sitio para conservar IDs de rutinas/días y no romper el historial.
 // Ejecutar:  npm run db:seed:routines
-// Env opcional: OWNER_EL (def. daniel), OWNER_ELLA (def. ELENA). Usa SUPABASE_SERVICE_ROLE_KEY.
+// Env opcional: OWNER_EL (def. daniel), OWNER_ELLA (def. ELENA), ONLY=el|ella. Usa SUPABASE_SERVICE_ROLE_KEY.
 import { createClient } from "@supabase/supabase-js";
 import { readFileSync } from "node:fs";
 import { randomUUID } from "node:crypto";
@@ -287,7 +287,20 @@ const ROUTINES = [
 
 await ensureCustomExercises();
 
-for (const routine of ROUTINES) {
+// ONLY=el | ONLY=ella sincroniza solo esa rutina (para no pisar cambios de la otra persona).
+const ONLY = (process.env.ONLY || "").trim().toLowerCase();
+const selected = ROUTINES.filter((routine) => {
+  if (!ONLY) return true;
+  if (ONLY === "el") return routine.username === OWNER_EL;
+  if (ONLY === "ella") return routine.username === OWNER_ELLA;
+  return false;
+});
+if (!selected.length) {
+  console.error(`ONLY=${ONLY} no coincide con ninguna rutina (usa "el" o "ella").`);
+  process.exit(1);
+}
+
+for (const routine of selected) {
   console.log(`\n── ${routine.name} (@${routine.username}) ──`);
 
   const { data: prof, error: pErr } = await supabase
