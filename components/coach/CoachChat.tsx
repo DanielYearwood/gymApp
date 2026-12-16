@@ -75,7 +75,7 @@ function ProposalCard({
 
   return (
     <section className="my-5 rounded-xl border border-border bg-surface shadow-card">
-      <div className="flex items-start justify-between gap-4 border-b border-border bg-bg-elev-0 px-4 py-3">
+      <div className="flex items-start justify-between gap-4 border-b border-border bg-surface px-4 py-3">
         <div>
           <p className="text-xs font-bold text-signal">
             Propuesta de rutina
@@ -330,7 +330,7 @@ export function CoachChat({
                 <button
                   key={item.id}
                   onClick={() => void loadThread(item.id)}
-                  className={`rounded-lg min-w-[180px] border px-3 py-3 text-left text-xs leading-4 transition lg:min-w-0 ${item.id === thread?.id ? "border-border bg-ink text-[var(--inverse-text)]" : "border-border bg-bg-elev-0 text-ink-mute hover:border-border"}`}
+                  className={`rounded-lg min-w-[180px] border px-3 py-3 text-left text-xs leading-4 transition lg:min-w-0 ${item.id === thread?.id ? "border-border bg-ink text-[var(--inverse-text)]" : "border-border bg-surface text-ink-mute hover:border-border"}`}
                 >
                   <span className="line-clamp-2 font-semibold">{item.title}</span>
                 </button>
@@ -346,7 +346,7 @@ export function CoachChat({
           {rememberedContext.length ? (
             <div className="mt-3 flex flex-wrap gap-2">
               {rememberedContext.map((memory) => (
-                <span key={memory.id} className="rounded-lg border border-border bg-bg-elev-0 px-2.5 py-2 text-xs leading-4 text-ink-mute">
+                <span key={memory.id} className="rounded-lg border border-border bg-surface px-2.5 py-2 text-xs leading-4 text-ink-mute">
                   <strong className="block text-xs text-signal">
                     {memoryLabels[memory.category]}
                   </strong>
@@ -362,7 +362,7 @@ export function CoachChat({
         </div>
       </aside>
 
-      <section className="order-1 min-w-0 rounded-xl border border-border bg-bg-elev-0 shadow-card lg:order-2">
+      <section className="order-1 min-w-0 rounded-xl border border-border bg-surface shadow-card lg:order-2">
         <header className="flex flex-wrap items-end justify-between gap-4 border-b border-border bg-surface px-5 py-4 text-ink sm:px-6">
           <div>
             <p className="kicker">
@@ -468,7 +468,7 @@ export function CoachChat({
               disabled={!apiReady || busy}
               rows={2}
               placeholder="Pregunta sobre tu rutina, técnica o progreso…"
-              className="min-h-[58px] max-h-40 resize-y rounded-lg border border-border bg-bg-elev-0 px-3 py-3 text-[16px] leading-5 text-ink outline-none placeholder:text-ink-faint focus:border-signal focus:shadow-focusring disabled:opacity-55"
+              className="min-h-[58px] max-h-40 resize-y rounded-lg border border-border bg-surface px-3 py-3 text-[16px] leading-5 text-ink outline-none placeholder:text-ink-faint focus:border-signal focus:shadow-focusring disabled:opacity-55"
             />
             <button type="submit" className="button-primary h-[58px] min-w-[58px] px-4" disabled={!input.trim() || !apiReady || busy} aria-label="Enviar mensaje">
               <span className="text-lg">↑</span>

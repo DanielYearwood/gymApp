@@ -128,7 +128,7 @@ export function BodyweightCard() {
         </div>
       )}
 
-      <form onSubmit={onSave} className="mt-4 grid grid-cols-[1fr_1fr_auto] items-end gap-2">
+      <form onSubmit={onSave} className="mt-4 grid grid-cols-2 items-end gap-2 sm:grid-cols-[1fr_1fr_auto]">
         <label className="text-[13px] font-medium text-ink-mute">
           Peso (kg)
           <input
@@ -149,8 +149,8 @@ export function BodyweightCard() {
             className="field mt-1"
           />
         </label>
-        <button type="submit" disabled={save.isPending} className="button-primary">
-          {save.isPending ? "Guardando…" : "Añadir"}
+        <button type="submit" disabled={save.isPending} className="button-primary col-span-2 sm:col-span-1">
+          {save.isPending ? "Guardando…" : "Guardar peso"}
         </button>
       </form>
       {message && (

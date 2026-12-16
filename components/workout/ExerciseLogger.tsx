@@ -10,6 +10,8 @@ export type SetRow = {
   rpe: string;
   minutes: string;
   done: boolean;
+  /** Lo que hiciste la última vez en esta serie: se muestra como referencia. */
+  prev?: { weight: string; reps: string; rpe: string; minutes?: string };
 };
 
 const inp =
@@ -42,6 +44,17 @@ export function ExerciseLogger({
 
   const update = (i: number, patch: Partial<SetRow>) =>
     onChange(rows.map((r, idx) => (idx === i ? { ...r, ...patch } : r)));
+
+  // Marcar una serie vacía como hecha copia lo de la última vez (un toque si
+  // repites cargas). Desmarcar no borra lo escrito.
+  const toggleDone = (i: number) => {
+    const r = rows[i];
+    if (!r.done && !r.weight.trim() && !r.reps.trim() && r.prev) {
+      update(i, { done: true, weight: r.prev.weight, reps: r.prev.reps, rpe: r.rpe || r.prev.rpe });
+    } else {
+      update(i, { done: !r.done });
+    }
+  };
 
   const Header = (
     <div className="mb-3 flex items-center gap-3">
@@ -83,7 +96,7 @@ export function ExerciseLogger({
             inputMode="numeric"
             value={row.minutes}
             onChange={(e) => onChange([{ ...row, minutes: e.target.value }])}
-            placeholder="—"
+            placeholder={row.prev?.minutes || "—"}
             aria-label="Minutos"
             className="min-h-11 w-20 rounded-lg bg-surface-3 px-2 py-2 text-center text-[16px] font-medium tabular-nums text-ink outline-none focus:border-signal focus:shadow-focusring"
           />
@@ -91,7 +104,13 @@ export function ExerciseLogger({
             minutos
           </span>
           <button
-            onClick={() => onChange([{ ...row, done: !row.done }])}
+            onClick={() =>
+              onChange([
+                !row.done && !row.minutes.trim() && row.prev?.minutes
+                  ? { ...row, done: true, minutes: row.prev.minutes }
+                  : { ...row, done: !row.done },
+              ])
+            }
             aria-label="Marcar hecho"
             className={`ml-auto flex h-11 w-11 items-center justify-center rounded-full text-[17px] font-semibold transition-colors ${
               row.done ? "bg-success text-white" : "bg-surface-3 text-ink-mute hover:text-ink"
@@ -132,25 +151,28 @@ export function ExerciseLogger({
               inputMode="decimal"
               value={r.weight}
               onChange={(e) => update(i, { weight: e.target.value })}
-              placeholder="—"
+              placeholder={r.prev?.weight || "—"}
+              aria-label={`Serie ${i + 1}: kilos`}
               className={inp}
             />
             <input
               inputMode="numeric"
               value={r.reps}
               onChange={(e) => update(i, { reps: e.target.value })}
-              placeholder="—"
+              placeholder={r.prev?.reps || "—"}
+              aria-label={`Serie ${i + 1}: repeticiones`}
               className={inp}
             />
             <input
               inputMode="decimal"
               value={r.rpe}
               onChange={(e) => update(i, { rpe: e.target.value })}
-              placeholder="—"
+              placeholder={r.prev?.rpe || "—"}
+              aria-label={`Serie ${i + 1}: RPE`}
               className={inp}
             />
             <button
-              onClick={() => update(i, { done: !r.done })}
+              onClick={() => toggleDone(i)}
               aria-label="Marcar serie hecha"
               className={`flex h-11 w-11 items-center justify-center rounded-full text-[17px] font-semibold transition-colors ${
                 r.done ? "bg-success text-white" : "bg-surface-3 text-ink-mute hover:text-ink"
@@ -167,7 +189,20 @@ export function ExerciseLogger({
           onClick={() =>
             onChange([
               ...rows,
-              { weight: "", reps: "", rpe: "", minutes: "", done: false },
+              {
+                weight: "",
+                reps: "",
+                rpe: "",
+                minutes: "",
+                done: false,
+                prev: (() => {
+                  const last = rows[rows.length - 1];
+                  if (!last) return undefined;
+                  const w = last.weight || last.prev?.weight || "";
+                  const r = last.reps || last.prev?.reps || "";
+                  return w || r ? { weight: w, reps: r, rpe: "" } : undefined;
+                })(),
+              },
             ])
           }
           className="min-h-11 px-1 text-[15px] font-medium text-signal"

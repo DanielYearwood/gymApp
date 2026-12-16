@@ -59,7 +59,7 @@ export function ExerciseFilters({
       <select
         value={equipment}
         onChange={(e) => onEquipment(e.target.value)}
-        className="field min-h-11 text-sm"
+        className="field"
       >
         <option value="">Todo el equipo</option>
         {EQUIPMENT_OPTIONS.map((e) => (

@@ -46,7 +46,7 @@ export default function RoutinesPage() {
           ))}
         </div>
       ) : data && data.length > 0 ? (
-        <div className="flex flex-col gap-3">
+        <div className="panel divide-y divide-border overflow-hidden">
           {data.map((r) => (
             <RoutineCard key={r.id} r={r} />
           ))}

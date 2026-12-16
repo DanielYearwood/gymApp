@@ -76,17 +76,33 @@ function autofillRows(ex: WorkoutExercise): SetRow[] {
       last?.duration_seconds != null
         ? String(Math.round(last.duration_seconds / 60))
         : "";
-    return [{ weight: "", reps: "", rpe: "", minutes: mins, done: false }];
+    return [
+      {
+        weight: "",
+        reps: "",
+        rpe: "",
+        minutes: "",
+        done: false,
+        prev: mins ? { weight: "", reps: "", rpe: "", minutes: mins } : undefined,
+      },
+    ];
   }
   const n = Math.max(ex.target_sets ?? 0, ex.lastSets.length, 1);
   return Array.from({ length: n }, (_, i) => {
     const last = ex.lastSets[i];
     return {
-      weight: last?.weight_kg != null ? String(last.weight_kg) : "",
-      reps: last?.reps != null ? String(last.reps) : "",
-      rpe: last?.rpe != null ? String(last.rpe) : "",
+      weight: "",
+      reps: "",
+      rpe: "",
       minutes: "",
       done: false,
+      prev: last
+        ? {
+            weight: last.weight_kg != null ? String(last.weight_kg) : "",
+            reps: last.reps != null ? String(last.reps) : "",
+            rpe: last.rpe != null ? String(last.rpe) : "",
+          }
+        : undefined,
     };
   });
 }

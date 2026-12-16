@@ -85,11 +85,11 @@ export function DaySection({
   }
 
   return (
-    <section className="rounded-xl border border-border bg-surface p-4 shadow-card sm:p-5">
+    <section className="panel p-4 sm:p-5">
       <div className="mb-4 flex items-start justify-between gap-3 border-b border-border pb-4">
         <div className="min-w-0 flex-1">
           {readOnly ? <>
-            <h2 className="text-2xl font-semibold tracking-[-0.025em] text-ink">{syncRoutineDayName(day.name, day.position)}</h2>
+            <h2 className="text-[19px] font-semibold tracking-[-0.015em] text-ink">{syncRoutineDayName(day.name, day.position)}</h2>
             {day.focus && <p className="mt-0.5 text-[13px] text-ink-mute">{day.focus}</p>}
           </> : <><input
             value={name}
@@ -100,7 +100,7 @@ export function DaySection({
               if (v && v !== day.name)
                 updateDay.mutate({ routineId, dayId: day.id, name: v });
             }}
-            className="w-full bg-transparent text-2xl font-semibold tracking-[-0.025em] text-ink outline-none"
+            className="w-full bg-transparent text-[19px] font-semibold tracking-[-0.015em] text-ink outline-none"
           />
           <input
             value={focus}
@@ -115,13 +115,13 @@ export function DaySection({
                 });
             }}
             placeholder="Enfoque (opcional)"
-            className="mt-0.5 w-full bg-transparent text-[13px] text-ink-mute outline-none placeholder:text-ink-faint"
+            className="mt-0.5 w-full bg-transparent text-[16px] text-ink-mute outline-none placeholder:text-ink-faint sm:text-[13px]"
           /></>}
         </div>
         {!readOnly && <div className="flex shrink-0 flex-col items-end gap-1.5">
           <Link
             href={`/workout/${day.id}`}
-            className="inline-flex min-h-10 items-center gap-2 rounded-lg border border-border bg-accent px-3 text-xs font-bold text-accent-ink shadow-glow transition active:translate-y-px"
+            className="inline-flex min-h-10 items-center gap-1.5 rounded-full bg-ink px-3.5 text-[13px] font-medium text-white transition-colors hover:bg-accent-press"
           >
             ▶ Entrenar
           </Link>
@@ -134,7 +134,7 @@ export function DaySection({
                 window.alert("No se pudo borrar el día.");
               }
             }}
-            className="min-h-8 text-xs font-semibold text-ink-mute transition hover:text-danger"
+            className="min-h-9 px-1 text-[13px] font-medium text-danger"
           >
             Borrar
           </button>
@@ -182,7 +182,7 @@ export function DaySection({
 
       {!readOnly && <button
         onClick={() => setPicker(true)}
-        className="mt-4 min-h-11 w-full rounded-lg border border-dashed border-border py-2.5 text-xs font-semibold text-ink-mute transition hover:border-accent-press hover:text-accent-press"
+        className="mt-3 min-h-11 w-full rounded-lg bg-surface-2 py-2.5 text-[15px] font-medium text-signal transition-colors hover:bg-surface-3"
       >
         + Añadir ejercicio
       </button>}
