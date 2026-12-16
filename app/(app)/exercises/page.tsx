@@ -26,11 +26,10 @@ export default function ExercisesPage() {
   return (
     <div className="flex flex-col gap-8">
       <PageIntro
-        eyebrow="Biblioteca de movimiento"
-        title="La técnica."
+        title="Técnica"
         count={data ? data.length : "—"}
         countLabel="ejercicios"
-        description="Busca por músculo o máquina y abre la ejecución antes de empezar."
+        description="Busca por músculo o máquina y mira cómo se hace."
       />
 
       <ExerciseFilters
@@ -49,7 +48,7 @@ export default function ExercisesPage() {
       )}
 
       {isLoading ? (
-        <div className="grid grid-cols-2 gap-px border border-ink/20 bg-ink/20 sm:grid-cols-3">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
           {Array.from({ length: 9 }).map((_, i) => (
             <div
               key={i}
@@ -58,13 +57,13 @@ export default function ExercisesPage() {
           ))}
         </div>
       ) : data && data.length > 0 ? (
-        <div className="grid grid-cols-2 gap-px border border-ink/20 bg-ink/20 sm:grid-cols-3">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
           {data.map((ex) => (
             <ExerciseCard key={ex.id} ex={ex} />
           ))}
         </div>
       ) : (
-        <p className="py-12 text-center font-mono text-[11px] uppercase tracking-kicker text-ink-faint">
+        <p className="py-12 text-center text-[13px] text-ink-faint">
           Sin resultados
         </p>
       )}

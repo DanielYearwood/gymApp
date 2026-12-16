@@ -32,7 +32,9 @@ const config: Config = {
           soft: "var(--accent-soft)",
           ink: "var(--accent-ink)",
         },
-        danger: "var(--danger)",
+        danger: { DEFAULT: "var(--danger)", soft: "var(--danger-soft)" },
+        success: { DEFAULT: "var(--success)", soft: "var(--success-soft)" },
+        warning: { DEFAULT: "var(--warning)", soft: "var(--warning-soft)" },
         signal: {
           DEFAULT: "var(--signal)",
           soft: "var(--signal-soft)",
@@ -43,11 +45,11 @@ const config: Config = {
         },
       },
       fontFamily: {
-        display: ["var(--font-display)", ...defaultTheme.fontFamily.sans],
-        sans: ["var(--font-sans)", ...defaultTheme.fontFamily.sans],
-        mono: ["var(--font-mono)", ...defaultTheme.fontFamily.mono],
+        display: ["-apple-system", "BlinkMacSystemFont", "var(--font-sans)", "Segoe UI", "system-ui", "sans-serif"],
+        sans: ["-apple-system", "BlinkMacSystemFont", "var(--font-sans)", "Segoe UI", "system-ui", "sans-serif"],
+        mono: ["ui-monospace", "SFMono-Regular", "Menlo", ...defaultTheme.fontFamily.mono],
       },
-      borderRadius: { sm: "4px", md: "8px", lg: "14px", xl: "20px" },
+      borderRadius: { sm: "6px", md: "8px", lg: "10px", xl: "14px", "2xl": "18px" },
       boxShadow: {
         card: "var(--shadow-card)",
         hero: "var(--shadow-hero)",

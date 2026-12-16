@@ -3,81 +3,101 @@
 @tailwind utilities;
 
 :root {
-  --bg: #ecece5;
-  --bg-elev-0: #f5f4ed;
-  --surface: #faf9f2;
-  --surface-2: #e1e2da;
-  --surface-3: #d3d5cc;
-  --border: #c4c7bd;
-  --border-strong: #171e1d;
-  --text: #141a19;
-  --text-mute: #535c58;
-  --text-faint: #5f6864;
-  --accent: #ff6138;
-  --accent-press: #c32f10;
-  --accent-soft: rgba(255, 97, 56, 0.13);
-  --accent-ink: #151a19;
-  --signal: #3157d9;
-  --signal-soft: rgba(49, 87, 217, 0.12);
-  --inverse: #151b1a;
-  --inverse-text: #f7f5ec;
-  --danger: #c72d27;
-  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.8) inset,
-    0 12px 28px -24px rgba(20, 26, 25, 0.45);
-  --shadow-hero: 0 22px 70px -42px rgba(20, 26, 25, 0.72);
-  --glow-accent: 0 12px 28px -18px rgba(255, 97, 56, 0.75);
-  --focus-ring: 0 0 0 3px rgba(49, 87, 217, 0.3);
-  --grain: linear-gradient(rgba(20, 26, 25, 0.055) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(20, 26, 25, 0.055) 1px, transparent 1px);
+  /* Base sobria al estilo de QADRA: lienzo gris claro, tarjetas blancas,
+     bordes finos y una sola tinta fuerte para la acción principal. */
+  --bg: #f5f5f7;
+  --bg-elev-0: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f5f5f7;
+  --surface-3: #eeeef0;
+  --border: #e3e3e8;
+  --border-strong: #d2d2d7;
+  --text: #1d2430;
+  --text-mute: #6e6e73;
+  --text-faint: #6e6e73;
+  --accent: #1d2430;
+  --accent-press: #37475d;
+  --accent-soft: #e8f5ec;
+  --accent-ink: #ffffff;
+  --signal: #0066cc;
+  --signal-soft: rgba(0, 102, 204, 0.1);
+  --success: #1e7b45;
+  --success-soft: #e8f5ec;
+  --warning: #8a5300;
+  --warning-soft: #fdf3e1;
+  --inverse: #1d2430;
+  --inverse-text: #ffffff;
+  --danger: #c42b2b;
+  --danger-soft: #fceded;
+  --shadow-card: 0 1px 2px 0 rgba(0, 0, 0, 0.04);
+  --shadow-hero: 0 10px 15px -3px rgba(0, 0, 0, 0.06),
+    0 4px 6px -4px rgba(0, 0, 0, 0.05);
+  --glow-accent: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --focus-ring: 0 0 0 3px rgba(0, 102, 204, 0.28);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   color-scheme: light;
 }
 
 html {
   background: var(--bg);
   -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
-  background:
-    radial-gradient(circle at 14% -8%, rgba(255, 97, 56, 0.13), transparent 29rem),
-    var(--bg);
+  background: var(--bg);
   color: var(--text);
-  text-rendering: optimizeLegibility;
+  font-size: 15px;
+  line-height: 1.45;
   -webkit-font-smoothing: antialiased;
+  overscroll-behavior-y: none;
 }
 
 ::selection {
-  background: var(--accent);
-  color: var(--accent-ink);
+  background: rgba(0, 102, 204, 0.18);
 }
 
 @layer components {
   .kicker {
-    @apply font-mono text-[11px] font-medium uppercase tracking-kicker text-ink-mute;
+    @apply text-[13px] font-medium text-ink-mute;
   }
   .kicker-accent {
-    @apply font-mono text-[11px] font-semibold uppercase tracking-kicker text-accent-press;
+    @apply text-[13px] font-medium text-ink-mute;
   }
   .page-title {
-    @apply font-display text-[clamp(2.3rem,9vw,4.75rem)] font-black leading-[0.88] tracking-[-0.065em] text-ink;
+    @apply text-[28px] font-semibold leading-tight tracking-[-0.025em] text-ink sm:text-[32px];
   }
   .section-title {
-    @apply font-display text-xl font-extrabold leading-tight tracking-[-0.035em] text-ink;
+    @apply text-[17px] font-semibold leading-snug tracking-[-0.01em] text-ink;
   }
   .panel {
-    @apply border border-border bg-surface shadow-card;
+    @apply rounded-xl border border-border bg-surface shadow-card;
   }
   .field {
-    @apply min-h-12 w-full rounded-none border border-border bg-surface px-4 text-[16px] text-ink outline-none placeholder:text-ink-faint focus:border-signal focus:shadow-focusring;
+    @apply min-h-11 w-full rounded-lg border border-border-strong bg-surface px-3.5 text-[16px] text-ink outline-none transition-colors placeholder:text-ink-faint focus:border-signal focus:shadow-focusring;
   }
   .button-primary {
-    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-none border border-ink bg-accent px-5 font-mono text-[12px] font-bold uppercase tracking-[0.06em] text-accent-ink shadow-glow transition hover:bg-accent-press hover:text-[var(--inverse-text)] active:translate-y-px disabled:cursor-not-allowed disabled:opacity-45;
+    @apply inline-flex min-h-11 select-none items-center justify-center gap-2 rounded-lg bg-accent px-5 text-[15px] font-medium text-accent-ink shadow-glow transition-colors hover:bg-accent-press active:translate-y-px disabled:cursor-not-allowed disabled:opacity-50;
   }
   .button-secondary {
-    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-none border border-border-strong bg-transparent px-4 font-mono text-[11px] font-semibold uppercase tracking-[0.06em] text-ink transition hover:bg-ink hover:text-[var(--inverse-text)] active:translate-y-px disabled:opacity-45;
+    @apply inline-flex min-h-11 select-none items-center justify-center gap-2 rounded-lg bg-surface-3 px-4 text-[15px] font-medium text-ink transition-colors hover:bg-[#e3e3e8] active:translate-y-px disabled:opacity-50;
   }
   .rule-label {
-    @apply flex items-center gap-3 font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-ink-mute before:h-px before:w-6 before:bg-accent;
+    @apply text-[13px] font-medium text-ink-mute;
+  }
+  .animate-subir {
+    animation: subir 0.5s var(--ease-out) both;
+  }
+}
+
+@keyframes subir {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
   }
 }
 

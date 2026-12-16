@@ -59,7 +59,7 @@ export function ExerciseFilters({
       <select
         value={equipment}
         onChange={(e) => onEquipment(e.target.value)}
-        className="field min-h-11 text-sm"
+        className="field"
       >
         <option value="">Todo el equipo</option>
         {EQUIPMENT_OPTIONS.map((e) => (
@@ -87,8 +87,8 @@ function Chip({
       onClick={onClick}
       className={
         selected
-          ? "inline-flex min-h-10 shrink-0 items-center border border-ink bg-inverse px-3 text-xs font-semibold text-[var(--inverse-text)] transition active:translate-y-px"
-          : "inline-flex min-h-10 shrink-0 items-center border border-border bg-bg-0 px-3 text-xs font-medium text-ink-mute transition hover:border-ink hover:text-ink active:translate-y-px"
+          ? "inline-flex min-h-9 shrink-0 items-center rounded-full bg-ink px-3.5 text-[13px] font-medium text-white transition-colors active:translate-y-px"
+          : "inline-flex min-h-9 shrink-0 items-center rounded-full bg-surface-3 px-3.5 text-[13px] font-medium text-ink transition-colors hover:bg-[#e3e3e8] active:translate-y-px"
       }
     >
       {children}

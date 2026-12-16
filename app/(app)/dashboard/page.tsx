@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
+import { Icon, IconTile, type IconName } from "@/components/icons";
 
 export default async function DashboardPage() {
   const supabase = createClient();
@@ -40,97 +41,135 @@ export default async function DashboardPage() {
     : null;
   const trainHref = nextDay ? `/workout/${nextDay.id}` : "/routines";
 
-  const sections = [
-    { href: "/routines", index: "01", title: "Plan", desc: "Consulta y ajusta cada día" },
-    { href: "/exercises", index: "02", title: "Técnica", desc: "Movimientos y ejecución" },
-    { href: "/progress", index: "03", title: "Progreso", desc: "Cargas, récords y volumen" },
-    { href: "/history", index: "04", title: "Diario", desc: "Revisa y edita sesiones" },
+  // Esta semana (lunes a domingo, hora local del servidor aproximada).
+  const now = new Date();
+  const monday = new Date(now);
+  monday.setHours(0, 0, 0, 0);
+  monday.setDate(monday.getDate() - ((monday.getDay() + 6) % 7));
+  const { count: weekSessions } = await supabase
+    .from("workout_sessions")
+    .select("id", { count: "exact", head: true })
+    .eq("owner_id", user!.id)
+    .gte("performed_at", monday.toISOString());
+
+  const { data: lastWeight } = await supabase
+    .from("bodyweight_logs")
+    .select("weight_kg, measured_at")
+    .eq("owner_id", user!.id)
+    .order("measured_at", { ascending: false })
+    .limit(1)
+    .maybeSingle();
+
+  const today = now.toLocaleDateString("es-ES", {
+    weekday: "long",
+    day: "numeric",
+    month: "long",
+    timeZone: "Europe/Madrid",
+  });
+  const lastLabel = latestSession?.performed_at
+    ? new Date(latestSession.performed_at).toLocaleDateString("es-ES", {
+        weekday: "short",
+        day: "numeric",
+        month: "short",
+        timeZone: "Europe/Madrid",
+      })
+    : "—";
+
+  const shortcuts: { href: string; title: string; desc: string; icon: IconName; color: string }[] = [
+    { href: "/routines", title: "Plan", desc: "Consulta y ajusta cada día", icon: "plan", color: "#0a72e8" },
+    { href: "/progress", title: "Progreso", desc: "Cargas, récords y peso", icon: "progress", color: "#1f9d55" },
+    { href: "/history", title: "Diario", desc: "Revisa y corrige sesiones", icon: "diary", color: "#e0701a" },
+    { href: "/exercises", title: "Técnica", desc: "Cómo se hace cada ejercicio", icon: "technique", color: "#8e8e93" },
+    { href: "/coach", title: "Coach", desc: "Pregunta sobre tu rutina", icon: "coach", color: "#5e5ce6" },
   ];
 
   return (
-    <div className="flex flex-col gap-10">
-      <div className="grid gap-5 border-b border-ink pb-6 sm:grid-cols-[1fr_auto] sm:items-end">
-        <div>
-          <p className="kicker-accent">Cuaderno de entrenamiento</p>
-          <h1 className="page-title mt-3">Hola,<br />{name}.</h1>
-        </div>
-        <div className="w-fit border-l-4 border-signal pl-3 font-mono text-[10px] font-semibold uppercase leading-5 tracking-[0.12em] text-ink-mute">
-          Próximo bloque<br />calculado por historial
-        </div>
+    <div className="flex flex-col gap-6">
+      <div className="animate-subir">
+        <p className="kicker first-letter:uppercase">{today}</p>
+        <h1 className="page-title">Hola, {name}</h1>
       </div>
 
-      <Link
-        href={trainHref}
-        className="group relative block overflow-hidden border border-ink bg-inverse p-6 text-[var(--inverse-text)] shadow-hero transition hover:-translate-y-0.5 active:translate-y-0 sm:p-8"
-      >
-        <div className="pointer-events-none absolute inset-0 bg-[var(--grain)] bg-[length:28px_28px] opacity-20" />
-        <div className="absolute right-0 top-0 h-16 w-16 bg-accent" aria-hidden />
-        <div className="relative grid gap-7 sm:grid-cols-[1fr_auto] sm:items-end">
-          <div>
-          <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.15em] text-[#aeb5b0]">
-            Próxima sesión
+      <section className="panel overflow-hidden animate-subir [animation-delay:60ms]">
+        <div className="p-5 sm:p-6">
+          <p className="text-[13px] font-medium text-ink-mute">
+            {nextDay ? "Toca hoy" : "Sin rutina activa"}
           </p>
-          <h2 className="mt-3 max-w-[12ch] font-display text-[clamp(2rem,8vw,4.1rem)] font-black leading-[0.9] tracking-[-0.06em]">
+          <h2 className="mt-1 text-[22px] font-semibold leading-tight tracking-[-0.02em] text-ink">
             {nextDay?.name ?? "Prepara tu plan"}
           </h2>
-          <p className="mt-4 max-w-[36ch] text-sm leading-6 text-[#b9c0bc]">
+          <p className="mt-1 text-[15px] text-ink-mute">
             {activeRoutine?.name
-              ? `${activeRoutine.name} · el borrador se guarda aunque salgas.`
-              : "Crea una rutina para empezar a registrar tu trabajo."}
+              ? `${activeRoutine.name} · se guarda solo aunque salgas`
+              : "Crea una rutina para empezar a registrar."}
           </p>
+          <Link href={trainHref} className="button-primary mt-5 w-full sm:w-auto">
+            <Icon name="play" className="h-4 w-4" />
+            {nextDay ? "Empezar entreno" : "Ir al plan"}
+          </Link>
+        </div>
+        {days.length > 1 && (
+          <div className="flex gap-2 overflow-x-auto border-t border-border bg-surface-2 px-5 py-3 no-scrollbar sm:px-6">
+            {days.map((d: any) => (
+              <Link
+                key={d.id}
+                href={`/workout/${d.id}`}
+                className={`shrink-0 rounded-full px-3 py-1.5 text-[13px] font-medium transition-colors ${
+                  d.id === nextDay?.id
+                    ? "bg-ink text-white"
+                    : "bg-surface text-ink shadow-[inset_0_0_0_1px_var(--border)] hover:bg-surface-3"
+                }`}
+              >
+                {d.name.replace(/^Día\s*(\d+)\s*[—-]\s*/i, "D$1 · ")}
+              </Link>
+            ))}
           </div>
-          <span className="inline-flex min-h-12 w-fit items-center gap-3 border border-accent bg-accent px-5 font-mono text-[11px] font-bold uppercase tracking-[0.08em] text-accent-ink transition group-hover:bg-white">
-            Abrir sesión <span className="text-base" aria-hidden>↗</span>
-          </span>
-        </div>
-      </Link>
+        )}
+      </section>
 
-      <Link
-        href="/coach"
-        className="group grid gap-4 border border-ink bg-surface p-5 shadow-card transition hover:-translate-y-0.5 hover:bg-white sm:grid-cols-[auto_1fr_auto] sm:items-center"
-      >
-        <span className="flex h-12 w-12 items-center justify-center bg-signal font-display text-xl font-black text-white">
-          C
-        </span>
-        <div>
-          <p className="font-mono text-[9px] font-bold uppercase tracking-[0.14em] text-signal">
-            Coach contextual
-          </p>
-          <h2 className="mt-1 font-display text-xl font-black tracking-[-0.04em] text-ink">
-            Pregunta sobre tu rutina. Cambia solo lo que confirmes.
-          </h2>
+      <div className="grid grid-cols-3 gap-3 animate-subir [animation-delay:120ms]">
+        <div className="panel p-4">
+          <div className="text-[13px] text-ink-mute">Esta semana</div>
+          <div className="mt-1.5 text-[24px] font-semibold leading-none tabular-nums text-ink">
+            {weekSessions ?? 0}
+            <span className="ml-1 text-[13px] font-normal text-ink-mute">
+              {weekSessions === 1 ? "sesión" : "sesiones"}
+            </span>
+          </div>
         </div>
-        <span className="font-mono text-xl text-ink transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-press">
-          ↗
-        </span>
-      </Link>
-
-      <div>
-        <div className="mb-4 flex items-baseline justify-between border-b border-ink/20 pb-3">
-          <span className="rule-label">Índice</span>
-          <span className="font-mono text-[9px] uppercase tracking-[0.14em] text-ink-faint">Edición actual</span>
+        <div className="panel p-4">
+          <div className="text-[13px] text-ink-mute">Último entreno</div>
+          <div className="mt-1.5 text-[17px] font-semibold leading-tight text-ink first-letter:uppercase">
+            {lastLabel}
+          </div>
         </div>
-        <div className="grid grid-cols-1 border-t border-ink sm:grid-cols-2">
-          {sections.map((s) => (
-            <Link
-              key={s.href}
-              href={s.href}
-              className="group grid min-h-[112px] grid-cols-[36px_1fr_auto] items-center gap-3 border-b border-ink/25 bg-transparent p-4 transition hover:bg-surface sm:odd:border-r"
-            >
-              <span className="self-start pt-1 font-mono text-[9px] font-semibold text-accent-press">{s.index}</span>
-              <div>
-                <div className="font-display text-lg font-extrabold tracking-[-0.04em] text-ink">
-                  {s.title}
-                </div>
-                <div className="mt-1 text-sm text-ink-mute">{s.desc}</div>
-              </div>
-              <span className="font-mono text-xl text-ink transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-press">
-                ↗
-              </span>
-            </Link>
-          ))}
-        </div>
+        <Link href="/progress" className="panel p-4 transition-colors hover:bg-surface-2">
+          <div className="text-[13px] text-ink-mute">Peso</div>
+          <div className="mt-1.5 text-[24px] font-semibold leading-none tabular-nums text-ink">
+            {lastWeight
+              ? Number(lastWeight.weight_kg).toLocaleString("es-ES", { maximumFractionDigits: 1 })
+              : "—"}
+            {lastWeight && <span className="ml-1 text-[13px] font-normal text-ink-mute">kg</span>}
+          </div>
+        </Link>
       </div>
+
+      <nav aria-label="Secciones" className="panel overflow-hidden animate-subir [animation-delay:180ms]">
+        <ul className="divide-y divide-border">
+          {shortcuts.map((s) => (
+            <li key={s.href}>
+              <Link href={s.href} className="flex min-h-[60px] items-center gap-3 px-4 py-2.5 transition-colors hover:bg-surface-2 active:bg-surface-3">
+                <IconTile name={s.icon} color={s.color} />
+                <span className="min-w-0 flex-1">
+                  <span className="block text-[15px] font-medium text-ink">{s.title}</span>
+                  <span className="block truncate text-[13px] text-ink-mute">{s.desc}</span>
+                </span>
+                <Icon name="chevron" className="h-4 w-4 text-ink-faint" strokeWidth={2.2} />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </nav>
     </div>
   );
 }

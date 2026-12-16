@@ -4,11 +4,16 @@ const FN = `${process.env.NEXT_PUBLIC_SUPABASE_URL}/functions/v1`;
 const ANON = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;
 
 async function callFn(path: string, body: unknown) {
-  const res = await fetch(`${FN}/${path}`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", apikey: ANON },
-    body: JSON.stringify(body),
-  });
+  let res: Response;
+  try {
+    res = await fetch(`${FN}/${path}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: ANON },
+      body: JSON.stringify(body),
+    });
+  } catch {
+    throw new Error("Sin conexión. Comprueba la red y vuelve a intentarlo.");
+  }
   const data = await res.json().catch(() => ({}));
   return { ok: res.ok, data } as { ok: boolean; data: any };
 }
@@ -32,7 +37,7 @@ export async function loginRequest(username: string, password: string) {
   }
   const supabase = createClient();
   const { error } = await supabase.auth.setSession(data.session);
-  if (error) throw new Error(error.message);
+  if (error) throw new Error("No se pudo iniciar sesión. Vuelve a intentarlo.");
   return data;
 }
 
@@ -47,8 +52,22 @@ export async function passwordResetRequest(username: string) {
   return data;
 }
 
-/** Cierra la sesión. */
+/**
+ * Cierra la sesión en este dispositivo. `local` borra la sesión aunque no haya
+ * red (en el gym pasa), y se limpian los borradores de entreno para que no
+ * los vea otra cuenta en el mismo móvil.
+ */
 export async function logout() {
   const supabase = createClient();
-  await supabase.auth.signOut();
+  try {
+    await supabase.auth.signOut({ scope: "local" });
+  } finally {
+    try {
+      Object.keys(window.localStorage)
+        .filter((key) => key.startsWith("gymapp:workout:"))
+        .forEach((key) => window.localStorage.removeItem(key));
+    } catch {
+      /* almacenamiento no disponible */
+    }
+  }
 }

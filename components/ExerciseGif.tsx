@@ -21,29 +21,25 @@ export function ExerciseGif({
 
   if (!start) {
     return (
-      <div className="flex aspect-square w-full items-center justify-center border border-ink bg-surface-3 font-mono text-[11px] uppercase tracking-kicker text-ink-faint shadow-hero">
+      <div className="flex aspect-square w-full items-center justify-center rounded-xl border border-border bg-surface-3 text-[13px] text-ink-faint shadow-card">
         Sin imagen
       </div>
     );
   }
 
   return (
-    <div className="relative aspect-square w-full overflow-hidden border border-ink bg-surface-3 shadow-hero">
+    <div className="relative aspect-square w-full overflow-hidden rounded-xl border border-border bg-surface-3 shadow-card">
       <img
         src={start}
         alt={alt}
-        className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-300 ${
-          showEnd && end ? "opacity-0" : "opacity-100"
-        }`}
+        className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-300 ${showEnd && end ? "opacity-0" : "opacity-100"}`}
       />
       {end && (
         <img
           src={end}
           alt=""
           aria-hidden
-          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-300 ${
-            showEnd ? "opacity-100" : "opacity-0"
-          }`}
+          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-300 ${showEnd ? "opacity-100" : "opacity-0"}`}
         />
       )}
     </div>

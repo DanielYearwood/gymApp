@@ -74,24 +74,21 @@ function ProposalCard({
   }[proposal.status];
 
   return (
-    <section className="my-5 border border-ink bg-surface shadow-card">
-      <div className="flex items-start justify-between gap-4 border-b border-border bg-bg-elev-0 px-4 py-3">
+    <section className="my-5 rounded-xl border border-border bg-surface shadow-card">
+      <div className="flex items-start justify-between gap-4 border-b border-border bg-surface px-4 py-3">
         <div>
-          <p className="font-mono text-[9px] font-bold uppercase tracking-[0.14em] text-signal">
+          <p className="text-xs font-bold text-signal">
             Propuesta de rutina
           </p>
-          <h3 className="mt-1 font-display text-lg font-black tracking-[-0.035em] text-ink">
+          <h3 className="mt-1 text-lg font-semibold tracking-[-0.025em] text-ink">
             {proposal.title}
           </h3>
         </div>
         <span
-          className={`shrink-0 px-2 py-1 font-mono text-[8px] font-bold uppercase tracking-[0.1em] ${
-            proposal.status === "applied"
-              ? "bg-signal text-white"
-              : proposal.status === "pending"
-                ? "bg-accent text-accent-ink"
-                : "bg-surface-2 text-ink-mute"
-          }`}
+          className={`shrink-0 px-2 py-1 text-xs font-bold ${
+ proposal.status === "applied" ? "bg-signal text-white"
+ : proposal.status === "pending" ? "bg-accent text-accent-ink" : "bg-surface-2 text-ink-mute"
+ }`}
         >
           {statusLabel}
         </span>
@@ -106,7 +103,7 @@ function ProposalCard({
                 <p className="text-sm font-bold text-ink">{operationTitle(operation)}</p>
                 <p className="mt-1 text-xs leading-5 text-ink-mute">{operation.reason}</p>
               </div>
-              <div className="font-mono text-[9px] font-semibold uppercase tracking-[0.08em] text-ink-faint sm:text-right">
+              <div className="text-xs font-semibold text-ink-faint sm:text-right">
                 {operation.day_name && <div>{operation.day_name}</div>}
                 {prescription(operation) && <div className="mt-1 text-signal">{prescription(operation)}</div>}
               </div>
@@ -126,7 +123,7 @@ function ProposalCard({
         )}
 
         {proposal.status === "pending" && confirming && (
-          <div className="mt-4 border-l-4 border-accent bg-accent-soft p-4">
+          <div className="mt-4 rounded-lg bg-surface-2 p-4">
             <p className="text-sm font-bold text-ink">¿Aplicar estos cambios a tu rutina?</p>
             <p className="mt-1 text-xs leading-5 text-ink-mute">
               Se guardará una copia anterior. Podrás deshacer mientras no edites después la rutina.
@@ -144,7 +141,7 @@ function ProposalCard({
 
         {proposal.status === "applied" && (
           <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-            <p className="font-mono text-[9px] font-semibold uppercase tracking-[0.1em] text-signal">
+            <p className="text-xs font-semibold text-signal">
               Rutina actualizada con copia de seguridad
             </p>
             <button className="button-secondary" disabled={pending} onClick={() => onAction(proposal, "undo")}>
@@ -322,7 +319,7 @@ export function CoachChat({
             <p className="kicker">Conversaciones</p>
             <button
               onClick={newThread}
-              className="font-mono text-[9px] font-bold uppercase tracking-[0.08em] text-accent-press hover:text-ink"
+              className="text-xs font-bold text-ink-mute hover:text-ink"
             >
               + Nueva
             </button>
@@ -333,11 +330,7 @@ export function CoachChat({
                 <button
                   key={item.id}
                   onClick={() => void loadThread(item.id)}
-                  className={`min-w-[180px] border px-3 py-3 text-left text-xs leading-4 transition lg:min-w-0 ${
-                    item.id === thread?.id
-                      ? "border-ink bg-ink text-[var(--inverse-text)]"
-                      : "border-border bg-bg-elev-0 text-ink-mute hover:border-ink"
-                  }`}
+                  className={`rounded-lg min-w-[180px] border px-3 py-3 text-left text-xs leading-4 transition lg:min-w-0 ${item.id === thread?.id ? "border-border bg-ink text-[var(--inverse-text)]" : "border-border bg-surface text-ink-mute hover:border-border"}`}
                 >
                   <span className="line-clamp-2 font-semibold">{item.title}</span>
                 </button>
@@ -353,8 +346,8 @@ export function CoachChat({
           {rememberedContext.length ? (
             <div className="mt-3 flex flex-wrap gap-2">
               {rememberedContext.map((memory) => (
-                <span key={memory.id} className="border border-border bg-bg-elev-0 px-2.5 py-2 text-[10px] leading-4 text-ink-mute">
-                  <strong className="block font-mono text-[8px] uppercase tracking-[0.08em] text-signal">
+                <span key={memory.id} className="rounded-lg border border-border bg-surface px-2.5 py-2 text-xs leading-4 text-ink-mute">
+                  <strong className="block text-xs text-signal">
                     {memoryLabels[memory.category]}
                   </strong>
                   {memory.content}
@@ -369,25 +362,25 @@ export function CoachChat({
         </div>
       </aside>
 
-      <section className="order-1 min-w-0 border border-ink bg-bg-elev-0 shadow-hero lg:order-2">
-        <header className="flex flex-wrap items-end justify-between gap-4 border-b border-ink bg-inverse px-5 py-5 text-[var(--inverse-text)] sm:px-6">
+      <section className="order-1 min-w-0 rounded-xl border border-border bg-surface shadow-card lg:order-2">
+        <header className="flex flex-wrap items-end justify-between gap-4 border-b border-border bg-surface px-5 py-4 text-ink sm:px-6">
           <div>
-            <p className="font-mono text-[9px] font-semibold uppercase tracking-[0.16em] text-accent">
-              Coach contextual · Gemini gratis
+            <p className="kicker">
+              Coach · Gemini
             </p>
-            <h1 className="mt-2 font-display text-[clamp(2rem,8vw,3.4rem)] font-black leading-[0.88] tracking-[-0.06em]">
+            <h1 className="mt-2 text-[28px] font-semibold leading-tight tracking-[-0.025em]">
               Pregunta.<br />Comprueba. Decide.
             </h1>
           </div>
-          <div className="flex items-center gap-2 font-mono text-[9px] uppercase tracking-[0.1em] text-[#b8beb9]">
-            <span className={`h-2 w-2 rounded-full ${apiReady ? "bg-[#67d391]" : "bg-accent"}`} />
+          <div className="flex items-center gap-2 text-[13px] text-ink-mute">
+            <span className={`h-2 w-2 rounded-full ${apiReady ? "bg-success" : "bg-accent"}`} />
             {apiReady ? "Disponible" : "Sin configurar"}
           </div>
         </header>
 
         <div className="min-h-[420px] px-4 py-5 sm:min-h-[520px] sm:px-6">
           {!apiReady && (
-            <div className="mb-5 border-l-4 border-accent bg-accent-soft p-4">
+            <div className="mb-5 rounded-lg bg-surface-2 p-4">
               <p className="font-bold text-ink">Falta conectar el motor de IA</p>
               <p className="mt-1 text-sm leading-6 text-ink-mute">
                 La interfaz y la protección de datos están preparadas, pero el servidor todavía no tiene credenciales para responder.
@@ -397,10 +390,10 @@ export function CoachChat({
 
           {!messages.length && (
             <div className="mx-auto flex max-w-xl flex-col items-center py-10 text-center">
-              <div className="flex h-14 w-14 items-center justify-center border border-ink bg-accent font-display text-xl font-black text-accent-ink">
+              <div className="flex h-14 w-14 items-center justify-center rounded-lg border border-border bg-accent text-xl font-semibold text-accent-ink">
                 C
               </div>
-              <h2 className="mt-5 font-display text-2xl font-black tracking-[-0.045em] text-ink">
+              <h2 className="mt-5 text-2xl font-semibold tracking-[-0.025em] text-ink">
                 Empieza por una duda real.
               </h2>
               <p className="mt-2 max-w-md text-sm leading-6 text-ink-mute">
@@ -412,7 +405,7 @@ export function CoachChat({
                     key={starter}
                     disabled={!apiReady || busy}
                     onClick={() => void sendMessage(starter)}
-                    className="min-h-14 border border-border bg-surface px-3 py-3 text-left text-xs font-semibold leading-5 text-ink transition hover:border-ink hover:bg-white disabled:opacity-45"
+                    className="min-h-14 rounded-lg border border-border bg-surface px-3 py-3 text-left text-xs font-semibold leading-5 text-ink transition hover:border-border hover:bg-white disabled:opacity-45"
                   >
                     {starter}
                   </button>
@@ -430,16 +423,9 @@ export function CoachChat({
               return (
                 <div key={message.id}>
                   <article
-                    className={`mb-4 ${
-                      message.role === "user"
-                        ? "ml-auto max-w-[88%] border border-ink bg-ink px-4 py-3 text-[var(--inverse-text)]"
-                        : "mr-auto max-w-[95%] border-l-4 border-signal bg-surface px-4 py-4 text-ink"
-                    }`}
+                    className={`mb-3 ${message.role === "user" ? "ml-auto max-w-[85%] rounded-2xl rounded-br-md bg-[#0a72e8] px-4 py-2.5 text-white" : "mr-auto max-w-[92%] rounded-2xl rounded-bl-md bg-surface-3 px-4 py-2.5 text-ink"}`}
                   >
-                    <p className={`mb-2 font-mono text-[8px] font-bold uppercase tracking-[0.12em] ${message.role === "user" ? "text-accent" : "text-signal"}`}>
-                      {message.role === "user" ? "Tú" : "Coach"}
-                    </p>
-                    <div className="whitespace-pre-wrap text-sm leading-6">{message.content}</div>
+                                        <div className="whitespace-pre-wrap text-[15px] leading-6">{message.content}</div>
                   </article>
                   {linkedProposal && (
                     <ProposalCard
@@ -453,8 +439,8 @@ export function CoachChat({
             })}
 
             {busy && (
-              <div className="mb-4 mr-auto max-w-[95%] border-l-4 border-accent bg-surface px-4 py-4">
-                <p className="font-mono text-[8px] font-bold uppercase tracking-[0.12em] text-accent-press">
+              <div className="mb-4 mr-auto max-w-[95%] rounded-xl border border-border bg-surface px-4 py-4">
+                <p className="text-xs font-bold text-ink-mute">
                   Coach
                 </p>
                 <div className="mt-3 flex gap-1.5" aria-label="Pensando">
@@ -468,9 +454,9 @@ export function CoachChat({
           </div>
         </div>
 
-        <form onSubmit={submit} className="border-t border-ink bg-surface p-3 sm:p-4">
+        <form onSubmit={submit} className="border-t border-border bg-surface p-3 sm:p-4">
           {error && (
-            <div className="mb-3 border-l-4 border-danger bg-red-50 px-3 py-2 text-xs leading-5 text-danger">
+            <div className="mb-3 rounded-lg bg-danger-soft px-3 py-2 text-xs leading-5 text-danger">
               {error}
             </div>
           )}
@@ -482,17 +468,17 @@ export function CoachChat({
               disabled={!apiReady || busy}
               rows={2}
               placeholder="Pregunta sobre tu rutina, técnica o progreso…"
-              className="min-h-[58px] max-h-40 resize-y border border-border bg-bg-elev-0 px-3 py-3 text-[16px] leading-5 text-ink outline-none placeholder:text-ink-faint focus:border-signal focus:shadow-focusring disabled:opacity-55"
+              className="min-h-[58px] max-h-40 resize-y rounded-lg border border-border bg-surface px-3 py-3 text-[16px] leading-5 text-ink outline-none placeholder:text-ink-faint focus:border-signal focus:shadow-focusring disabled:opacity-55"
             />
             <button type="submit" className="button-primary h-[58px] min-w-[58px] px-4" disabled={!input.trim() || !apiReady || busy} aria-label="Enviar mensaje">
               <span className="text-lg">↑</span>
             </button>
           </div>
-          <div className="mt-2 flex justify-between gap-3 font-mono text-[8px] uppercase tracking-[0.08em] text-ink-faint">
+          <div className="mt-2 flex justify-between gap-3 text-xs text-ink-faint">
             <span>Enter envía · Shift+Enter salta línea</span>
             <span>{input.length}/2400</span>
           </div>
-          <p className="mt-3 text-[10px] leading-4 text-ink-faint">
+          <p className="mt-3 text-xs leading-4 text-ink-faint">
             El Coach puede equivocarse. No introduzcas datos personales o médicos sensibles. Dolor,
             lesión o síntomas extraños requieren valoración profesional.
           </p>

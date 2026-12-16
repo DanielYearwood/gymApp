@@ -1,6 +1,9 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { createClient } from "@/lib/supabase/client";
 
+/** Fuerza estimada (Epley). */
+export const epley = (w: number, reps: number) => w * (1 + reps / 30);
+
 export type LastSet = {
   weight_kg: number | null;
   reps: number | null;
@@ -21,6 +24,8 @@ export type WorkoutExercise = {
   target_reps_max: number | null;
   notes: string | null;
   lastSets: LastSet[];
+  /** Mejores marcas previas (para detectar récords al terminar). */
+  best: { weightKg: number; e1rm: number } | null;
 };
 
 export type WorkoutDay = {
@@ -63,7 +68,8 @@ export function useWorkoutDay(dayId: string) {
       const exerciseIds: string[] = res.map((r: any) => r.exercise_id);
 
       // autorrelleno: últimas series registradas por ejercicio (RLS = propias)
-      const lastByExercise = new Map<string, LastSet[]>();
+      const lastByExercise = new Map<string, (LastSet & { set_number: number })[]>();
+      const bestByExercise = new Map<string, { weightKg: number; e1rm: number }>();
       if (exerciseIds.length) {
         const { data: logs } = await supabase
           .from("set_logs")
@@ -80,9 +86,18 @@ export function useWorkoutDay(dayId: string) {
             latestSession.set(l.exercise_id, l.session_id);
         }
         for (const l of (logs ?? []) as any[]) {
+          const w = Number(l.weight_kg);
+          if (l.weight_kg != null && l.reps != null && Number.isFinite(w)) {
+            const prev = bestByExercise.get(l.exercise_id) ?? { weightKg: 0, e1rm: 0 };
+            bestByExercise.set(l.exercise_id, {
+              weightKg: Math.max(prev.weightKg, w),
+              e1rm: Math.max(prev.e1rm, epley(w, l.reps)),
+            });
+          }
           if (latestSession.get(l.exercise_id) !== l.session_id) continue;
           const arr = lastByExercise.get(l.exercise_id) ?? [];
           arr.push({
+            set_number: l.set_number ?? arr.length + 1,
             weight_kg: l.weight_kg,
             reps: l.reps,
             rpe: l.rpe,
@@ -90,6 +105,9 @@ export function useWorkoutDay(dayId: string) {
           });
           lastByExercise.set(l.exercise_id, arr);
         }
+        // Las series de una sesión se guardan a la vez: se ordenan por número
+        // de serie para que el autorrelleno respete el orden real.
+        lastByExercise.forEach((arr) => arr.sort((a, b) => a.set_number - b.set_number));
       }
 
       const exercises: WorkoutExercise[] = res.map((r: any) => ({
@@ -105,6 +123,7 @@ export function useWorkoutDay(dayId: string) {
         target_reps_max: r.target_reps_max,
         notes: r.notes,
         lastSets: lastByExercise.get(r.exercise_id) ?? [],
+        best: bestByExercise.get(r.exercise_id) ?? null,
       }));
 
       return {

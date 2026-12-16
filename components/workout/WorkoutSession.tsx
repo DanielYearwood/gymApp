@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import {
+  epley,
   useSaveWorkout,
   useWorkoutDay,
   type SaveSetInput,
@@ -11,6 +12,56 @@ import {
   type WorkoutExercise,
 } from "@/lib/queries/workouts";
 import { ExerciseLogger, type SetRow } from "./ExerciseLogger";
+import { WorkoutSummary, type WorkoutSummaryData } from "./WorkoutSummary";
+import { BackLink } from "@/components/BackLink";
+
+/** Resumen del entreno recién guardado, con los récords frente al historial previo. */
+function buildSummary(
+  day: WorkoutDay,
+  sets: SaveSetInput[],
+  sessionId: string,
+  durationSeconds: number,
+): WorkoutSummaryData {
+  const exercises = day.exercises
+    .map((ex) => {
+      const own = sets.filter((s) => s.exerciseId === ex.exerciseId);
+      if (!own.length) return null;
+      const cardio = own.find((s) => s.duration_seconds != null);
+      const strength = own.filter((s) => s.duration_seconds == null);
+      let record: WorkoutSummaryData["exercises"][number]["record"] = null;
+      if (ex.best && strength.length) {
+        const topWeight = Math.max(...strength.map((s) => s.weight_kg ?? 0));
+        const topE1rm = Math.max(
+          ...strength.map((s) =>
+            s.weight_kg != null && s.reps != null ? epley(s.weight_kg, s.reps) : 0,
+          ),
+        );
+        if (topWeight > ex.best.weightKg) {
+          record = { kind: "weight", value: topWeight, previous: ex.best.weightKg };
+        } else if (topE1rm > ex.best.e1rm + 0.05) {
+          record = {
+            kind: "e1rm",
+            value: Math.round(topE1rm * 10) / 10,
+            previous: Math.round(ex.best.e1rm * 10) / 10,
+          };
+        }
+      }
+      return {
+        name: ex.name_es ?? ex.name,
+        sets: strength.map((s) => ({ weight: s.weight_kg, reps: s.reps })),
+        minutes: cardio ? Math.round((cardio.duration_seconds ?? 0) / 60) : null,
+        record,
+      };
+    })
+    .filter((e): e is NonNullable<typeof e> => e !== null);
+  return {
+    sessionId,
+    dayName: day.name,
+    routineName: day.routineName,
+    durationSeconds,
+    exercises,
+  };
+}
 
 type Draft = { state: Record<string, SetRow[]>; startedAt: number };
 
@@ -25,17 +76,33 @@ function autofillRows(ex: WorkoutExercise): SetRow[] {
       last?.duration_seconds != null
         ? String(Math.round(last.duration_seconds / 60))
         : "";
-    return [{ weight: "", reps: "", rpe: "", minutes: mins, done: false }];
+    return [
+      {
+        weight: "",
+        reps: "",
+        rpe: "",
+        minutes: "",
+        done: false,
+        prev: mins ? { weight: "", reps: "", rpe: "", minutes: mins } : undefined,
+      },
+    ];
   }
   const n = Math.max(ex.target_sets ?? 0, ex.lastSets.length, 1);
   return Array.from({ length: n }, (_, i) => {
     const last = ex.lastSets[i];
     return {
-      weight: last?.weight_kg != null ? String(last.weight_kg) : "",
-      reps: last?.reps != null ? String(last.reps) : "",
-      rpe: last?.rpe != null ? String(last.rpe) : "",
+      weight: "",
+      reps: "",
+      rpe: "",
       minutes: "",
       done: false,
+      prev: last
+        ? {
+            weight: last.weight_kg != null ? String(last.weight_kg) : "",
+            reps: last.reps != null ? String(last.reps) : "",
+            rpe: last.rpe != null ? String(last.rpe) : "",
+          }
+        : undefined,
     };
   });
 }
@@ -55,9 +122,7 @@ export function WorkoutSession({ dayId }: { dayId: string }) {
   if (error || !data) {
     return (
       <div className="flex flex-col gap-4">
-        <Link href="/routines" className="kicker-accent">
-          &lt; Salir
-        </Link>
+        <BackLink href="/routines" label="Plan" />
         <p className="text-sm text-danger">No se pudo cargar el día.</p>
       </div>
     );
@@ -68,6 +133,7 @@ export function WorkoutSession({ dayId }: { dayId: string }) {
 function SessionBody({ day }: { day: WorkoutDay }) {
   const router = useRouter();
   const save = useSaveWorkout();
+  const [summary, setSummary] = useState<WorkoutSummaryData | null>(null);
 
   // Estado inicial: borrador guardado (si existe) fusionado con el día actual;
   // si no, autorrelleno de la última sesión.
@@ -236,14 +302,15 @@ function SessionBody({ day }: { day: WorkoutDay }) {
       return;
 
     try {
-      await save.mutateAsync({
+      const durationSeconds = Math.min(elapsed, MAX_SESSION_SECONDS);
+      const result = await save.mutateAsync({
         dayId: day.id,
-        durationSeconds: Math.min(elapsed, MAX_SESSION_SECONDS),
+        durationSeconds,
         sets,
       });
       clearDraft();
-      router.replace("/history");
-      router.refresh();
+      setSummary(buildSummary(day, sets, result.sessionId, durationSeconds));
+      window.scrollTo({ top: 0 });
     } catch (error) {
       const message =
         typeof error === "object" && error && "message" in error
@@ -261,6 +328,8 @@ function SessionBody({ day }: { day: WorkoutDay }) {
     }
   }
 
+  if (summary) return <WorkoutSummary data={summary} />;
+
   function onDiscard() {
     if (!window.confirm("¿Descartar este entreno? Se perderá lo registrado."))
       return;
@@ -272,23 +341,22 @@ function SessionBody({ day }: { day: WorkoutDay }) {
   const ss = String(elapsed % 60).padStart(2, "0");
 
   return (
-    <div className="flex flex-col gap-7">
-      <div className="flex min-h-11 items-center justify-between border-b border-ink/20 pb-3">
-        <Link href="/routines" className="kicker-accent">
-          ← Salir del modo sesión
-        </Link>
-        <span className="border border-ink bg-inverse px-3 py-2 font-mono text-sm font-semibold tabular-nums text-[var(--inverse-text)]">
+    <div className="flex flex-col gap-5" data-session>
+      <div className="sticky top-0 z-20 -mx-4 flex items-center justify-between bg-bg/85 px-4 pb-2 pt-[calc(8px+env(safe-area-inset-top))] backdrop-blur-xl sm:-mx-6 sm:px-6">
+        <BackLink href="/routines" label="Plan" />
+        <span
+          className="rounded-full bg-surface-3 px-3 py-1.5 text-[15px] font-semibold tabular-nums text-ink"
+          aria-label="Tiempo de sesión"
+        >
           {mm}:{ss}
         </span>
       </div>
 
-      <div className="border-b border-ink pb-6">
-        <p className="kicker-accent">Sesión en curso · {day.routineName}</p>
-        <h1 className="mt-3 font-display text-[clamp(2.5rem,10vw,4.75rem)] font-black leading-[0.88] tracking-[-0.065em] text-ink">
-          {day.name}
-        </h1>
-        <p className="mt-5 border-l-4 border-signal pl-3 font-mono text-[9px] font-semibold uppercase leading-5 tracking-[0.12em] text-ink-mute">
-          Borrador automático · puedes salir y volver sin perder series
+      <div className="-mt-3">
+        <p className="kicker">{day.routineName}</p>
+        <h1 className="page-title">{day.name}</h1>
+        <p className="mt-1.5 text-[13px] text-ink-mute">
+          Se guarda solo: puedes salir y volver sin perder las series.
         </p>
       </div>
 
@@ -308,28 +376,28 @@ function SessionBody({ day }: { day: WorkoutDay }) {
         </div>
       )}
 
-      <div className="sticky bottom-[calc(12px+env(safe-area-inset-bottom))] z-20 border border-ink bg-inverse p-2 shadow-hero">
+      <button
+        onClick={onDiscard}
+        className="mx-auto min-h-11 px-3 text-[15px] font-medium text-danger"
+      >
+        Descartar entreno
+      </button>
+      <div className="sticky bottom-0 z-20 -mx-4 border-t border-border bg-white/85 px-4 pb-[calc(10px+env(safe-area-inset-bottom))] pt-2.5 backdrop-blur-xl sm:-mx-6 sm:px-6">
         <button
           onClick={onFinish}
           disabled={save.isPending}
           className="button-primary w-full"
         >
           {save.isPending
-            ? "Guardando"
-            : `Finalizar · ${totalWithData} ${totalWithData === 1 ? "serie" : "series"}`}
+            ? "Guardando…"
+            : `Terminar y guardar · ${totalWithData} ${totalWithData === 1 ? "serie" : "series"}`}
         </button>
         {totalDone > totalWithData && (
-          <p className="px-2 pb-1 pt-2 text-center font-mono text-[8px] uppercase tracking-[0.08em] text-[#b8beb9]">
+          <p className="pt-1.5 text-center text-xs text-ink-mute">
             Las filas vacías marcadas no se guardarán
           </p>
         )}
       </div>
-      <button
-        onClick={onDiscard}
-        className="mx-auto min-h-11 -mt-3 font-mono text-[9px] font-semibold uppercase tracking-[0.12em] text-ink-mute transition hover:text-danger"
-      >
-        Descartar entreno
-      </button>
     </div>
   );
 }

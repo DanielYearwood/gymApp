@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BackLink } from "@/components/BackLink";
 import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { ExerciseGif } from "@/components/ExerciseGif";
@@ -32,19 +33,16 @@ export default async function ExerciseDetailPage({
   const returnTo = safeReturnPath(searchParams.from);
 
   return (
-    <article className="flex flex-col gap-8">
-      <Link href={returnTo} className="kicker-accent min-h-11 border-b border-ink/20 pb-3">
-        ← {returnLabel(returnTo)}
-      </Link>
+    <article className="flex flex-col gap-6">
+      <BackLink href={returnTo} label={returnLabel(returnTo)} />
 
       <div className="grid gap-6 md:grid-cols-[1fr_0.92fr] md:items-end">
         <div className="order-2 md:order-1">
-          <p className="kicker-accent">Ficha de movimiento</p>
-          <h1 className="mt-3 font-display text-[clamp(2.5rem,9vw,5rem)] font-black leading-[0.86] tracking-[-0.065em] text-ink">
+          <h1 className="text-[28px] font-semibold leading-tight tracking-[-0.025em] text-ink">
             {title}
           </h1>
           {meta && (
-            <p className="mt-5 border-l-4 border-signal pl-3 font-mono text-[9px] font-semibold uppercase leading-5 tracking-[0.12em] text-ink-mute">
+            <p className="mt-1.5 text-[15px] text-ink-mute">
               {meta}
             </p>
           )}
@@ -67,7 +65,7 @@ export default async function ExerciseDetailPage({
           {primary.map((m) => (
             <span
               key={`p-${m}`}
-              className="inline-flex min-h-9 items-center border border-ink bg-accent px-3 text-xs font-semibold text-ink"
+              className="inline-flex min-h-9 items-center rounded-lg border border-border bg-accent px-3 text-xs font-semibold text-ink"
             >
               {esMuscle(m)}
             </span>
@@ -75,7 +73,7 @@ export default async function ExerciseDetailPage({
           {secondary.map((m) => (
             <span
               key={`s-${m}`}
-              className="inline-flex min-h-9 items-center border border-border bg-surface px-3 text-xs font-medium text-ink-mute"
+              className="inline-flex min-h-9 items-center rounded-lg border border-border bg-surface px-3 text-xs font-medium text-ink-mute"
             >
               {esMuscle(m)}
             </span>
@@ -84,12 +82,12 @@ export default async function ExerciseDetailPage({
       )}
 
       {instructions.length > 0 && (
-        <section className="flex flex-col gap-4 border-t border-ink pt-5">
+        <section className="flex flex-col gap-4 border-t border-border pt-5">
           <h2 className="rule-label">Ejecución</h2>
           <ol className="grid gap-x-8 gap-y-5 sm:grid-cols-2">
             {instructions.map((step: string, i: number) => (
-              <li key={i} className="grid grid-cols-[32px_1fr] gap-3 border-b border-ink/15 pb-4">
-                <span className="font-mono text-[10px] font-bold tabular-nums text-accent-press">
+              <li key={i} className="grid grid-cols-[32px_1fr] gap-3 border-b border-border pb-4">
+                <span className="text-xs font-bold tabular-nums text-ink-mute">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <span className="pt-0.5 text-[15px] leading-relaxed text-ink">
@@ -102,9 +100,9 @@ export default async function ExerciseDetailPage({
       )}
 
       {ex.tips && (
-        <section className="border border-ink bg-inverse p-5 text-[var(--inverse-text)]">
-          <h2 className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-accent">Clave técnica</h2>
-          <p className="mt-2 text-[15px] leading-relaxed text-[var(--inverse-text)]">{ex.tips}</p>
+        <section className="rounded-xl bg-warning-soft p-5">
+          <h2 className="text-[13px] font-semibold text-warning">Clave técnica</h2>
+          <p className="mt-1.5 text-[15px] leading-relaxed text-ink">{ex.tips}</p>
         </section>
       )}
     </article>

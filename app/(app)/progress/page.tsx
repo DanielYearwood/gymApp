@@ -15,6 +15,7 @@ import {
   useExercisesWithLogs,
 } from "@/lib/queries/progress";
 import { PageIntro } from "@/components/PageIntro";
+import { BodyweightCard } from "@/components/progress/BodyweightCard";
 
 const RANGES = [
   { label: "30d", days: 30 },
@@ -39,13 +40,14 @@ export default function ProgressPage() {
   if (!isLoading && exercises && exercises.length === 0) {
     return (
       <div className="flex flex-col gap-8">
-        <PageIntro eyebrow="Rendimiento" title="La señal." description="Tu evolución aparece cuando registras sesiones." />
+        <PageIntro title="Progreso" description="Tu evolución aparece cuando registras sesiones." />
         <div className="panel p-8 text-center">
           <p className="text-ink-mute">Aún no hay datos.</p>
           <p className="mt-1 text-sm text-ink-faint">
             Registra una sesión de entreno y tu progreso aparecerá aquí.
           </p>
         </div>
+        <BodyweightCard />
       </div>
     );
   }
@@ -63,7 +65,7 @@ export default function ProgressPage() {
 
   return (
     <div className="flex flex-col gap-8">
-      <PageIntro eyebrow="Rendimiento" title="La señal." description="Compara cargas, volumen y fuerza estimada sin ruido." />
+      <PageIntro title="Progreso" description="Cargas, récords y peso corporal." />
 
       <div className="panel flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:justify-between">
         <select
@@ -77,15 +79,15 @@ export default function ProgressPage() {
             </option>
           ))}
         </select>
-        <div className="flex gap-2">
+        <div className="flex gap-0.5 rounded-lg bg-surface-3 p-0.5">
           {RANGES.map((r) => (
             <button
               key={r.days}
               onClick={() => setDays(r.days)}
               className={
                 days === r.days
-                  ? "min-h-10 border border-ink bg-inverse px-3 font-mono text-[10px] font-bold uppercase tracking-[0.08em] text-[var(--inverse-text)]"
-                  : "min-h-10 border border-border bg-bg-0 px-3 font-mono text-[10px] font-semibold uppercase tracking-[0.08em] text-ink-mute"
+                  ? "min-h-9 rounded-md bg-surface px-3 text-[13px] font-semibold text-ink shadow-[0_1px_3px_rgba(0,0,0,0.12)]"
+                  : "min-h-9 rounded-md px-3 text-[13px] font-medium text-ink-mute"
               }
             >
               {r.label}
@@ -94,46 +96,43 @@ export default function ProgressPage() {
         </div>
       </div>
 
-      <div className="grid grid-cols-2 border-l border-t border-ink sm:grid-cols-4">
-        {stats.map((s, index) => (
-          <div key={s.label} className="relative min-h-[116px] border-b border-r border-ink bg-surface p-4">
-            <span className="absolute right-3 top-3 font-mono text-[8px] font-bold text-accent-press">0{index + 1}</span>
-            <div className="flex items-baseline gap-1">
-              <span className="font-display text-3xl font-black tabular-nums tracking-[-0.05em] text-ink">
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+        {stats.map((s) => (
+          <div key={s.label} className="panel p-4">
+            <div className="text-[13px] text-ink-mute">{s.label}</div>
+            <div className="mt-2 flex items-baseline gap-1">
+              <span className="text-[26px] font-semibold tabular-nums tracking-[-0.02em] text-ink">
                 {s.value}
               </span>
               {s.unit && (
-                <span className="font-mono text-[11px] text-ink-faint">
+                <span className="text-[13px] text-ink-faint">
                   {s.unit}
                 </span>
               )}
-            </div>
-            <div className="mt-3 font-mono text-[9px] font-semibold uppercase tracking-[0.12em] text-ink-mute">
-              {s.label}
             </div>
           </div>
         ))}
       </div>
 
       <div className="panel p-4 sm:p-6">
-        <p className="mb-5 rule-label">e1RM estimado</p>
+        <p className="mb-4 section-title">Fuerza estimada (e1RM)</p>
         {mounted && prog && prog.points.length > 1 ? (
           <ResponsiveContainer width="100%" height={220}>
             <LineChart
               data={prog.points}
               margin={{ top: 5, right: 8, bottom: 0, left: -16 }}
             >
-              <CartesianGrid stroke="#c4c7bd" vertical={false} />
+              <CartesianGrid stroke="#ececf0" vertical={false} />
               <XAxis
                 dataKey="day"
                 tickFormatter={(d: string) => `${d.slice(8, 10)}/${d.slice(5, 7)}`}
-                stroke="#535c58"
+                stroke="#6e6e73"
                 fontSize={10}
                 tickLine={false}
-                axisLine={{ stroke: "#c4c7bd" }}
+                axisLine={{ stroke: "#e3e3e8" }}
               />
               <YAxis
-                stroke="#535c58"
+                stroke="#6e6e73"
                 fontSize={10}
                 width={40}
                 tickLine={false}
@@ -141,33 +140,35 @@ export default function ProgressPage() {
               />
               <Tooltip
                 contentStyle={{
-                  background: "#151b1a",
-                  border: "1px solid #151b1a",
-                  borderRadius: 0,
+                  background: "#ffffff",
+                  border: "1px solid #e3e3e8",
+                  borderRadius: 10,
+                  boxShadow: "0 10px 15px -3px rgba(0,0,0,0.08)",
                   fontSize: 12,
                 }}
-                labelStyle={{ color: "#b9c0bc" }}
-                itemStyle={{ color: "#ff6138" }}
+                labelStyle={{ color: "#6e6e73" }}
+                itemStyle={{ color: "#1d2430" }}
                 formatter={(v: number) => [`${v} kg`, "e1RM"]}
               />
               <Line
                 type="monotone"
                 dataKey="e1rm"
-                stroke="#ff6138"
-                strokeWidth={3}
-                dot={{ r: 3, fill: "#ff6138", strokeWidth: 0 }}
+                stroke="#0066cc"
+                strokeWidth={2.5}
+                dot={{ r: 3, fill: "#0066cc", strokeWidth: 0 }}
                 activeDot={{ r: 5 }}
               />
             </LineChart>
           </ResponsiveContainer>
         ) : (
-          <div className="flex h-[180px] items-center justify-center text-center font-mono text-[11px] uppercase tracking-kicker text-ink-faint">
+          <div className="flex h-[180px] items-center justify-center text-center text-[13px] text-ink-faint">
             {prog && prog.points.length === 1
               ? "Solo una sesión todavía"
               : "Sin datos en este rango"}
           </div>
         )}
       </div>
+      <BodyweightCard />
     </div>
   );
 }

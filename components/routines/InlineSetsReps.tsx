@@ -7,7 +7,7 @@ import {
 } from "@/lib/queries/routines";
 
 const numCls =
-  "min-h-10 w-12 border border-border bg-bg-0 px-1 py-1 text-center font-mono text-[13px] tabular-nums text-ink outline-none focus:border-signal focus:shadow-focusring";
+  "h-10 w-14 rounded-lg bg-surface-3 px-1 text-center text-[16px] font-medium tabular-nums text-ink outline-none transition-colors focus:bg-surface focus:shadow-focusring";
 
 export function InlineSetsReps({
   routineId,
@@ -53,7 +53,7 @@ export function InlineSetsReps({
         aria-label="Series"
         className={numCls}
       />
-      <span className="font-mono text-[11px] text-ink-faint">×</span>
+      <span className="text-[13px] text-ink-faint">×</span>
       <input
         inputMode="numeric"
         value={rmin}
@@ -63,7 +63,7 @@ export function InlineSetsReps({
         aria-label="Reps mínimas"
         className={numCls}
       />
-      <span className="font-mono text-[11px] text-ink-faint">–</span>
+      <span className="text-[13px] text-ink-faint">–</span>
       <input
         inputMode="numeric"
         value={rmax}
@@ -73,7 +73,7 @@ export function InlineSetsReps({
         aria-label="Reps máximas"
         className={numCls}
       />
-      <span className="font-mono text-[10px] uppercase tracking-[0.1em] text-ink-faint">
+      <span className="text-xs text-ink-faint">
         series · reps
       </span>
       <input
@@ -81,7 +81,7 @@ export function InlineSetsReps({
         onChange={(e) => setNotes(e.target.value)}
         onBlur={() => save({ notes: notes.trim() === "" ? null : notes.trim() })}
         placeholder="Notas…"
-        className="min-h-10 min-w-0 flex-1 basis-full border border-border bg-bg-0 px-3 py-2 text-[13px] text-ink outline-none placeholder:text-ink-faint focus:border-signal focus:shadow-focusring"
+        className="min-h-10 min-w-0 flex-1 basis-full rounded-lg bg-surface-3 px-3 py-2 text-[16px] text-ink outline-none transition-colors placeholder:text-ink-faint focus:bg-surface focus:shadow-focusring sm:text-[14px]"
       />
     </div>
   );

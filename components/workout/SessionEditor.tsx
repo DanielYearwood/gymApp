@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { BackLink } from "@/components/BackLink";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import {
@@ -21,9 +21,8 @@ function fmtDate(iso: string) {
 }
 
 const inp =
-  "min-h-10 w-full border border-border bg-bg-0 px-1 py-1.5 text-center font-mono text-[14px] tabular-nums text-ink outline-none focus:border-signal focus:shadow-focusring";
-const head =
-  "text-center font-mono text-[10px] uppercase tracking-[0.08em] text-ink-faint";
+  "min-h-11 w-full rounded-lg bg-surface-3 px-1 text-center text-[16px] font-medium tabular-nums text-ink outline-none transition-colors placeholder:text-ink-faint focus:bg-surface focus:shadow-focusring";
+const head = "text-center text-xs font-medium text-ink-mute";
 
 export function SessionEditor({ id }: { id: string }) {
   const router = useRouter();
@@ -41,23 +40,19 @@ export function SessionEditor({ id }: { id: string }) {
   if (error || !data) {
     return (
       <div className="flex flex-col gap-4">
-        <Link href="/history" className="kicker-accent">
-          &lt; Historial
-        </Link>
+        <BackLink href="/history" label="Diario" />
         <p className="text-sm text-danger">No se pudo cargar la sesión.</p>
       </div>
     );
   }
 
   return (
-    <div className="flex flex-col gap-8">
-      <div className="flex min-h-11 items-center justify-between border-b border-ink/20 pb-3">
-        <Link href="/history" className="kicker-accent">
-          ← Volver al diario
-        </Link>
+    <div className="flex flex-col gap-5">
+      <div className="flex min-h-11 items-center justify-between">
+        <BackLink href="/history" label="Diario" />
         <button
           onClick={async () => {
-            if (window.confirm("¿Borrar esta sesión entera?")) {
+            if (window.confirm("¿Borrar esta sesión entera? No se puede deshacer.")) {
               try {
                 await delSession.mutateAsync(data.id);
                 router.replace("/history");
@@ -66,18 +61,18 @@ export function SessionEditor({ id }: { id: string }) {
               }
             }
           }}
-          className="min-h-10 font-mono text-[9px] font-semibold uppercase tracking-[0.12em] text-ink-mute transition hover:text-danger"
+          className="min-h-11 px-2 text-[15px] font-medium text-danger"
         >
           Borrar sesión
         </button>
       </div>
 
-      <div className="border-b border-ink pb-6">
-        <p className="kicker-accent">{data.routineName ?? "Sesión"}</p>
-        <h1 className="page-title mt-3">
+      <div className="-mt-4">
+        <p className="kicker">{data.routineName ?? "Sesión"}</p>
+        <h1 className="page-title">
           {data.dayName ?? "Sesión"}
         </h1>
-        <p className="mt-4 border-l-4 border-signal pl-3 font-mono text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-mute">
+        <p className="mt-1 text-[15px] text-ink-mute first-letter:uppercase">
           {fmtDate(data.performed_at)}
         </p>
       </div>
@@ -88,14 +83,14 @@ export function SessionEditor({ id }: { id: string }) {
           return (
             <section
               key={ex.exerciseId}
-              className="border border-ink bg-surface p-4 shadow-card sm:p-5"
+              className="panel p-4 sm:p-5"
             >
-              <div className="mb-4 border-b border-ink/20 pb-3 font-display text-lg font-extrabold tracking-[-0.04em] text-ink">
+              <div className="mb-3 text-[17px] font-semibold leading-snug text-ink">
                 {ex.name}
               </div>
               {!isCardio && (
-                <div className="mb-1 grid grid-cols-[24px_1fr_1fr_1fr_34px] items-center gap-2 px-1">
-                  <span className="text-center font-mono text-[10px] text-ink-faint">
+                <div className="mb-1 grid grid-cols-[22px_1fr_1fr_1fr_40px] items-center gap-2 px-1">
+                  <span className="text-center text-xs text-ink-faint">
                     #
                   </span>
                   <span className={head}>Kg</span>
@@ -153,9 +148,12 @@ function EditableSet({
 
   const DeleteBtn = (
     <button
-      onClick={() => delSet.mutate({ sessionId, setId: set.id })}
-      aria-label="Borrar serie"
-      className="flex h-10 w-10 items-center justify-center border border-border bg-bg-0 font-mono text-sm text-ink-mute transition hover:border-danger hover:text-danger"
+      onClick={() => {
+        if (window.confirm(`¿Borrar la serie ${set.set_number}?`))
+          delSet.mutate({ sessionId, setId: set.id });
+      }}
+      aria-label={`Borrar serie ${set.set_number}`}
+      className="flex h-10 w-10 items-center justify-center rounded-full text-lg text-ink-mute transition-colors hover:bg-danger-soft hover:text-danger"
     >
       ×
     </button>
@@ -164,7 +162,7 @@ function EditableSet({
   if (isCardio) {
     return (
       <div className="flex items-center gap-2">
-        <span className="w-6 text-center font-mono text-[13px] tabular-nums text-ink-faint">
+        <span className="w-6 text-center text-[13px] tabular-nums text-ink-faint">
           {set.set_number}
         </span>
         <input
@@ -175,9 +173,9 @@ function EditableSet({
             const m = numI(mins);
             save({ duration_seconds: m != null ? m * 60 : null });
           }}
-          className="min-h-10 w-20 border border-border bg-bg-0 px-2 py-1.5 text-center font-mono text-[14px] tabular-nums text-ink outline-none focus:border-signal focus:shadow-focusring"
+          className="min-h-11 w-20 rounded-lg bg-surface-3 px-2 text-center text-[16px] font-medium tabular-nums text-ink outline-none focus:bg-surface focus:shadow-focusring"
         />
-        <span className="font-mono text-[10px] uppercase tracking-[0.1em] text-ink-mute">
+        <span className="text-xs text-ink-mute">
           min
         </span>
         <span className="ml-auto">{DeleteBtn}</span>
@@ -186,8 +184,8 @@ function EditableSet({
   }
 
   return (
-    <div className="grid grid-cols-[24px_1fr_1fr_1fr_34px] items-center gap-2">
-      <span className="text-center font-mono text-[13px] tabular-nums text-ink-faint">
+    <div className="grid grid-cols-[22px_1fr_1fr_1fr_40px] items-center gap-2">
+      <span className="text-center text-[13px] tabular-nums text-ink-faint">
         {set.set_number}
       </span>
       <input

@@ -22,11 +22,10 @@ export default function RoutinesPage() {
   return (
     <div className="flex flex-col gap-8">
       <PageIntro
-        eyebrow="Programación"
-        title="El plan."
+        title="Plan"
         count={data ? data.length : "—"}
         countLabel={data && data.length === 1 ? "rutina" : "rutinas"}
-        description="Tus semanas de trabajo y la rutina compartida, en un solo índice."
+        description="Tus rutinas y la que compartís."
         action={<button
           onClick={onCreate}
           disabled={create.isPending}
@@ -41,13 +40,13 @@ export default function RoutinesPage() {
       )}
 
       {isLoading ? (
-        <div className="flex flex-col border-t border-ink">
+        <div className="flex flex-col border-t border-border">
           {Array.from({ length: 3 }).map((_, i) => (
-            <div key={i} className="h-24 animate-pulse border border-border bg-surface-3" />
+            <div key={i} className="h-24 animate-pulse rounded-lg border border-border bg-surface-3" />
           ))}
         </div>
       ) : data && data.length > 0 ? (
-        <div className="flex flex-col gap-3">
+        <div className="panel divide-y divide-border overflow-hidden">
           {data.map((r) => (
             <RoutineCard key={r.id} r={r} />
           ))}
