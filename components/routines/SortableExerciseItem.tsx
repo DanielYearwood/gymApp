@@ -38,9 +38,7 @@ export function SortableExerciseItem({
     <div
       ref={setNodeRef}
       style={{ transform: CSS.Transform.toString(transform), transition }}
-      className={`border-b border-border bg-transparent py-3 ${
- isDragging ? "z-10 opacity-60 shadow-card" : ""
- }`}
+      className={`border-b border-border bg-transparent py-3 ${isDragging ? "z-10 opacity-60 shadow-card" : ""}`}
     >
       <div className="flex items-start gap-2.5">
         {!readOnly && <button

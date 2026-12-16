@@ -48,7 +48,7 @@ export default function ExercisesPage() {
       )}
 
       {isLoading ? (
-        <div className="grid grid-cols-2 gap-px rounded-lg border border-border bg-ink/20 sm:grid-cols-3">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
           {Array.from({ length: 9 }).map((_, i) => (
             <div
               key={i}
@@ -57,7 +57,7 @@ export default function ExercisesPage() {
           ))}
         </div>
       ) : data && data.length > 0 ? (
-        <div className="grid grid-cols-2 gap-px rounded-lg border border-border bg-ink/20 sm:grid-cols-3">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
           {data.map((ex) => (
             <ExerciseCard key={ex.id} ex={ex} />
           ))}

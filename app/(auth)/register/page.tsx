@@ -3,7 +3,7 @@ import { AuthFrame } from "@/components/AuthFrame";
 
 export default function RegisterPage() {
   return (
-    <AuthFrame eyebrow="Acceso" title={<>Registro<br />cerrado.</>} description="Esta app es privada y las cuentas ya están creadas. Si necesitas acceso, habla con el administrador.">
+    <AuthFrame title="Registro cerrado" description="Esta app es privada y las cuentas ya están creadas. Si necesitas acceso, habla con el administrador.">
       <Link
         href="/login"
         className="button-primary w-full"

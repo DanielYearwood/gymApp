@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useExercises } from "@/lib/queries/exercises";
 import { ExerciseFilters } from "@/components/ExerciseFilters";
 import { esMuscle } from "@/lib/i18n";
@@ -29,16 +29,34 @@ export function ExercisePicker({
 
   const { data, isLoading } = useExercises({ q: debouncedQ, muscle, equipment });
 
+  // En móvil, el gesto o botón "atrás" debe cerrar el selector, no salir de la
+  // rutina. Se añade una entrada al historial mientras está abierto.
+  const onCloseRef = useRef(onClose);
+  onCloseRef.current = onClose;
+  useEffect(() => {
+    if (!open) return;
+    window.history.pushState({ picker: true }, "");
+    const onPop = () => onCloseRef.current();
+    window.addEventListener("popstate", onPop);
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      window.removeEventListener("popstate", onPop);
+      document.body.style.overflow = prevOverflow;
+      if (window.history.state?.picker) window.history.back();
+    };
+  }, [open]);
+
   if (!open) return null;
 
   return (
-    <div className="fixed inset-0 z-40 bg-inverse/70 p-0 backdrop-blur-sm sm:p-4" role="dialog" aria-modal="true" aria-label={title}>
-      <div className="mx-auto flex h-[100dvh] w-full max-w-3xl flex-col border-border bg-bg sm:h-[calc(100dvh-2rem)] sm:border">
-        <div className="flex items-center justify-between border-b border-border bg-bg-0 px-5 py-3.5">
-          <p className="kicker-accent">{title}</p>
+    <div className="fixed inset-0 z-40 bg-black/30 p-0 backdrop-blur-sm sm:p-4" role="dialog" aria-modal="true" aria-label={title}>
+      <div className="mx-auto flex h-[100dvh] w-full max-w-3xl flex-col overflow-hidden bg-bg pt-[env(safe-area-inset-top)] sm:h-[calc(100dvh-2rem)] sm:rounded-xl sm:border sm:border-border sm:pt-0">
+        <div className="flex items-center justify-between border-b border-border bg-surface px-5 py-2">
+          <p className="section-title">{title}</p>
           <button
             onClick={onClose}
-            className="min-h-11 border-l border-border pl-4 text-xs font-semibold text-ink-mute transition hover:text-ink"
+            className="min-h-11 px-2 text-[15px] font-medium text-signal"
           >
             Cerrar
           </button>
@@ -55,9 +73,9 @@ export function ExercisePicker({
           />
         </div>
 
-        <div className="flex-1 overflow-y-auto px-5 pb-10">
+        <div className="flex-1 overflow-y-auto overscroll-contain px-5 pb-[calc(40px+env(safe-area-inset-bottom))]">
           {isLoading ? (
-            <div className="grid grid-cols-2 gap-px rounded-lg border border-border bg-ink/20 sm:grid-cols-3">
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
               {Array.from({ length: 9 }).map((_, i) => (
                 <div
                   key={i}
@@ -66,7 +84,7 @@ export function ExercisePicker({
               ))}
             </div>
           ) : (
-            <div className="grid grid-cols-2 gap-px rounded-lg border border-border bg-ink/20 sm:grid-cols-3">
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
               {data?.map((ex) => (
                 <button
                   key={ex.id}

@@ -32,18 +32,14 @@ export function ExerciseGif({
       <img
         src={start}
         alt={alt}
-        className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-300 ${
- showEnd && end ? "opacity-0" : "opacity-100"
- }`}
+        className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-300 ${showEnd && end ? "opacity-0" : "opacity-100"}`}
       />
       {end && (
         <img
           src={end}
           alt=""
           aria-hidden
-          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-300 ${
- showEnd ? "opacity-100" : "opacity-0"
- }`}
+          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-300 ${showEnd ? "opacity-100" : "opacity-0"}`}
         />
       )}
     </div>

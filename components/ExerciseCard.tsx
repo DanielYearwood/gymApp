@@ -8,7 +8,7 @@ export function ExerciseCard({ ex }: { ex: ExerciseListItem }) {
   return (
     <Link
       href={`/exercises/${encodeURIComponent(ex.slug)}`}
-      className="group relative flex flex-col overflow-hidden bg-surface transition hover:bg-bg-0"
+      className="group relative flex flex-col overflow-hidden rounded-xl border border-border bg-surface transition-shadow hover:shadow-[0_2px_3px_-1px_rgba(0,0,0,0.1),0_0_0_1px_rgba(25,28,33,0.08)]"
     >
       <div className="aspect-square overflow-hidden border-b border-border bg-surface-3">
         {ex.image_start && (
@@ -16,16 +16,15 @@ export function ExerciseCard({ ex }: { ex: ExerciseListItem }) {
             src={ex.image_start}
             alt=""
             loading="lazy"
-            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+            className="h-full w-full object-cover"
           />
         )}
       </div>
-      <span className="absolute right-2 top-2 flex h-7 w-7 items-center justify-center bg-inverse text-xs text-[var(--inverse-text)] transition group-hover:bg-accent group-hover:text-ink" aria-hidden>↗</span>
       <div className="flex min-h-[86px] flex-col gap-1 p-3">
-        <div className="line-clamp-2 text-[15px] font-semibold leading-[1.05] tracking-[-0.025em] text-ink">
+        <div className="line-clamp-2 text-[15px] font-medium leading-snug text-ink">
           {ex.name_es ?? ex.name}
         </div>
-        <div className="mt-auto pt-2 text-xs font-semibold text-ink-mute">
+        <div className="mt-auto pt-1 text-[13px] text-ink-mute">
           {meta}
         </div>
       </div>

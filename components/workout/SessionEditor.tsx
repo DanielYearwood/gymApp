@@ -77,7 +77,7 @@ export function SessionEditor({ id }: { id: string }) {
         <h1 className="page-title mt-3">
           {data.dayName ?? "Sesión"}
         </h1>
-        <p className="mt-4 border-l-4 border-signal pl-3 text-xs font-semibold text-ink-mute">
+        <p className="mt-4 text-xs font-semibold text-ink-mute">
           {fmtDate(data.performed_at)}
         </p>
       </div>

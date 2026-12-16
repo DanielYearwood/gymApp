@@ -33,13 +33,13 @@ export default function ForgotPasswordPage() {
   }
 
   return (
-    <AuthFrame eyebrow="Recuperar acceso" title={<>Cambia tu<br />contraseña.</>} description="Introduce tu usuario. Te enviaremos un enlace al correo asociado; nunca mostraremos esa dirección aquí.">
+    <AuthFrame title="Recupera tu contraseña" description="Introduce tu usuario. Te enviaremos un enlace al correo asociado; nunca mostraremos esa dirección aquí.">
       {sent ? (
-        <section className="rounded-xl border border-border bg-surface p-5 shadow-card">
-          <div className="flex h-11 w-11 items-center justify-center bg-inverse text-xl text-accent">
+        <section>
+          <div className="flex h-11 w-11 items-center justify-center rounded-full bg-success-soft text-xl text-success">
             ✓
           </div>
-          <h2 className="mt-4 text-xl font-bold text-ink">
+          <h2 className="mt-4 section-title">
             Revisa tu correo
           </h2>
           <p className="mt-2 text-sm leading-6 text-ink-mute">
@@ -57,7 +57,7 @@ export default function ForgotPasswordPage() {
       ) : (
         <form
           onSubmit={onSubmit}
-          className="flex flex-col gap-4 border-t border-border pt-6"
+          className="flex flex-col gap-4"
         >
           <div>
             <label
@@ -84,7 +84,7 @@ export default function ForgotPasswordPage() {
           {error && (
             <p
               role="alert"
-              className="border-l-4 border-danger bg-[rgba(199,45,39,0.09)] px-4 py-3 text-sm text-danger"
+              className="rounded-lg bg-danger-soft px-4 py-3 text-sm text-danger"
             >
               {error}
             </p>

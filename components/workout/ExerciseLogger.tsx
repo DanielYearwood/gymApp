@@ -13,10 +13,9 @@ export type SetRow = {
 };
 
 const inp =
-  "min-h-10 w-full border border-border bg-bg-0 px-1 py-1.5 text-center text-[14px] tabular-nums text-ink outline-none focus:border-signal focus:shadow-focusring";
-const head =
-  "text-center text-xs text-ink-faint";
-const grid = "grid grid-cols-[24px_1fr_1fr_1fr_34px] items-center gap-2";
+  "min-h-11 w-full rounded-lg bg-surface-3 px-1 text-center text-[16px] font-medium tabular-nums text-ink outline-none transition-colors placeholder:text-ink-faint focus:bg-surface focus:shadow-focusring";
+const head = "text-center text-xs font-medium text-ink-mute";
+const grid = "grid grid-cols-[22px_1fr_1fr_1fr_44px] items-center gap-2";
 
 export function ExerciseLogger({
   ex,
@@ -55,11 +54,11 @@ export function ExerciseLogger({
         )}
       </Link>
       <div className="min-w-0">
-        <div className="line-clamp-2 text-lg font-semibold leading-[1.05] tracking-[-0.025em] text-ink">
+        <div className="line-clamp-2 text-[17px] font-semibold leading-snug text-ink">
           {name}
         </div>
         {(target || isCardio) && (
-          <div className="text-xs text-ink-mute">
+          <div className="text-[13px] text-ink-mute">
             {isCardio ? "Cardio · duración" : target}
           </div>
         )}
@@ -76,9 +75,9 @@ export function ExerciseLogger({
       done: false,
     };
     return (
-      <section className="rounded-xl border border-border bg-surface p-4 shadow-card">
+      <section className="panel p-4">
         {Header}
-        {ex.notes && <p className="mb-3 text-xs text-ink-mute">{ex.notes}</p>}
+        {ex.notes && <p className="mb-3 rounded-lg bg-surface-2 px-3 py-2 text-[13px] leading-5 text-ink-mute">{ex.notes}</p>}
         <div className="flex items-center gap-3">
           <input
             inputMode="numeric"
@@ -86,7 +85,7 @@ export function ExerciseLogger({
             onChange={(e) => onChange([{ ...row, minutes: e.target.value }])}
             placeholder="—"
             aria-label="Minutos"
-            className="min-h-11 w-20 rounded-lg border border-border bg-bg-0 px-2 py-2 text-center text-base tabular-nums text-ink outline-none focus:border-signal focus:shadow-focusring"
+            className="min-h-11 w-20 rounded-lg bg-surface-3 px-2 py-2 text-center text-[16px] font-medium tabular-nums text-ink outline-none focus:border-signal focus:shadow-focusring"
           />
           <span className="text-[13px] text-ink-mute">
             minutos
@@ -94,9 +93,9 @@ export function ExerciseLogger({
           <button
             onClick={() => onChange([{ ...row, done: !row.done }])}
             aria-label="Marcar hecho"
-            className={`rounded-lg ml-auto flex h-11 w-11 items-center justify-center border text-sm transition ${
- row.done ? "border-border bg-accent text-accent-ink" : "border-border bg-bg-0 text-ink-mute hover:border-border hover:text-ink"
- }`}
+            className={`ml-auto flex h-11 w-11 items-center justify-center rounded-full text-[17px] font-semibold transition-colors ${
+              row.done ? "bg-success text-white" : "bg-surface-3 text-ink-mute hover:text-ink"
+            }`}
           >
             ✓
           </button>
@@ -106,9 +105,9 @@ export function ExerciseLogger({
   }
 
   return (
-    <section className="rounded-xl border border-border bg-surface p-4 shadow-card sm:p-5">
+    <section className="panel p-4 sm:p-5">
       {Header}
-      {ex.notes && <p className="mb-3 text-xs text-ink-mute">{ex.notes}</p>}
+      {ex.notes && <p className="mb-3 rounded-lg bg-surface-2 px-3 py-2 text-[13px] leading-5 text-ink-mute">{ex.notes}</p>}
 
       <div className={`${grid} mb-1 px-1`}>
         <span className="text-center text-xs text-ink-faint">
@@ -124,11 +123,9 @@ export function ExerciseLogger({
         {rows.map((r, i) => (
           <div
             key={i}
-            className={`${grid} rounded-md p-1 transition ${
- r.done ? "bg-accent-soft" : ""
- }`}
+            className={`${grid} rounded-lg p-1 transition-colors ${r.done ? "bg-success-soft" : ""}`}
           >
-            <span className="text-center text-[13px] tabular-nums text-ink-faint">
+            <span className="text-center text-[13px] font-medium tabular-nums text-ink-mute">
               {i + 1}
             </span>
             <input
@@ -155,9 +152,9 @@ export function ExerciseLogger({
             <button
               onClick={() => update(i, { done: !r.done })}
               aria-label="Marcar serie hecha"
-              className={`rounded-lg flex h-10 w-10 items-center justify-center border text-sm transition ${
- r.done ? "border-border bg-accent text-accent-ink" : "border-border bg-bg-0 text-ink-mute hover:border-border hover:text-ink"
- }`}
+              className={`flex h-11 w-11 items-center justify-center rounded-full text-[17px] font-semibold transition-colors ${
+                r.done ? "bg-success text-white" : "bg-surface-3 text-ink-mute hover:text-ink"
+              }`}
             >
               ✓
             </button>
@@ -173,14 +170,14 @@ export function ExerciseLogger({
               { weight: "", reps: "", rpe: "", minutes: "", done: false },
             ])
           }
-          className="min-h-10 text-xs font-semibold text-ink-mute transition hover:text-signal"
+          className="min-h-11 px-1 text-[15px] font-medium text-signal"
         >
           + Serie
         </button>
         {rows.length > 1 && (
           <button
             onClick={() => onChange(rows.slice(0, -1))}
-            className="min-h-10 text-xs font-semibold text-ink-mute transition hover:text-danger"
+            className="min-h-11 px-1 text-[15px] font-medium text-ink-mute hover:text-danger"
           >
             − Serie
           </button>

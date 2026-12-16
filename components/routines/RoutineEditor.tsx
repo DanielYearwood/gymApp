@@ -91,7 +91,7 @@ function EditorBody({ routine }: { routine: RoutineDetail }) {
       <div className="border-b border-border pb-6">
         {routine.is_shared ? (
           <>
-            <p className="mb-4 inline-flex border-l-4 border-signal bg-signal-soft px-3 py-2 text-xs font-semibold text-signal">
+            <p className="mb-4 inline-flex rounded-lg bg-signal-soft px-3 py-2 text-xs font-semibold text-signal">
               Rutina compartida · solo lectura
             </p>
             <h1 className="page-title">

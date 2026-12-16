@@ -26,7 +26,7 @@ export function RoutineCard({ r }: { r: RoutineListItem }) {
           {ownerLabel} · {r.day_count} {r.day_count === 1 ? "día" : "días"}
         </p>
       </div>
-      <span className="text-xl text-ink transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-press">
+      <span className="text-xl text-ink transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-ink-mute">
         ↗
       </span>
     </Link>

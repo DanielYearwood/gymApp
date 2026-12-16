@@ -43,7 +43,7 @@ export default function HistoryPage() {
               key={s.id}
               className="grid grid-cols-[42px_1fr_auto] items-center gap-3 border-b border-border py-5"
             >
-              <span className="text-xs font-bold text-accent-press">
+              <span className="text-xs font-bold text-ink-mute">
                 {String(index + 1).padStart(2, "0")}
               </span>
               <Link href={`/history/${s.id}`} className="min-w-0 flex-1">

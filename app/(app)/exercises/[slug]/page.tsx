@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BackLink } from "@/components/BackLink";
 import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { ExerciseGif } from "@/components/ExerciseGif";
@@ -32,19 +33,16 @@ export default async function ExerciseDetailPage({
   const returnTo = safeReturnPath(searchParams.from);
 
   return (
-    <article className="flex flex-col gap-8">
-      <Link href={returnTo} className="kicker-accent min-h-11 border-b border-border pb-3">
-        ← {returnLabel(returnTo)}
-      </Link>
+    <article className="flex flex-col gap-6">
+      <BackLink href={returnTo} label={returnLabel(returnTo)} />
 
       <div className="grid gap-6 md:grid-cols-[1fr_0.92fr] md:items-end">
         <div className="order-2 md:order-1">
-          <p className="kicker-accent">Ficha de movimiento</p>
-          <h1 className="mt-3 text-[28px] font-semibold leading-tight tracking-[-0.025em] text-ink">
+          <h1 className="text-[28px] font-semibold leading-tight tracking-[-0.025em] text-ink">
             {title}
           </h1>
           {meta && (
-            <p className="mt-5 border-l-4 border-signal pl-3 text-xs font-semibold leading-5 text-ink-mute">
+            <p className="mt-1.5 text-[15px] text-ink-mute">
               {meta}
             </p>
           )}
@@ -89,7 +87,7 @@ export default async function ExerciseDetailPage({
           <ol className="grid gap-x-8 gap-y-5 sm:grid-cols-2">
             {instructions.map((step: string, i: number) => (
               <li key={i} className="grid grid-cols-[32px_1fr] gap-3 border-b border-border pb-4">
-                <span className="text-xs font-bold tabular-nums text-accent-press">
+                <span className="text-xs font-bold tabular-nums text-ink-mute">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <span className="pt-0.5 text-[15px] leading-relaxed text-ink">
@@ -102,9 +100,9 @@ export default async function ExerciseDetailPage({
       )}
 
       {ex.tips && (
-        <section className="rounded-xl border border-border bg-inverse p-5 text-[var(--inverse-text)]">
-          <h2 className="text-xs font-semibold text-accent">Clave técnica</h2>
-          <p className="mt-2 text-[15px] leading-relaxed text-[var(--inverse-text)]">{ex.tips}</p>
+        <section className="rounded-xl bg-warning-soft p-5">
+          <h2 className="text-[13px] font-semibold text-warning">Clave técnica</h2>
+          <p className="mt-1.5 text-[15px] leading-relaxed text-ink">{ex.tips}</p>
         </section>
       )}
     </article>

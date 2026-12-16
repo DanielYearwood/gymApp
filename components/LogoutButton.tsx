@@ -1,18 +1,24 @@
 "use client";
 
-import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { logout } from "@/lib/auth";
 
 export function LogoutButton() {
-  const router = useRouter();
   const [loading, setLoading] = useState(false);
 
   async function onClick() {
+    if (
+      Object.keys(window.localStorage).some((k) => k.startsWith("gymapp:workout:")) &&
+      !window.confirm("Tienes un entreno sin terminar en este móvil. Si cierras sesión se borrará. ¿Continuar?")
+    )
+      return;
     setLoading(true);
-    await logout();
-    router.replace("/login");
-    router.refresh();
+    try {
+      await logout();
+    } finally {
+      // Navegación completa: vacía la caché de datos y el historial de la sesión.
+      window.location.replace("/login");
+    }
   }
 
   return (
