@@ -112,3 +112,42 @@ export function useExerciseProgress(exerciseId: string, days: number) {
     },
   });
 }
+
+export type RoutineDayFilter = { id: string; label: string; exerciseIds: string[] };
+
+/** Días de la rutina activa propia, con sus ejercicios (para filtrar Datos por entreno). */
+export function useActiveRoutineDays() {
+  return useQuery({
+    queryKey: ["progress", "routine-days"],
+    queryFn: async (): Promise<RoutineDayFilter[]> => {
+      const supabase = createClient();
+      const {
+        data: { user },
+      } = await supabase.auth.getUser();
+      if (!user) return [];
+      const { data, error } = await supabase
+        .from("routines")
+        .select("routine_days(id, name, position, routine_exercises(exercise_id))")
+        .eq("owner_id", user.id)
+        .eq("is_active", true)
+        .order("created_at", { ascending: true })
+        .limit(1)
+        .maybeSingle();
+      if (error) throw error;
+      return [...(((data as any)?.routine_days ?? []) as any[])]
+        .sort((a, b) => a.position - b.position)
+        .map((d) => ({
+          id: d.id,
+          label: shortDayLabel(d.name),
+          exerciseIds: (d.routine_exercises ?? []).map((e: any) => e.exercise_id),
+        }));
+    },
+  });
+}
+
+/** "Día 1 — Tirón y bisagra" → "Día 1"; "Cardio (opcional…)" → "Cardio". */
+function shortDayLabel(name: string) {
+  const m = name.match(/^Día\s*(\w+)/i);
+  if (m) return `Día ${m[1]}`;
+  return name.replace(/\s*\(.*\)\s*$/, "").split(/\s+[—-]\s+/)[0];
+}
