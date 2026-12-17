@@ -2,14 +2,13 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Icon, type IconName } from "./icons";
 
-const items: { href: string; label: string; icon: IconName }[] = [
-  { href: "/dashboard", label: "Inicio", icon: "home" },
-  { href: "/routines", label: "Plan", icon: "plan" },
-  { href: "/progress", label: "Progreso", icon: "progress" },
-  { href: "/history", label: "Diario", icon: "diary" },
-  { href: "/coach", label: "Coach", icon: "coach" },
+const items: { href: string; label: string }[] = [
+  { href: "/dashboard", label: "Hoy" },
+  { href: "/routines", label: "Plan" },
+  { href: "/progress", label: "Datos" },
+  { href: "/history", label: "Diario" },
+  { href: "/coach", label: "Coach" },
 ];
 
 export function BottomNav() {
@@ -20,9 +19,9 @@ export function BottomNav() {
   return (
     <nav
       aria-label="Navegación principal"
-      className="fixed inset-x-0 bottom-0 z-30 border-t border-border bg-white/85 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl backdrop-saturate-150"
+      className="fixed inset-x-0 bottom-0 z-30 bg-bg pb-[env(safe-area-inset-bottom)]"
     >
-      <div className="mx-auto grid max-w-xl grid-cols-5">
+      <div className="mx-auto grid max-w-xl grid-cols-5 border-t-[1.5px] border-ink px-2">
         {items.map((item) => {
           const active =
             item.href === "/dashboard"
@@ -33,15 +32,13 @@ export function BottomNav() {
               key={item.href}
               href={item.href}
               aria-current={active ? "page" : undefined}
-              className={`flex min-h-[56px] flex-col items-center justify-center gap-0.5 pt-1.5 text-[11px] font-medium transition-colors ${
-                active ? "text-ink" : "text-ink-mute hover:text-ink"
+              className={`relative flex min-h-[54px] items-center justify-center text-[12px] font-semibold uppercase tracking-[0.08em] transition-colors ${
+                active ? "text-ink" : "text-ink-faint hover:text-ink"
               }`}
             >
-              <Icon
-                name={item.icon}
-                className="h-6 w-6"
-                strokeWidth={active ? 2.2 : 1.7}
-              />
+              {active && (
+                <span aria-hidden className="absolute inset-x-3 top-0 h-[3px] bg-ink" />
+              )}
               {item.label}
             </Link>
           );

@@ -36,7 +36,7 @@ export default function ForgotPasswordPage() {
     <AuthFrame title="Recupera tu contraseña" description="Introduce tu usuario. Te enviaremos un enlace al correo asociado; nunca mostraremos esa dirección aquí.">
       {sent ? (
         <section>
-          <div className="flex h-11 w-11 items-center justify-center rounded-full bg-success-soft text-xl text-success">
+          <div className="flex h-11 w-11 items-center justify-center border-[1.5px] border-success text-xl text-success">
             ✓
           </div>
           <h2 className="mt-4 section-title">

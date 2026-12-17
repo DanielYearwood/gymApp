@@ -121,7 +121,7 @@ export function DaySection({
         {!readOnly && <div className="flex shrink-0 flex-col items-end gap-1.5">
           <Link
             href={`/workout/${day.id}`}
-            className="inline-flex min-h-10 items-center gap-1.5 rounded-full bg-ink px-3.5 text-[13px] font-medium text-white transition-colors hover:bg-accent-press"
+            className="inline-flex min-h-10 items-center gap-1.5 border-[1.5px] border-ink px-3.5 text-[12px] font-semibold uppercase tracking-[0.08em] text-ink transition-colors hover:bg-accent-press"
           >
             ▶ Entrenar
           </Link>

@@ -80,6 +80,8 @@ export function useRoutines() {
       const { data, error } = await supabase
         .from("routines")
         .select("id, owner_id, name, description, is_active, created_at, routine_days(count)")
+        // Solo las rutinas propias: las compartidas por otra persona no se listan.
+        .eq("owner_id", user.id)
         .order("created_at", { ascending: true });
       if (error) throw error;
       return (data ?? []).map((r: any) => ({

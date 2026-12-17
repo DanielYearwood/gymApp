@@ -2,9 +2,10 @@
 
 import { useEffect, useState } from "react";
 import {
+  Bar,
+  BarChart,
   CartesianGrid,
-  Line,
-  LineChart,
+  Cell,
   ResponsiveContainer,
   Tooltip,
   XAxis,
@@ -67,7 +68,7 @@ export default function ProgressPage() {
     <div className="flex flex-col gap-8">
       <PageIntro title="Progreso" description="Cargas, récords y peso corporal." />
 
-      <div className="panel flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:justify-between">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <select
           value={selected}
           onChange={(e) => setSelected(e.target.value)}
@@ -79,15 +80,15 @@ export default function ProgressPage() {
             </option>
           ))}
         </select>
-        <div className="flex gap-0.5 rounded-lg bg-surface-3 p-0.5">
+        <div className="flex border border-ink">
           {RANGES.map((r) => (
             <button
               key={r.days}
               onClick={() => setDays(r.days)}
               className={
                 days === r.days
-                  ? "min-h-9 rounded-md bg-surface px-3 text-[13px] font-semibold text-ink shadow-[0_1px_3px_rgba(0,0,0,0.12)]"
-                  : "min-h-9 rounded-md px-3 text-[13px] font-medium text-ink-mute"
+                  ? "min-h-10 flex-1 bg-ink px-4 text-[12px] font-semibold uppercase tracking-[0.08em] text-accent-ink"
+                  : "min-h-10 flex-1 px-4 text-[12px] font-semibold uppercase tracking-[0.08em] text-ink-mute"
               }
             >
               {r.label}
@@ -96,12 +97,12 @@ export default function ProgressPage() {
         </div>
       </div>
 
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <div className="grid grid-cols-2 border-t border-border sm:grid-cols-4">
         {stats.map((s) => (
-          <div key={s.label} className="panel p-4">
-            <div className="text-[13px] text-ink-mute">{s.label}</div>
+          <div key={s.label} className="border-b border-border py-3 pr-3 [&:nth-child(odd)]:border-r [&:nth-child(even)]:pl-4">
+            <div className="rule-label">{s.label}</div>
             <div className="mt-2 flex items-baseline gap-1">
-              <span className="text-[26px] font-semibold tabular-nums tracking-[-0.02em] text-ink">
+              <span className="font-display text-[30px] tabular-nums tracking-[-0.01em] text-ink">
                 {s.value}
               </span>
               {s.unit && (
@@ -114,51 +115,52 @@ export default function ProgressPage() {
         ))}
       </div>
 
-      <div className="panel p-4 sm:p-6">
+      <div className="border-t-[1.5px] border-ink pt-4">
         <p className="mb-4 section-title">Fuerza estimada (e1RM)</p>
         {mounted && prog && prog.points.length > 1 ? (
           <ResponsiveContainer width="100%" height={220}>
-            <LineChart
+            <BarChart
               data={prog.points}
               margin={{ top: 5, right: 8, bottom: 0, left: -16 }}
             >
-              <CartesianGrid stroke="#ececf0" vertical={false} />
+              <CartesianGrid stroke="#e2dccf" vertical={false} />
               <XAxis
                 dataKey="day"
                 tickFormatter={(d: string) => `${d.slice(8, 10)}/${d.slice(5, 7)}`}
-                stroke="#6e6e73"
-                fontSize={10}
+                stroke="#736d62"
+                fontSize={11}
                 tickLine={false}
-                axisLine={{ stroke: "#e3e3e8" }}
+                axisLine={{ stroke: "#161513" }}
               />
               <YAxis
-                stroke="#6e6e73"
-                fontSize={10}
+                stroke="#736d62"
+                fontSize={11}
                 width={40}
                 tickLine={false}
                 axisLine={false}
               />
               <Tooltip
                 contentStyle={{
-                  background: "#ffffff",
-                  border: "1px solid #e3e3e8",
-                  borderRadius: 10,
-                  boxShadow: "0 10px 15px -3px rgba(0,0,0,0.08)",
+                  background: "#faf8f3",
+                  border: "1px solid #161513",
+                  borderRadius: 0,
+                  boxShadow: "none",
                   fontSize: 12,
                 }}
-                labelStyle={{ color: "#6e6e73" }}
-                itemStyle={{ color: "#1d2430" }}
+                cursor={{ fill: "rgba(22,21,19,0.05)" }}
+                labelStyle={{ color: "#736d62" }}
+                itemStyle={{ color: "#161513" }}
                 formatter={(v: number) => [`${v} kg`, "e1RM"]}
               />
-              <Line
-                type="monotone"
-                dataKey="e1rm"
-                stroke="#0066cc"
-                strokeWidth={2.5}
-                dot={{ r: 3, fill: "#0066cc", strokeWidth: 0 }}
-                activeDot={{ r: 5 }}
-              />
-            </LineChart>
+              <Bar dataKey="e1rm" maxBarSize={22} isAnimationActive={false}>
+                {prog.points.map((_: unknown, i: number) => (
+                  <Cell
+                    key={i}
+                    fill={i === prog.points.length - 1 ? "#b8321f" : "#161513"}
+                  />
+                ))}
+              </Bar>
+            </BarChart>
           </ResponsiveContainer>
         ) : (
           <div className="flex h-[180px] items-center justify-center text-center text-[13px] text-ink-faint">

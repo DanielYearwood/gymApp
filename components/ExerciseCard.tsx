@@ -8,7 +8,7 @@ export function ExerciseCard({ ex }: { ex: ExerciseListItem }) {
   return (
     <Link
       href={`/exercises/${encodeURIComponent(ex.slug)}`}
-      className="group relative flex flex-col overflow-hidden rounded-xl border border-border bg-surface transition-shadow hover:shadow-[0_2px_3px_-1px_rgba(0,0,0,0.1),0_0_0_1px_rgba(25,28,33,0.08)]"
+      className="group relative flex flex-col overflow-hidden border border-border bg-surface transition-colors hover:border-ink"
     >
       <div className="aspect-square overflow-hidden border-b border-border bg-surface-3">
         {ex.image_start && (

@@ -90,14 +90,14 @@ export function BodyweightCard() {
               <XAxis
                 dataKey="measured_at"
                 tickFormatter={fmtDay}
-                stroke="#6e6e73"
+                stroke="#736d62"
                 fontSize={11}
                 tickLine={false}
-                axisLine={{ stroke: "#e3e3e8" }}
+                axisLine={{ stroke: "#161513" }}
                 minTickGap={24}
               />
               <YAxis
-                stroke="#6e6e73"
+                stroke="#736d62"
                 fontSize={11}
                 width={44}
                 tickLine={false}
@@ -108,7 +108,7 @@ export function BodyweightCard() {
               <Tooltip
                 contentStyle={{
                   background: "#fff",
-                  border: "1px solid #e3e3e8",
+                  border: "1px solid #161513",
                   borderRadius: 10,
                   fontSize: 12,
                 }}
@@ -118,9 +118,9 @@ export function BodyweightCard() {
               <Line
                 type="monotone"
                 dataKey="weight_kg"
-                stroke="#1e7b45"
+                stroke="#161513"
                 strokeWidth={2.5}
-                dot={{ r: 2.5, fill: "#1e7b45", strokeWidth: 0 }}
+                dot={{ r: 2.5, fill: "#161513", strokeWidth: 0 }}
                 activeDot={{ r: 5 }}
               />
             </LineChart>
