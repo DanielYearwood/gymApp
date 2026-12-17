@@ -3,37 +3,36 @@
 @tailwind utilities;
 
 :root {
-  /* Base sobria al estilo de QADRA: lienzo gris claro, tarjetas blancas,
-     bordes finos y una sola tinta fuerte para la acción principal. */
-  --bg: #f5f5f7;
-  --bg-elev-0: #ffffff;
-  --surface: #ffffff;
-  --surface-2: #f5f5f7;
-  --surface-3: #eeeef0;
-  --border: #e3e3e8;
-  --border-strong: #d2d2d7;
-  --text: #1d2430;
-  --text-mute: #6e6e73;
-  --text-faint: #6e6e73;
-  --accent: #1d2430;
-  --accent-press: #37475d;
-  --accent-soft: #e8f5ec;
-  --accent-ink: #ffffff;
-  --signal: #0066cc;
-  --signal-soft: rgba(0, 102, 204, 0.1);
-  --success: #1e7b45;
-  --success-soft: #e8f5ec;
+  /* Editorial: papel cálido, tinta casi negra, filetes finos y esquinas casi rectas.
+     Un solo color de señal (rojo) para "hoy" y récords. */
+  --bg: #f3efe7;
+  --bg-elev-0: #faf8f3;
+  --surface: #faf8f3;
+  --surface-2: #f3efe7;
+  --surface-3: #e9e3d7;
+  --border: #ddd6c8;
+  --border-strong: #c4bbaa;
+  --text: #161513;
+  --text-mute: #736d62;
+  --text-faint: #9a9385;
+  --accent: #161513;
+  --accent-press: #2e2c28;
+  --accent-soft: #e9e3d7;
+  --accent-ink: #faf8f3;
+  --signal: #b8321f;
+  --signal-soft: rgba(184, 50, 31, 0.1);
+  --success: #2f6b3f;
+  --success-soft: #e3ecdf;
   --warning: #8a5300;
-  --warning-soft: #fdf3e1;
-  --inverse: #1d2430;
-  --inverse-text: #ffffff;
-  --danger: #c42b2b;
-  --danger-soft: #fceded;
-  --shadow-card: 0 1px 2px 0 rgba(0, 0, 0, 0.04);
-  --shadow-hero: 0 10px 15px -3px rgba(0, 0, 0, 0.06),
-    0 4px 6px -4px rgba(0, 0, 0, 0.05);
-  --glow-accent: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-  --focus-ring: 0 0 0 3px rgba(0, 102, 204, 0.28);
+  --warning-soft: #f6ecd8;
+  --inverse: #161513;
+  --inverse-text: #faf8f3;
+  --danger: #b8321f;
+  --danger-soft: #f6e2dc;
+  --shadow-card: none;
+  --shadow-hero: none;
+  --glow-accent: none;
+  --focus-ring: 0 0 0 2px #161513;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   color-scheme: light;
 }
@@ -47,43 +46,44 @@ html {
 body {
   background: var(--bg);
   color: var(--text);
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.45;
+  font-feature-settings: "tnum" 0;
   -webkit-font-smoothing: antialiased;
   overscroll-behavior-y: none;
 }
 
 ::selection {
-  background: rgba(0, 102, 204, 0.18);
+  background: rgba(184, 50, 31, 0.18);
 }
 
 @layer components {
   .kicker {
-    @apply text-[13px] font-medium text-ink-mute;
+    @apply text-[12px] font-semibold uppercase tracking-[0.1em] text-ink-mute;
   }
   .kicker-accent {
-    @apply text-[13px] font-medium text-ink-mute;
+    @apply text-[12px] font-semibold uppercase tracking-[0.1em] text-signal;
   }
   .page-title {
-    @apply text-[28px] font-semibold leading-tight tracking-[-0.025em] text-ink sm:text-[32px];
+    @apply font-display text-[34px] font-normal leading-[1.02] tracking-[-0.02em] text-ink sm:text-[40px];
   }
   .section-title {
-    @apply text-[17px] font-semibold leading-snug tracking-[-0.01em] text-ink;
+    @apply font-display text-[21px] font-normal leading-snug tracking-[-0.01em] text-ink;
   }
   .panel {
-    @apply rounded-xl border border-border bg-surface shadow-card;
+    @apply rounded-sm border border-border bg-surface;
   }
   .field {
-    @apply min-h-11 w-full rounded-lg border border-border-strong bg-surface px-3.5 text-[16px] text-ink outline-none transition-colors placeholder:text-ink-faint focus:border-signal focus:shadow-focusring;
+    @apply min-h-11 w-full rounded-sm border border-border-strong bg-surface px-3.5 text-[16px] text-ink outline-none transition-colors placeholder:text-ink-faint focus:border-ink;
   }
   .button-primary {
-    @apply inline-flex min-h-11 select-none items-center justify-center gap-2 rounded-lg bg-accent px-5 text-[15px] font-medium text-accent-ink shadow-glow transition-colors hover:bg-accent-press active:translate-y-px disabled:cursor-not-allowed disabled:opacity-50;
+    @apply inline-flex min-h-12 select-none items-center justify-center gap-2 rounded-none border-[1.5px] border-ink bg-transparent px-5 text-[13px] font-semibold uppercase tracking-[0.12em] text-ink transition-colors hover:bg-ink hover:text-accent-ink active:bg-ink active:text-accent-ink disabled:cursor-not-allowed disabled:opacity-40;
   }
   .button-secondary {
-    @apply inline-flex min-h-11 select-none items-center justify-center gap-2 rounded-lg bg-surface-3 px-4 text-[15px] font-medium text-ink transition-colors hover:bg-[#e3e3e8] active:translate-y-px disabled:opacity-50;
+    @apply inline-flex min-h-11 select-none items-center justify-center gap-2 rounded-none border border-border-strong bg-transparent px-4 text-[15px] font-medium text-ink transition-colors hover:border-ink active:bg-surface-3 disabled:opacity-40;
   }
   .rule-label {
-    @apply text-[13px] font-medium text-ink-mute;
+    @apply text-[12px] font-semibold uppercase tracking-[0.1em] text-ink-mute;
   }
   .animate-subir {
     animation: subir 0.5s var(--ease-out) both;

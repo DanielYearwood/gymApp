@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Icon } from "./icons";
 
 export function AppHeader() {
   const pathname = usePathname();
@@ -10,35 +9,34 @@ export function AppHeader() {
   if (pathname.startsWith("/workout/")) return null;
 
   return (
-      <header className="sticky top-0 z-20 flex items-center justify-between bg-bg/85 px-4 pb-2.5 pt-[calc(10px+env(safe-area-inset-top))] backdrop-blur-xl backdrop-saturate-150 sm:px-6">
+    <header className="sticky top-0 z-20 bg-bg px-4 pt-[env(safe-area-inset-top)] sm:px-6">
+      <div className="flex min-h-[52px] items-center justify-between border-b border-border">
         <Link
           href="/dashboard"
-          className="flex min-h-11 items-center gap-2.5"
+          className="flex min-h-11 items-center font-display text-[21px] tracking-[-0.01em] text-ink"
           aria-label="Training Log, inicio"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-[9px] bg-ink text-white">
-            <Icon name="technique" className="h-5 w-5" strokeWidth={2.2} />
-          </span>
-          <span className="text-[17px] font-semibold tracking-[-0.02em] text-ink">
-            Training Log
-          </span>
+          Training Log
         </Link>
-        <div className="flex items-center gap-1">
+        <div className="flex items-center gap-5 text-[12px] font-semibold uppercase tracking-[0.08em]">
           <Link
             href="/exercises"
-            aria-label="Técnica: biblioteca de ejercicios"
-            className="flex h-11 w-11 items-center justify-center rounded-full text-ink-mute transition-colors hover:bg-surface-3 hover:text-ink"
+            className={`flex min-h-11 items-center transition-colors hover:text-ink ${
+              pathname.startsWith("/exercises") ? "text-ink" : "text-ink-mute"
+            }`}
           >
-            <Icon name="technique" className="h-[22px] w-[22px]" />
+            Técnica
           </Link>
           <Link
             href="/profile"
-            aria-label="Perfil"
-            className="flex h-11 w-11 items-center justify-center rounded-full text-ink-mute transition-colors hover:bg-surface-3 hover:text-ink"
+            className={`flex min-h-11 items-center transition-colors hover:text-ink ${
+              pathname.startsWith("/profile") ? "text-ink" : "text-ink-mute"
+            }`}
           >
-            <Icon name="profile" className="h-[22px] w-[22px]" />
+            Perfil
           </Link>
         </div>
-      </header>
+      </div>
+    </header>
   );
 }

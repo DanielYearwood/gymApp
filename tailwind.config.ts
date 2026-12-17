@@ -45,11 +45,11 @@ const config: Config = {
         },
       },
       fontFamily: {
-        display: ["-apple-system", "BlinkMacSystemFont", "var(--font-sans)", "Segoe UI", "system-ui", "sans-serif"],
-        sans: ["-apple-system", "BlinkMacSystemFont", "var(--font-sans)", "Segoe UI", "system-ui", "sans-serif"],
+        display: ["var(--font-display)", "Georgia", "serif"],
+        sans: ["var(--font-sans)", "-apple-system", "system-ui", "sans-serif"],
         mono: ["ui-monospace", "SFMono-Regular", "Menlo", ...defaultTheme.fontFamily.mono],
       },
-      borderRadius: { sm: "6px", md: "8px", lg: "10px", xl: "14px", "2xl": "18px" },
+      borderRadius: { DEFAULT: "2px", sm: "2px", md: "2px", lg: "3px", xl: "3px", "2xl": "4px", "3xl": "4px" },
       boxShadow: {
         card: "var(--shadow-card)",
         hero: "var(--shadow-hero)",

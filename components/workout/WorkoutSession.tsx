@@ -345,7 +345,7 @@ function SessionBody({ day }: { day: WorkoutDay }) {
       <div className="sticky top-0 z-20 -mx-4 flex items-center justify-between bg-bg/85 px-4 pb-2 pt-[calc(8px+env(safe-area-inset-top))] backdrop-blur-xl sm:-mx-6 sm:px-6">
         <BackLink href="/routines" label="Plan" />
         <span
-          className="rounded-full bg-surface-3 px-3 py-1.5 text-[15px] font-semibold tabular-nums text-ink"
+          className="px-1 py-1.5 font-display text-[22px] tabular-nums text-ink"
           aria-label="Tiempo de sesión"
         >
           {mm}:{ss}

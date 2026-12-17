@@ -27,7 +27,7 @@ export default async function ProfilePage() {
   return (
     <div className="flex flex-col gap-6">
       <div className="flex items-center gap-4 animate-subir">
-        <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-[#dbe8fb] text-2xl font-semibold text-[#1e3a6e]">
+        <div className="flex h-16 w-16 shrink-0 items-center justify-center border-[1.5px] border-ink font-display text-[28px] text-ink">
           {initial}
         </div>
         <div className="min-w-0">

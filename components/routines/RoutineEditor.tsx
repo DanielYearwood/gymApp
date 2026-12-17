@@ -60,7 +60,7 @@ function EditorBody({ routine }: { routine: RoutineDetail }) {
   }
 
   const arrowCls =
-    "flex h-9 w-9 items-center justify-center rounded-full bg-surface-3 text-sm text-ink-mute transition-colors hover:text-ink disabled:opacity-30";
+    "flex h-9 w-9 items-center justify-center border border-border-strong text-sm text-ink-mute transition-colors hover:text-ink disabled:opacity-30";
 
   return (
     <div className="flex flex-col gap-5">

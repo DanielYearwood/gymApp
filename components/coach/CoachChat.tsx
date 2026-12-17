@@ -423,7 +423,7 @@ export function CoachChat({
               return (
                 <div key={message.id}>
                   <article
-                    className={`mb-3 ${message.role === "user" ? "ml-auto max-w-[85%] rounded-2xl rounded-br-md bg-[#0a72e8] px-4 py-2.5 text-white" : "mr-auto max-w-[92%] rounded-2xl rounded-bl-md bg-surface-3 px-4 py-2.5 text-ink"}`}
+                    className={`mb-3 ${message.role === "user" ? "ml-auto max-w-[85%] bg-ink px-4 py-2.5 text-accent-ink" : "mr-auto max-w-[92%] border-l-2 border-ink px-4 py-1 text-ink"}`}
                   >
                                         <div className="whitespace-pre-wrap text-[15px] leading-6">{message.content}</div>
                   </article>

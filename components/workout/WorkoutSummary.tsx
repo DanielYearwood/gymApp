@@ -46,7 +46,7 @@ export function WorkoutSummary({ data }: { data: WorkoutSummaryData }) {
   return (
     <div className="flex flex-col gap-6 pb-6">
       <div className="flex flex-col items-center pt-4 text-center animate-subir">
-        <span className="flex h-14 w-14 items-center justify-center rounded-full bg-success-soft text-success">
+        <span className="flex h-14 w-14 items-center justify-center border-[1.5px] border-ink text-ink">
           <Icon name="check" className="h-8 w-8" strokeWidth={2.4} />
         </span>
         <h1 className="page-title mt-4">Entreno guardado</h1>
@@ -98,7 +98,7 @@ export function WorkoutSummary({ data }: { data: WorkoutSummaryData }) {
               <div className="flex items-baseline justify-between gap-3">
                 <span className="text-[15px] font-medium text-ink">{e.name}</span>
                 {e.record && (
-                  <span className="shrink-0 rounded-full bg-warning-soft px-2 py-0.5 text-xs font-medium text-warning">
+                  <span className="shrink-0 border border-signal px-1.5 py-0.5 text-[11px] font-semibold uppercase tracking-[0.08em] text-signal">
                     Récord
                   </span>
                 )}
