@@ -8,6 +8,7 @@ const items: { href: string; label: string }[] = [
   { href: "/routines", label: "Plan" },
   { href: "/progress", label: "Datos" },
   { href: "/history", label: "Diario" },
+  { href: "/cocina", label: "Cocina" },
   { href: "/coach", label: "Coach" },
 ];
 
@@ -21,7 +22,7 @@ export function BottomNav() {
       aria-label="Navegación principal"
       className="fixed inset-x-0 bottom-0 z-30 bg-bg pb-[env(safe-area-inset-bottom)]"
     >
-      <div className="mx-auto grid max-w-xl grid-cols-5 border-t-[1.5px] border-ink px-2">
+      <div className="mx-auto grid max-w-xl grid-cols-6 border-t-[1.5px] border-ink px-2">
         {items.map((item) => {
           const active =
             item.href === "/dashboard"
@@ -32,7 +33,7 @@ export function BottomNav() {
               key={item.href}
               href={item.href}
               aria-current={active ? "page" : undefined}
-              className={`relative flex min-h-[54px] items-center justify-center text-[12px] font-semibold uppercase tracking-[0.08em] transition-colors ${
+              className={`relative flex min-h-[54px] items-center justify-center text-[11px] font-semibold uppercase tracking-[0.06em] transition-colors ${
                 active ? "text-ink" : "text-ink-faint hover:text-ink"
               }`}
             >
