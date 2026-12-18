@@ -14,7 +14,7 @@ export default async function DashboardPage() {
     .single();
 
   const rawName = profile?.display_name || profile?.username || "Atleta";
-  const name = rawName.charAt(0).toUpperCase() + rawName.slice(1);
+  const name = rawName.charAt(0).toUpperCase() + rawName.slice(1).toLowerCase();
   const { data: activeRoutine } = await supabase
     .from("routines")
     .select("id, name, routine_days(id, name, position, routine_exercises(count))")
@@ -99,11 +99,11 @@ export default async function DashboardPage() {
       <section className="animate-subir border-t-[1.5px] border-ink pt-4 [animation-delay:60ms]">
         <p className="kicker-accent">{nextDay ? "Hoy toca" : "Sin rutina activa"}</p>
         <h2 className="mt-2 font-display text-[30px] leading-[1.05] tracking-[-0.015em] text-ink">
-          {nextDay?.name?.replace(/^Día\s*\d+\s*[—-]\s*/i, "") ?? "Prepara tu plan"}
+          {nextDay?.name?.replace(/^Día\s*\w+\s*[—-]\s*/i, "") ?? "Prepara tu plan"}
         </h2>
         <p className="mt-1.5 text-[15px] text-ink-mute">
           {nextDay
-            ? `${nextDay.name.match(/^Día\s*\d+/i)?.[0] ?? "Siguiente"} · ${activeRoutine?.name ?? ""}`
+            ? `${nextDay.name.match(/^Día\s*\w+/i)?.[0] ?? "Siguiente"} · ${activeRoutine?.name ?? ""}`
             : "Crea una rutina para empezar a registrar."}
         </p>
         <Link

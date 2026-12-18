@@ -12,6 +12,7 @@ import {
   YAxis,
 } from "recharts";
 import {
+  useActiveRoutineDays,
   useExerciseProgress,
   useExercisesWithLogs,
 } from "@/lib/queries/progress";
@@ -25,23 +26,43 @@ const RANGES = [
 ];
 
 export default function ProgressPage() {
-  const { data: exercises, isLoading } = useExercisesWithLogs();
+  const { data: allExercises, isLoading } = useExercisesWithLogs();
+  const { data: routineDays } = useActiveRoutineDays();
+  const [dayId, setDayId] = useState("all");
   const [selected, setSelected] = useState("");
+  // Solo los días con algún ejercicio registrado tienen sentido como filtro.
+  const dayFilters = (routineDays ?? []).filter((d) =>
+    (allExercises ?? []).some((e) => d.exerciseIds.includes(e.exercise_id)),
+  );
+  const activeDay = dayFilters.find((d) => d.id === dayId);
+  const exercises = activeDay
+    ? (allExercises ?? [])
+        .filter((e) => activeDay.exerciseIds.includes(e.exercise_id))
+        .sort(
+          (a, b) =>
+            activeDay.exerciseIds.indexOf(a.exercise_id) -
+            activeDay.exerciseIds.indexOf(b.exercise_id),
+        )
+    : allExercises;
   const [days, setDays] = useState(90);
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
 
   useEffect(() => {
-    if (exercises && exercises.length && !selected)
+    if (
+      exercises &&
+      exercises.length &&
+      !exercises.some((e) => e.exercise_id === selected)
+    )
       setSelected(exercises[0].exercise_id);
   }, [exercises, selected]);
 
   const { data: prog } = useExerciseProgress(selected, days);
 
-  if (!isLoading && exercises && exercises.length === 0) {
+  if (!isLoading && allExercises && allExercises.length === 0) {
     return (
       <div className="flex flex-col gap-8">
-        <PageIntro title="Progreso" description="Tu evolución aparece cuando registras sesiones." />
+        <PageIntro title="Datos" description="Tu evolución aparece cuando registras sesiones." />
         <div className="panel p-8 text-center">
           <p className="text-ink-mute">Aún no hay datos.</p>
           <p className="mt-1 text-sm text-ink-faint">
@@ -54,7 +75,7 @@ export default function ProgressPage() {
   }
 
   const stats = [
-    { label: "PR e1RM", value: prog ? `${prog.prE1rm}` : "—", unit: "kg" },
+    { label: "Máx. estimado", value: prog ? `${prog.prE1rm}` : "—", unit: "kg" },
     { label: "Mejor peso", value: prog ? `${prog.bestWeight}` : "—", unit: "kg" },
     { label: "Sesiones", value: prog ? `${prog.sessions}` : "—", unit: "" },
     {
@@ -66,7 +87,29 @@ export default function ProgressPage() {
 
   return (
     <div className="flex flex-col gap-8">
-      <PageIntro title="Progreso" description="Cargas, récords y peso corporal." />
+      <PageIntro title="Datos" description="Cargas, récords y peso corporal." />
+
+      {dayFilters.length > 1 && (
+        <div>
+          <p className="rule-label">Entreno</p>
+          <div className="mt-2 flex gap-2 overflow-x-auto no-scrollbar">
+            {[{ id: "all", label: "Todos" }, ...dayFilters].map((d) => (
+              <button
+                key={d.id}
+                onClick={() => setDayId(d.id)}
+                aria-pressed={dayId === d.id}
+                className={`min-h-10 shrink-0 border px-4 text-[13px] font-semibold uppercase tracking-[0.08em] transition-colors ${
+                  dayId === d.id
+                    ? "border-ink bg-ink text-accent-ink"
+                    : "border-border-strong text-ink-mute hover:border-ink hover:text-ink"
+                }`}
+              >
+                {d.label}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
 
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <select
@@ -116,7 +159,10 @@ export default function ProgressPage() {
       </div>
 
       <div className="border-t-[1.5px] border-ink pt-4">
-        <p className="mb-4 section-title">Fuerza estimada (e1RM)</p>
+        <p className="section-title">Máximo estimado a 1 repetición</p>
+        <p className="mb-4 mt-1 text-[14px] text-ink-mute">
+          Lo que podrías levantar una sola vez, calculado con tu mejor serie de cada día.
+        </p>
         {mounted && prog && prog.points.length > 1 ? (
           <ResponsiveContainer width="100%" height={220}>
             <BarChart
@@ -150,7 +196,7 @@ export default function ProgressPage() {
                 cursor={{ fill: "rgba(22,21,19,0.05)" }}
                 labelStyle={{ color: "#736d62" }}
                 itemStyle={{ color: "#161513" }}
-                formatter={(v: number) => [`${v} kg`, "e1RM"]}
+                formatter={(v: number) => [`${v} kg`, "Máx. estimado"]}
               />
               <Bar dataKey="e1rm" maxBarSize={22} isAnimationActive={false}>
                 {prog.points.map((_: unknown, i: number) => (
