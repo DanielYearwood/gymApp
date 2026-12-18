@@ -1,0 +1,9 @@
+[
+  {
+    "id": "agua-coco-clasicasc",
+    "name_es": "Agua de coco",
+    "aliases": ["agua de coco natural", "bebida de agua de coco"],
+    "is_staple": false,
+    "category": "bebidas"
+  }
+]
