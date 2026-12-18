@@ -39,3 +39,6 @@ next-env.d.ts
 
 # scripts temporales (traducción, etc.)
 /scripts-tmp
+
+.superpowers/
+supabase/seed/cocina/raw/
