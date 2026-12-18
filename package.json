@@ -13,7 +13,8 @@
     "db:types": "supabase gen types typescript --linked > lib/supabase/types.ts",
     "db:seed:exercises": "node supabase/seed/seed-exercises.mjs",
     "db:seed:routines": "node supabase/seed/seed-routines.mjs",
-    "test": "node --test \"lib/**/*.test.ts\" \"supabase/**/*.test.mjs\""
+    "test": "node --test \"lib/**/*.test.ts\" \"supabase/**/*.test.mjs\"",
+    "cocina:sql": "node supabase/seed/cocina/build-sql.mjs"
   },
   "dependencies": {
     "@dnd-kit/core": "6.1.0",
