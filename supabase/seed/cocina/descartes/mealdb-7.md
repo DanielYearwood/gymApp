@@ -1,0 +1,46 @@
+- 52927 Montreal Smoked Meat — carne curada en salmuera varios días; poco práctico y muy graso
+- 53017 Paszteciki (Polish Pasties) — masa rellena tipo empanadilla (repostería salada pesada)
+- 53096 Corned Beef Hash — basado en corned beef, difícil de encontrar en España y graso
+- 53134 Empanadas — empanadas de masa, frituras/horno con masa pesada
+- 53413 Flija Layered Pancake / Crepe — crepe en capas con mucha mantequilla y nata
+- 52831 Chicken Karaage — pollo frito en abundante aceite
+- 52933 Rappie Pie — pastel de patata y pollo pesado, técnica poco práctica
+- 52787 Hot Chocolate Fudge — dulce de chocolate con mucho azúcar y mantequilla
+- 52883 Sticky Toffee Pudding — pudin de dátiles con toffee, muy azucarado
+- 52894 Battenberg Cake — bizcocho con mazapán, mucho azúcar
+- 52909 Tarte Tatin — tarta de hojaldre con caramelo y mantequilla
+- 52931 Sugar Pie — tarta de azúcar
+- 52989 Christmas Pudding Trifle — trifle navideño con nata, natillas y azúcar
+- 53046 Portuguese custard tarts — pasteles de nata de hojaldre, repostería pesada
+- 53111 Anzac biscuits — galletas con azúcar y mantequilla
+- 53132 Mazariner – Scandinavian Almond Tartlets — tartaletas de almendra con mantequilla y azúcar
+- 53187 Šúĺlance s Makom — dulce de masa con semillas de amapola y azúcar
+- 53291 Cornes de Gazelle (Gazelle Horns) — pastas de almendra azucaradas
+- 53320 Chocolate alfajores — alfajores con dulce de leche y chocolate
+- 53339 Jam jam cookies — galletas rellenas de mermelada
+- 53360 Caribbean Tamarind balls — bolitas de tamarindo rebozadas en azúcar
+- 53392 Arnhemse meisjes — galletas de hojaldre azucaradas
+- 53414 Kurabie Butter Cookies — galletas de mantequilla
+- 53474 Magwinya: Doughnut Bites from Botswana — buñuelos fritos
+- 53522 Arroz con Leche Recipe — arroz con leche: postre azucarado
+- 53551 Old-fashioned Danish Apple Trifle — postre de manzana con pan rallado en mantequilla, azúcar y nata
+- 53578 Gingerbread Waffles — gofres dulces con azúcar y mantequilla
+- 52835 Fettucine alfredo — pasta con mucha nata, mantequilla y queso
+- 52949 Sweet and Sour Pork — cerdo rebozado y frito en aceite abundante
+- 53034 Japanese Katsudon — cerdo empanado y frito
+- 53145 Jamon & wild garlic croquetas — croquetas fritas
+- 53179 Ham croquetas — croquetas fritas (casi duplicado de 53145)
+- 53242 Barbecue pork buns — bollos de pan dulce rellenos de beicon con miel y azúcar
+- 53499 Prahok Ktis – Pork and Coconut Dip — necesita prahok (pasta de pescado fermentado), imposible de encontrar
+- 53048 Mee goreng mamak — lleva buñuelos de gamba y tofu fritos; ingredientes difíciles y muy laboriosa
+- 53178 Fried calamari — calamares rebozados y fritos
+- 53440 Balchi di Pisca — bolas de bacalao fritas en aceite abundante
+- 53512 Conch Stew — caracola (conch), imposible de encontrar en el súper
+- 53290 Cheese Borek — hojaldre/börek de queso, masa pesada
+- 53356 Jamaican Fried Dumplings — bollitos de masa fritos
+- 53401 Bolani with Potato Filling — panes rellenos fritos en aceite
+- 53471 Phaphatha Flatbreads — pan plano casi duplicado del pan de shawarma (53226)
+- 53513 Chilean-Style Sopaipillas — masa frita
+- 53407 Lakror me Kungull Summer Squash Pie — pastel de masa filo, repostería salada pesada
+
+- quitada en revisión: la fuente no trae método (no inventamos pasos)

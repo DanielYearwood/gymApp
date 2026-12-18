@@ -1,0 +1,42 @@
+- 53029 Mulukhiyah — la mulukhiyah (hoja de yute) no se encuentra en un súper español
+- 52896 Full English Breakfast — fritura muy grasa (salchichas, bacon, morcilla, pan frito)
+- 53118 Rømmegrøt – Norwegian Sour Cream Porridge — gachas de nata agria y mantequilla, muy pesadas
+- 53016 Chick-Fil-A Sandwich — pollo rebozado y frito
+- 53365 Chinese Orange Chicken — pollo rebozado y frito con salsa muy azucarada
+- 53557 Extra crispy chicken wings — alitas fritas en aceite (dos frituras)
+- 52791 Eton Mess — postre de nata y merengue muy azucarado
+- 52857 Pumpkin Pie — tarta con masa y azúcar
+- 52888 Eccles Cakes — pastel de hojaldre y azúcar
+- 52898 Chelsea Buns — bollos dulces con mantequilla y azúcar
+- 52916 Pear Tarte Tatin — tarta de hojaldre caramelizada
+- 52958 Peanut Butter Cookies — galletas azucaradas
+- 52991 Mince Pies — pastelitos de masa con relleno dulce
+- 53054 Seri muka kuih — postre azucarado con ingredientes difíciles (pandan, arroz glutinoso)
+- 53119 Tall Skoleboller — bollos dulces de crema
+- 53138 Alfajores — galletas con dulce de leche
+- 53221 Mamoul (Eid biscuits) — galletas de mantequilla y azúcar
+- 53293 Pistachio cake — bizcocho azucarado
+- 53322 Flan — postre de azúcar y huevo, nada ligero
+- 53342 Figgy Duff — pudin dulce de pan y mantequilla
+- 53381 Gevulde speculaas — galleta especiada rellena, muy dulce
+- 53394 Zeeuwse bolussen — bollos de azúcar moreno
+- 53424 Laos Plantain Coconut Bake (Flourless Muffin) — postre de crema de coco y azúcar, poco ligero
+- 53477 Coconut quindim — postre de yemas y azúcar
+- 53535 Tamal De Maicena — postre dulce de maicena
+- 53569 Creamy mango smoothie — bebida (batido)
+- 53580 Biss Jaggery Modak — dulce de azúcar de palma
+- 53230 Purple sprouting broccoli tempura with nuoc cham — verdura en tempura (rebozada y frita)
+- 53472 Madombi: Dumplings from Botswana — solo es masa de acompañamiento para un guiso
+- 53504 Macaroni Pudding — pudin dulce de pasta
+- 53188 Fašírky — filetes empanados y fritos
+- 53427 Lao Naem Khao — bolas de arroz fritas en abundante aceite
+- 53514 Chilean Empanada — empanada de masa con manteca, pesada
+- 52975 Tuna and Egg Briks — masa filo frita
+- 53370 Egg Foo Young — tortilla frita en abundante aceite
+- 53061 Fresh sardines — sardinas enharinadas y fritas
+- 53439 Arepa — casi duplicado de las arepas peluas
+- 53476 Brazilian cheese bread (pão de queijo) — pan de queso con almidón de mandioca agrio, difícil de encontrar
+- 53523 Colombian Buñuelos Recipe — buñuelos fritos
+- 53560 Mini butter buns — bollitos de mantequilla
+- 53445 Kaspressknödel - Cheese Dumplings — albóndigas de queso fritas en mantequilla
+- 53518 Empanadas Fritas de Queso — empanadas fritas

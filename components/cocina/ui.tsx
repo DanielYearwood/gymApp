@@ -84,8 +84,15 @@ export function RecipeImage({ src, alt, className = "" }: { src: string; alt: st
   );
 }
 
+export function formatMinutes(m: number) {
+  if (m < 90) return `${m} min`;
+  if (m < 24 * 60) return `${Math.round(m / 60)} h`;
+  const d = Math.round(m / (24 * 60));
+  return `${d} día${d === 1 ? "" : "s"}`;
+}
+
 export function recipeMeta(r: Pick<Recipe, "minutes" | "difficulty">) {
-  return `${r.minutes} min · ${r.difficulty === "sencilla" ? "Sencilla" : "Elaborada"}`;
+  return `${formatMinutes(r.minutes)} · ${r.difficulty === "sencilla" ? "Sencilla" : "Elaborada"}`;
 }
 
 export function RecipeCard({

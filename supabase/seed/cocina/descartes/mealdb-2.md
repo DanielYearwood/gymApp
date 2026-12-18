@@ -1,0 +1,44 @@
+- 52874 Beef and Mustard Pie — pastel de hojaldre, pesado
+- 52938 Jamaican Beef Patties — empanadillas de masa con mantequilla, pesadas
+- 53063 Chivito uruguayo — bocadillo muy calórico (bacon, jamón, queso, huevo)
+- 53109 Mini chilli beef pies — pastelitos de masa quebrada
+- 53334 Arepa Pabellón — depende de arepas rellenas, plátano frito y carne mechada preparados; difícil en Mercadona
+- 52957 Fruit and Cream Cheese Breakfast Pastries — bollería de hojaldre con azúcar
+- 53165 Torrijas with sherry — fritas y con azúcar
+- 53450 Grits — sémola de maíz tipo grits difícil de encontrar y receta trivial
+- 52813 Kentucky Fried Chicken — pollo frito rebozado
+- 53565 Chicken Lollipop — alitas fritas en aceite abundante
+- 52792 Bread and Butter Pudding — postre de pan con mantequilla y nata
+- 52858 New York cheesecake — tarta de queso muy azucarada y grasa
+- 52899 Dundee cake — bizcocho con mucha mantequilla y azúcar
+- 52917 White chocolate creme brulee — postre de nata, yemas y chocolate blanco
+- 52961 Budino Di Ricotta — postre con mucho azúcar
+- 53005 Strawberry Rhubarb Pie — tarta de masa con mantequilla y azúcar
+- 53062 Walnut Roll Gužvara — bollo dulce con mantequilla y azúcar
+- 53127 Authentic Norwegian Kransekake — dulce de almendra con mucho azúcar glas
+- 53148 Crema Catalana — postre de nata, yemas y azúcar
+- 53224 Pistachio Kunafa Chocolate Cake and Cupcakes — tarta con chocolate, galletas y leche condensada
+- 53295 Polish chocolate & walnut cake — tarta muy azucarada
+- 53323 Postre Chajá — tarta con nata, dulce de leche y azúcar
+- 53344 Jamaican Sweet Potato Pudding — pudin con mucho azúcar moreno
+- 53382 Dutch stroopwafel — galletas con mantequilla y sirope
+- 53395 Slagroomtaart — tarta de nata montada
+- 53425 Authentic Laos Tapioca Pudding with Bananas — perlas de tapioca difíciles de encontrar en el súper
+- 53485 Brazilian carrot cake — bizcocho con mucho azúcar y aceite
+- 53537 Pan De Yucca — dulce con azúcar y queso crema
+- 53570 Layered mango custard — postre de nata y azúcar
+- 52968 Mbuzi Choma (Roasted Goat) — cabrito
+- 52877 Lamb and Potato pie — pastel de masa quebrada
+- 52907 Duck Confit — confit de pato, muy graso
+- 52822 Toad In The Hole — salchichas en masa rebozada, pesado
+- 53190 Bryndzové Halušky — queso bryndza imposible de encontrar en España
+- 53432 Slow-cooked, Wadadli-spiced Cubano pork belly — panceta muy grasa (y la receta no lista la carne)
+- 53023 Sledz w Oleju (Polish Herrings) — arenque salado difícil de encontrar en el súper
+- 53483 Acaraje black-eyed pea fritters with shrimp filling — buñuelos fritos en aceite abundante
+- 53310 Challah — receta de panadería (pan dulce), no un plato
+- 53422 Num E (Sticky Rice Balls in Sugar Syrup and Coconut Cream) — ingredientes imposibles de encontrar (pandan, longan, taro) y almíbar
+- 53442 Cheese Sticks — palitos de queso fritos
+- 53562 Breadfruit Tacos — fruta del pan imposible de encontrar
+- 53559 Baked brie with sorrel jam — brie en hojaldre con mermelada azucarada
+
+- quitada en revisión: la fuente no trae método (no inventamos pasos)

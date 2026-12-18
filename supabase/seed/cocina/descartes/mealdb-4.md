@@ -1,0 +1,38 @@
+- 52878 Beef and Oyster pie — pastel con masa de mantequilla y ostras
+- 53343 Classic Tourtière — pastel de masa quebrada, muy pesado
+- 52875 Chicken Ham and Leek Pie — pastel de hojaldre con nata y mantequilla
+- 52951 General Tsos Chicken — pollo frito en abundante aceite
+- 52768 Apple Frangipan Tart — tarta con mucha mantequilla y azúcar
+- 52833 Salted Caramel Cheescake — tarta de queso con caramelo, muy azucarada
+- 52860 Chocolate Raspberry Brownies — brownie con mucha mantequilla y azúcar
+- 52891 Blackberry Fool — postre de nata y galletas de mantequilla, no es ligero
+- 52901 Rock Cakes — bollería con mantequilla y azúcar
+- 52924 Nanaimo Bars — barritas muy azucaradas y con mantequilla
+- 52970 Tunisian Orange Cake — bizcocho con mucho azúcar
+- 53015 Krispy Kreme Donut — dónut frito y glaseado
+- 53100 Blueberry & lemon friands — bizcochitos de mantequilla y azúcar glas
+- 53129 Norwegian Krumkake — galleta de mantequilla y azúcar, necesita plancha especial
+- 53153 Churros — fritos
+- 53276 Apricot & Turkish delight mess — mascarpone, merengue y delicias turcas, poco sano y difícil de encontrar
+- 53303 Raspberry mousse — base de nata montada y azúcar, no es ligero
+- 53333 Passion fruit mousse — leche condensada y mucho azúcar
+- 53347 No-Churn Rum Raisin Ice Cream — helado de nata y leche condensada con ron
+- 53386 Dutch Apple Pie — tarta de masa de mantequilla
+- 53399 Firni — natilla de leche con mucho azúcar
+- 53452 Handesh – Bangladeshi rice flour and date molasses cakes — buñuelos fritos y melaza de dátil difícil de encontrar
+- 53508 Cassava Cake — pastel con casi medio kilo de azúcar
+- 53543 Dulce de Leche Cheesecake with a Maria Cookie Crust. — tarta de queso con leche condensada, muy pesada
+- 53572 Fried cocoy banana — plátano rebozado y frito
+- 52769 Kapsalon — patatas fritas con kebab y queso, comida rápida
+- 53146 Locro — necesita maíz blanco seco, difícil de encontrar en Mercadona
+- 53527 Achiote Oil (Aceite Achiotado) Recipe — es un aceite condimentado, no un plato; achiote difícil de encontrar
+- 53419 Crispy fried fish with ginger and fermented soybeans (trey chien chuon) — pescado frito en abundante aceite y soja fermentada difícil de encontrar
+- 53505 Conch Fritters — buñuelos fritos de caracola
+- 53030 Feteer Meshaltet — hojaldre casero empapado en mantequilla
+- 53121 Norwegian Potato Lefse — pan plano con mantequilla, nata y azúcar
+- 53332 Venezuelan turnovers — empanadas fritas
+- 53456 Bajan Salt Bread Recipe — receta de pan, no un plato
+- 53564 Cassava bread — pan de harina de yuca, ingrediente difícil de encontrar
+- 52971 Kafteji — verduras fritas en aceite con 24 huevos
+- 53072 Crispy Eggplant — berenjena rebozada y frita
+- 53480 Creamy Aji green sauce — es una salsa, no un plato
