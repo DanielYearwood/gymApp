@@ -1,0 +1,6263 @@
+[
+  {
+    "id": "pollo",
+    "name_es": "Pollo",
+    "aliases": [
+      "pollo entero",
+      "pollo troceado",
+      "pollo de corral"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "pechuga-pollo",
+    "name_es": "Pechuga de pollo",
+    "aliases": [
+      "filete de pollo",
+      "pechuga de pollo fileteada",
+      "pollo deshuesado"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "muslo-pollo",
+    "name_es": "Muslo de pollo",
+    "aliases": [
+      "contramuslo de pollo",
+      "jamoncito de pollo",
+      "muslito de pollo",
+      "pierna de pollo",
+      "cuarto trasero de pollo"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "alitas-pollo",
+    "name_es": "Alitas de pollo",
+    "aliases": [
+      "alas de pollo"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "higado-pollo",
+    "name_es": "Hígado de pollo",
+    "aliases": [
+      "higadillos de pollo"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "pavo",
+    "name_es": "Pavo",
+    "aliases": [
+      "pechuga de pavo",
+      "carne de pavo",
+      "filete de pavo"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "pavo-picado",
+    "name_es": "Carne picada de pavo",
+    "aliases": [
+      "picada de pavo",
+      "pavo picado",
+      "pavo molido"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "fiambre-pavo",
+    "name_es": "Fiambre de pavo",
+    "aliases": [
+      "jamón de pavo",
+      "pavo en lonchas",
+      "pechuga de pavo en lonchas",
+      "pavo cocido"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "ternera",
+    "name_es": "Ternera",
+    "aliases": [
+      "carne de ternera",
+      "carne de res",
+      "res",
+      "carne de vaca",
+      "vacuno",
+      "añojo"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "ternera-guisar",
+    "name_es": "Ternera para guisar",
+    "aliases": [
+      "carne para guisar",
+      "morcillo",
+      "aguja de ternera",
+      "babilla",
+      "pecho de ternera",
+      "jarrete de ternera",
+      "carrillada",
+      "carne de res para guisar",
+      "carne mechada",
+      "ropa vieja"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "filete-ternera",
+    "name_es": "Filete de ternera",
+    "aliases": [
+      "bistec",
+      "bife",
+      "entrecot",
+      "lomo de ternera",
+      "churrasco",
+      "falda de ternera",
+      "vacío",
+      "filete de res",
+      "chuletón"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "solomillo-ternera",
+    "name_es": "Solomillo de ternera",
+    "aliases": [
+      "lomo fino",
+      "filet mignon",
+      "solomillo de res"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "carne-picada-ternera",
+    "name_es": "Carne picada de ternera",
+    "aliases": [
+      "carne picada",
+      "picada de ternera",
+      "carne molida",
+      "molida de res",
+      "carne picada mixta",
+      "picadillo"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "carne-picada-cerdo",
+    "name_es": "Carne picada de cerdo",
+    "aliases": [
+      "picada de cerdo",
+      "cerdo picado",
+      "cerdo molido"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "rabo-toro",
+    "name_es": "Rabo de toro",
+    "aliases": [
+      "rabo de ternera",
+      "cola de res",
+      "rabo de vaca"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "corned-beef",
+    "name_es": "Carne de vaca en conserva",
+    "aliases": [
+      "corned beef",
+      "fiambre de ternera en lata"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "carne-kebab",
+    "name_es": "Carne de kebab",
+    "aliases": [
+      "carne de döner",
+      "kebab",
+      "carne de shawarma"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "cerdo",
+    "name_es": "Cerdo",
+    "aliases": [
+      "carne de cerdo",
+      "carne de chancho",
+      "cerdo troceado",
+      "carne de puerco"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "lomo-cerdo",
+    "name_es": "Lomo de cerdo",
+    "aliases": [
+      "cinta de lomo",
+      "solomillo de cerdo",
+      "lomo de puerco",
+      "filete de lomo"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "chuleta-cerdo",
+    "name_es": "Chuleta de cerdo",
+    "aliases": [
+      "chuleta de aguja",
+      "chuleta de lomo",
+      "chuleta de puerco"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "paleta-cerdo",
+    "name_es": "Paleta de cerdo",
+    "aliases": [
+      "aguja de cerdo",
+      "cabezada de cerdo",
+      "bondiola",
+      "presa ibérica",
+      "pluma ibérica"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "costilla-cerdo",
+    "name_es": "Costilla de cerdo",
+    "aliases": [
+      "costillar de cerdo",
+      "costillas de cerdo adobadas",
+      "ribs"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "panceta",
+    "name_es": "Panceta",
+    "aliases": [
+      "panceta fresca",
+      "tocino fresco",
+      "tocino",
+      "torrezno"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "codillo-cerdo",
+    "name_es": "Codillo de cerdo",
+    "aliases": [
+      "codillo",
+      "lacón",
+      "jarrete de cerdo"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "manitas-cerdo",
+    "name_es": "Manitas de cerdo",
+    "aliases": [
+      "pata de cerdo",
+      "manos de cerdo",
+      "patitas de cerdo"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "bacon",
+    "name_es": "Bacon",
+    "aliases": [
+      "beicon",
+      "tocineta",
+      "tocino ahumado",
+      "panceta ahumada",
+      "taquitos de bacon",
+      "lardones",
+      "tiras de bacon"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "jamon-cocido",
+    "name_es": "Jamón cocido",
+    "aliases": [
+      "jamón york",
+      "jamón dulce",
+      "fiambre de jamón",
+      "jamón cocido extra",
+      "jamón ahumado"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "jamon-serrano",
+    "name_es": "Jamón serrano",
+    "aliases": [
+      "jamón",
+      "jamón curado",
+      "prosciutto",
+      "jamón de parma",
+      "virutas de jamón",
+      "taquitos de jamón",
+      "jamón crudo"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "jamon-iberico",
+    "name_es": "Jamón ibérico",
+    "aliases": [
+      "jamón de bellota",
+      "jamón de pata negra"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "chorizo",
+    "name_es": "Chorizo",
+    "aliases": [
+      "chorizo dulce",
+      "chorizo picante",
+      "chorizo para cocer",
+      "chorizo de cantimpalo"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "salchicha",
+    "name_es": "Salchicha",
+    "aliases": [
+      "salchicha fresca",
+      "salchicha frankfurt",
+      "frankfurt",
+      "salchicha alemana",
+      "salchicha italiana",
+      "salchicha de cerdo",
+      "longaniza",
+      "butifarra",
+      "vienesa"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "kabanos",
+    "name_es": "Kabanos",
+    "aliases": [
+      "salchicha polaca",
+      "kielbasa",
+      "salchicha ahumada",
+      "cabanossi"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "morcilla",
+    "name_es": "Morcilla",
+    "aliases": [
+      "morcilla de burgos",
+      "morcilla de cebolla",
+      "moronga",
+      "rellena"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "cordero",
+    "name_es": "Cordero",
+    "aliases": [
+      "carne de cordero",
+      "cordero lechal",
+      "borrego"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "pierna-cordero",
+    "name_es": "Pierna de cordero",
+    "aliases": [
+      "paletilla de cordero",
+      "jarrete de cordero",
+      "pierna de cordero deshuesada",
+      "espaldilla de cordero"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "chuleta-cordero",
+    "name_es": "Chuleta de cordero",
+    "aliases": [
+      "chuletilla de cordero",
+      "costillar de cordero"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "cordero-picado",
+    "name_es": "Carne picada de cordero",
+    "aliases": [
+      "cordero picado",
+      "picada de cordero"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "rinon-cordero",
+    "name_es": "Riñón de cordero",
+    "aliases": [
+      "riñones"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "cabrito",
+    "name_es": "Cabrito",
+    "aliases": [
+      "carne de cabra",
+      "chivo",
+      "cabra"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "muslo-pato",
+    "name_es": "Muslo de pato",
+    "aliases": [
+      "pato",
+      "confit de pato",
+      "pierna de pato"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "ancas-rana",
+    "name_es": "Ancas de rana",
+    "aliases": [
+      "patas de rana"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "sebo",
+    "name_es": "Sebo",
+    "aliases": [
+      "grasa de ternera",
+      "grasa de cordero",
+      "grasa de riñón",
+      "sebo de vaca"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "manteca-cerdo",
+    "name_es": "Manteca de cerdo",
+    "aliases": [
+      "manteca de puerco",
+      "lardo",
+      "manteca colorá"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "grasa-pato",
+    "name_es": "Grasa de pato",
+    "aliases": [
+      "grasa de oca",
+      "grasa de ganso"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "fuet",
+    "name_es": "Fuet",
+    "aliases": [
+      "espetec",
+      "salchichón",
+      "longaniza seca"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "lomo-embuchado",
+    "name_es": "Lomo embuchado",
+    "aliases": [
+      "caña de lomo",
+      "lomo curado"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "sobrasada",
+    "name_es": "Sobrasada",
+    "aliases": [
+      "sobrassada"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "pollo-asado",
+    "name_es": "Pollo asado",
+    "aliases": [
+      "pollo rostizado",
+      "pollo a l'ast"
+    ],
+    "is_staple": false,
+    "category": "carne"
+  },
+  {
+    "id": "salmon",
+    "name_es": "Salmón",
+    "aliases": [
+      "lomo de salmón",
+      "filete de salmón",
+      "salmón fresco",
+      "rodaja de salmón"
+    ],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "salmon-ahumado",
+    "name_es": "Salmón ahumado",
+    "aliases": [
+      "salmón ahumado en lonchas"
+    ],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "bacalao",
+    "name_es": "Bacalao",
+    "aliases": [
+      "lomo de bacalao",
+      "bacalao fresco",
+      "filete de bacalao"
+    ],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "bacalao-salado",
+    "name_es": "Bacalao salado",
+    "aliases": [
+      "bacalao desalado",
+      "bacalao en salazón",
+      "migas de bacalao"
+    ],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "merluza",
+    "name_es": "Merluza",
+    "aliases": [
+      "pescadilla",
+      "lomo de merluza",
+      "filete de merluza",
+      "rodaja de merluza"
+    ],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "pescado-blanco",
+    "name_es": "Pescado blanco",
+    "aliases": [
+      "filete de pescado blanco",
+      "filete de pescado",
+      "pescado",
+      "abadejo",
+      "panga",
+      "eglefino",
+      "gallo",
+      "lenguado",
+      "tilapia",
+      "corvina"
+    ],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "pescado-blanco-ahumado",
+    "name_es": "Pescado blanco ahumado",
+    "aliases": [
+      "eglefino ahumado",
+      "abadejo ahumado",
+      "bacalao ahumado"
+    ],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "lubina",
+    "name_es": "Lubina",
+    "aliases": [
+      "robalo",
+      "filete de lubina",
+      "barramundi"
+    ],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "pargo",
+    "name_es": "Pargo",
+    "aliases": [
+      "huachinango",
+      "pargo rojo",
+      "pargo colorado"
+    ],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "rape",
+    "name_es": "Rape",
+    "aliases": [
+      "cola de rape",
+      "pejesapo"
+    ],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "caballa",
+    "name_es": "Caballa",
+    "aliases": [
+      "verdel",
+      "macarela",
+      "estornino"
+    ],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "sardina",
+    "name_es": "Sardina",
+    "aliases": [
+      "sardinilla",
+      "sardinas en lata",
+      "sardina en aceite"
+    ],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "arenque",
+    "name_es": "Arenque",
+    "aliases": [
+      "arenque ahumado"
+    ],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "trucha",
+    "name_es": "Trucha",
+    "aliases": [
+      "trucha arcoíris",
+      "trucha asalmonada"
+    ],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "atun",
+    "name_es": "Atún fresco",
+    "aliases": [
+      "lomo de atún",
+      "tataki de atún",
+      "rodaja de atún",
+      "atún rojo"
+    ],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "atun-lata",
+    "name_es": "Atún en lata",
+    "aliases": [
+      "atún",
+      "atún en conserva",
+      "atún en aceite",
+      "atún al natural",
+      "lata de atún",
+      "atún claro"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "bonito",
+    "name_es": "Bonito del norte",
+    "aliases": [
+      "bonito",
+      "bonito en conserva",
+      "bonito en aceite"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "anchoa",
+    "name_es": "Anchoa",
+    "aliases": [
+      "filete de anchoa",
+      "anchoas en aceite",
+      "anchoveta"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "dorada",
+    "name_es": "Dorada",
+    "aliases": [],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "boqueron",
+    "name_es": "Boquerón",
+    "aliases": [
+      "boquerones en vinagre",
+      "anchoa fresca"
+    ],
+    "is_staple": false,
+    "category": "pescado"
+  },
+  {
+    "id": "gamba",
+    "name_es": "Gamba",
+    "aliases": [
+      "camarón",
+      "gamba pelada",
+      "quisquilla",
+      "gamba blanca",
+      "gamba arrocera"
+    ],
+    "is_staple": false,
+    "category": "marisco"
+  },
+  {
+    "id": "langostino",
+    "name_es": "Langostino",
+    "aliases": [
+      "langostino tigre",
+      "gambón",
+      "camarón grande",
+      "langostino cocido"
+    ],
+    "is_staple": false,
+    "category": "marisco"
+  },
+  {
+    "id": "gamba-seca",
+    "name_es": "Gamba seca",
+    "aliases": [
+      "camarón seco"
+    ],
+    "is_staple": false,
+    "category": "marisco"
+  },
+  {
+    "id": "pasta-gamba",
+    "name_es": "Pasta de gambas",
+    "aliases": [
+      "pasta de camarón",
+      "belacan",
+      "terasi"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "calamar",
+    "name_es": "Calamar",
+    "aliases": [
+      "chipirón",
+      "puntilla",
+      "anillas de calamar",
+      "rabas",
+      "calamarcito"
+    ],
+    "is_staple": false,
+    "category": "marisco"
+  },
+  {
+    "id": "sepia",
+    "name_es": "Sepia",
+    "aliases": [
+      "choco",
+      "jibia"
+    ],
+    "is_staple": false,
+    "category": "marisco"
+  },
+  {
+    "id": "pulpo",
+    "name_es": "Pulpo",
+    "aliases": [
+      "pulpo cocido",
+      "pata de pulpo"
+    ],
+    "is_staple": false,
+    "category": "marisco"
+  },
+  {
+    "id": "mejillon",
+    "name_es": "Mejillón",
+    "aliases": [
+      "choro",
+      "cholgas",
+      "mejillón en escabeche",
+      "mejillones cocidos"
+    ],
+    "is_staple": false,
+    "category": "marisco"
+  },
+  {
+    "id": "almeja",
+    "name_es": "Almeja",
+    "aliases": [
+      "chirla",
+      "berberecho",
+      "almeja japonesa"
+    ],
+    "is_staple": false,
+    "category": "marisco"
+  },
+  {
+    "id": "ostra",
+    "name_es": "Ostra",
+    "aliases": [
+      "ostión"
+    ],
+    "is_staple": false,
+    "category": "marisco"
+  },
+  {
+    "id": "bogavante",
+    "name_es": "Bogavante",
+    "aliases": [
+      "langosta"
+    ],
+    "is_staple": false,
+    "category": "marisco"
+  },
+  {
+    "id": "cangrejo",
+    "name_es": "Carne de cangrejo",
+    "aliases": [
+      "cangrejo",
+      "jaiba",
+      "buey de mar",
+      "centollo"
+    ],
+    "is_staple": false,
+    "category": "marisco"
+  },
+  {
+    "id": "caracola",
+    "name_es": "Caracola de mar",
+    "aliases": [
+      "caracol de mar",
+      "lambí",
+      "cobo"
+    ],
+    "is_staple": false,
+    "category": "marisco"
+  },
+  {
+    "id": "surimi",
+    "name_es": "Surimi",
+    "aliases": [
+      "palito de cangrejo",
+      "barrita de surimi",
+      "palito de mar"
+    ],
+    "is_staple": false,
+    "category": "marisco"
+  },
+  {
+    "id": "marisco-congelado",
+    "name_es": "Mezcla de marisco congelado",
+    "aliases": [
+      "preparado de paella",
+      "cóctel de marisco",
+      "frutos del mar",
+      "marisco variado",
+      "mariscos congelados"
+    ],
+    "is_staple": false,
+    "category": "congelados"
+  },
+  {
+    "id": "huevo",
+    "name_es": "Huevo",
+    "aliases": [
+      "huevo campero",
+      "huevo de gallina",
+      "huevo batido",
+      "huevo ecológico"
+    ],
+    "is_staple": false,
+    "category": "huevos"
+  },
+  {
+    "id": "clara-huevo",
+    "name_es": "Clara de huevo",
+    "aliases": [
+      "claras pasteurizadas",
+      "clara líquida"
+    ],
+    "is_staple": false,
+    "category": "huevos"
+  },
+  {
+    "id": "yema-huevo",
+    "name_es": "Yema de huevo",
+    "aliases": [
+      "yema"
+    ],
+    "is_staple": false,
+    "category": "huevos"
+  },
+  {
+    "id": "leche",
+    "name_es": "Leche",
+    "aliases": [
+      "leche entera",
+      "leche semidesnatada",
+      "leche semi",
+      "leche de vaca",
+      "leche sin lactosa"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "leche-desnatada",
+    "name_es": "Leche desnatada",
+    "aliases": [
+      "leche descremada",
+      "leche 0%",
+      "leche desgrasada"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "leche-evaporada",
+    "name_es": "Leche evaporada",
+    "aliases": [
+      "leche ideal"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "leche-condensada",
+    "name_es": "Leche condensada",
+    "aliases": [
+      "leche condensada azucarada",
+      "lechera"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "suero-mantequilla",
+    "name_es": "Suero de mantequilla",
+    "aliases": [
+      "buttermilk",
+      "suero de leche",
+      "leche agria",
+      "leche cortada",
+      "leche fermentada"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "mantequilla",
+    "name_es": "Mantequilla",
+    "aliases": [
+      "manteca",
+      "mantequilla sin sal",
+      "mantequilla con sal",
+      "mantequilla derretida",
+      "mantequilla fría"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "margarina",
+    "name_es": "Margarina",
+    "aliases": [
+      "mantequilla vegana",
+      "mantequilla vegetal",
+      "margarina vegetal"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "ghee",
+    "name_es": "Ghee",
+    "aliases": [
+      "mantequilla clarificada",
+      "manteca clarificada"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "nata",
+    "name_es": "Nata",
+    "aliases": [
+      "nata para cocinar",
+      "nata para montar",
+      "nata líquida",
+      "crema de leche",
+      "crema para batir",
+      "crema doble",
+      "crema espesa",
+      "crema",
+      "nata montada",
+      "malai"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "nata-agria",
+    "name_es": "Nata agria",
+    "aliases": [
+      "crema agria",
+      "crème fraîche",
+      "crema ácida",
+      "smetana"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "yogur-natural",
+    "name_es": "Yogur natural",
+    "aliases": [
+      "yogur",
+      "yogurt",
+      "yoghurt",
+      "yogurt natural",
+      "yogur entero",
+      "yogur sin azúcar"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "yogur-griego",
+    "name_es": "Yogur griego",
+    "aliases": [
+      "yogur griego natural",
+      "yogurt griego",
+      "yogur colado",
+      "yogur estilo griego"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-fresco-batido",
+    "name_es": "Queso fresco batido",
+    "aliases": [
+      "queso batido",
+      "quark",
+      "fromage frais",
+      "queso batido 0%"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "skyr",
+    "name_es": "Skyr",
+    "aliases": [
+      "yogur skyr"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "kefir",
+    "name_es": "Kéfir",
+    "aliases": [
+      "kefir de leche"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-fresco",
+    "name_es": "Queso fresco",
+    "aliases": [
+      "queso de burgos",
+      "queso blanco",
+      "queso fresco de cabra",
+      "queso panela",
+      "queso de untar fresco"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-semicurado",
+    "name_es": "Queso semicurado",
+    "aliases": [
+      "queso",
+      "queso tierno",
+      "queso de barra",
+      "queso en lonchas",
+      "queso gouda",
+      "gouda",
+      "edam",
+      "queso edam",
+      "monterey jack",
+      "queso amarillo",
+      "queso mantecoso",
+      "queso chanco"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-curado",
+    "name_es": "Queso curado",
+    "aliases": [
+      "queso viejo",
+      "queso añejo",
+      "queso duro"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-rallado",
+    "name_es": "Queso rallado",
+    "aliases": [
+      "queso para gratinar",
+      "mezcla de quesos rallados",
+      "queso rallado mezcla",
+      "queso para pizza",
+      "queso mexicano rallado"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-cheddar",
+    "name_es": "Queso cheddar",
+    "aliases": [
+      "cheddar",
+      "cheddar curado",
+      "queso cheddar en lonchas"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-emmental",
+    "name_es": "Queso emmental",
+    "aliases": [
+      "emmental",
+      "queso suizo",
+      "emmentaler"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-gruyere",
+    "name_es": "Queso gruyère",
+    "aliases": [
+      "gruyère",
+      "comté",
+      "queso comté"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-parmesano",
+    "name_es": "Queso parmesano",
+    "aliases": [
+      "parmesano",
+      "parmigiano reggiano",
+      "grana padano",
+      "queso grana padano",
+      "queso reggianito"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-pecorino",
+    "name_es": "Queso pecorino",
+    "aliases": [
+      "pecorino",
+      "pecorino romano"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-manchego",
+    "name_es": "Queso manchego",
+    "aliases": [
+      "manchego",
+      "queso de oveja curado"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "mozzarella",
+    "name_es": "Mozzarella",
+    "aliases": [
+      "queso mozzarella",
+      "mozzarella fresca",
+      "mozarela",
+      "bola de mozzarella",
+      "burrata",
+      "mozzarella rallada"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-feta",
+    "name_es": "Queso feta",
+    "aliases": [
+      "feta",
+      "queso de oveja tierno",
+      "bryndza"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-cabra",
+    "name_es": "Queso de cabra",
+    "aliases": [
+      "rulo de cabra",
+      "queso de cabra tierno",
+      "chèvre"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-brie",
+    "name_es": "Queso brie",
+    "aliases": [
+      "brie",
+      "camembert",
+      "queso camembert"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-azul",
+    "name_es": "Queso azul",
+    "aliases": [
+      "stilton",
+      "roquefort",
+      "gorgonzola",
+      "queso cabrales",
+      "cabrales",
+      "queso valdeón"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "ricotta",
+    "name_es": "Ricotta",
+    "aliases": [
+      "queso ricotta"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "requeson",
+    "name_es": "Requesón",
+    "aliases": [
+      "cottage cheese",
+      "queso cottage",
+      "queso cottage light",
+      "cuajada de queso"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "mascarpone",
+    "name_es": "Mascarpone",
+    "aliases": [
+      "queso mascarpone"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-crema",
+    "name_es": "Queso crema",
+    "aliases": [
+      "queso para untar",
+      "queso de untar",
+      "philadelphia",
+      "queso philadelphia",
+      "queso crema light"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "paneer",
+    "name_es": "Paneer",
+    "aliases": [
+      "queso paneer",
+      "queso indio"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "queso-fundido",
+    "name_es": "Queso fundido",
+    "aliases": [
+      "salsa de queso",
+      "queso para nachos",
+      "queso líquido",
+      "queso en porciones"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "natillas",
+    "name_es": "Natillas",
+    "aliases": [
+      "crema pastelera",
+      "custard",
+      "crema inglesa"
+    ],
+    "is_staple": false,
+    "category": "lacteos"
+  },
+  {
+    "id": "helado",
+    "name_es": "Helado",
+    "aliases": [
+      "helado de vainilla",
+      "nieve"
+    ],
+    "is_staple": false,
+    "category": "congelados"
+  },
+  {
+    "id": "proteina-whey",
+    "name_es": "Proteína en polvo",
+    "aliases": [
+      "whey",
+      "whey protein",
+      "proteína whey",
+      "proteína de suero",
+      "batido de proteínas",
+      "proteína isolate",
+      "proteína vegana"
+    ],
+    "is_staple": false,
+    "category": "otros"
+  },
+  {
+    "id": "bebida-almendra",
+    "name_es": "Bebida de almendras",
+    "aliases": [
+      "leche de almendras",
+      "bebida de almendra sin azúcar"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "bebida-soja",
+    "name_es": "Bebida de soja",
+    "aliases": [
+      "leche de soja",
+      "leche de soya",
+      "bebida vegetal",
+      "leche vegetal"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "bebida-avena",
+    "name_es": "Bebida de avena",
+    "aliases": [
+      "leche de avena"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "leche-coco",
+    "name_es": "Leche de coco",
+    "aliases": [
+      "leche de coco light",
+      "leche de coco en lata"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "crema-coco",
+    "name_es": "Crema de coco",
+    "aliases": [
+      "nata de coco",
+      "crema de coco en lata"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "cebolla",
+    "name_es": "Cebolla",
+    "aliases": [
+      "cebolla blanca",
+      "cebolla amarilla",
+      "cebolla dulce",
+      "cebolla picada"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "cebolla-morada",
+    "name_es": "Cebolla morada",
+    "aliases": [
+      "cebolla roja",
+      "cebolla lila"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "chalota",
+    "name_es": "Chalota",
+    "aliases": [
+      "escalonia",
+      "echalote",
+      "chalote",
+      "cebolla francesa",
+      "cebolla perla",
+      "ascalonia"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "cebolleta",
+    "name_es": "Cebolleta",
+    "aliases": [
+      "cebolla de verdeo",
+      "cebollín",
+      "cebolla tierna",
+      "cebolla larga",
+      "cebolla china",
+      "cebolla de rabo",
+      "cebolla cambray",
+      "cebollino chino"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "cebolleta-encurtida",
+    "name_es": "Cebolleta encurtida",
+    "aliases": [
+      "cebollitas en vinagre",
+      "cebollita encurtida",
+      "cebolla encurtida"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "ajo",
+    "name_es": "Ajo",
+    "aliases": [
+      "diente de ajo",
+      "cabeza de ajo",
+      "ajo picado",
+      "ajo morado",
+      "ajo laminado"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "ajo-polvo",
+    "name_es": "Ajo en polvo",
+    "aliases": [
+      "ajo granulado",
+      "ajo molido",
+      "ajo deshidratado"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "cebolla-polvo",
+    "name_es": "Cebolla en polvo",
+    "aliases": [
+      "cebolla granulada",
+      "cebolla molida",
+      "cebolla deshidratada"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "ajo-silvestre",
+    "name_es": "Ajo silvestre",
+    "aliases": [
+      "ajo de oso",
+      "ajo de los osos"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "ajo-encurtido",
+    "name_es": "Ajo encurtido",
+    "aliases": [
+      "ajos en vinagre"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "jengibre",
+    "name_es": "Jengibre",
+    "aliases": [
+      "jengibre fresco",
+      "raíz de jengibre",
+      "kion"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "jengibre-molido",
+    "name_es": "Jengibre molido",
+    "aliases": [
+      "jengibre en polvo"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "pasta-jengibre",
+    "name_es": "Pasta de jengibre",
+    "aliases": [
+      "pasta de jengibre y ajo",
+      "pasta de ajo y jengibre",
+      "jengibre rallado"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "galanga",
+    "name_es": "Galanga",
+    "aliases": [
+      "galangal",
+      "pasta de galanga",
+      "jengibre tailandés"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "hierba-limon",
+    "name_es": "Hierba limón",
+    "aliases": [
+      "citronela",
+      "lemongrass",
+      "zacate de limón",
+      "limoncillo",
+      "hierba de limón"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "tomate",
+    "name_es": "Tomate",
+    "aliases": [
+      "tomate pera",
+      "tomate de rama",
+      "jitomate",
+      "tomate en rama",
+      "tomate raf",
+      "tomate canario",
+      "tomate maduro",
+      "tomate de ensalada",
+      "tomate rosa",
+      "tomate natural"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "tomate-cherry",
+    "name_es": "Tomate cherry",
+    "aliases": [
+      "tomate cereza",
+      "tomatito",
+      "cherry",
+      "tomate cherry pera",
+      "tomate cherry rama"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "tomate-triturado",
+    "name_es": "Tomate triturado",
+    "aliases": [
+      "tomate troceado",
+      "tomate en lata",
+      "tomate natural triturado",
+      "tomate pelado",
+      "tomate en conserva",
+      "passata",
+      "tomate tamizado",
+      "tomate rallado",
+      "tomate entero pelado"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "tomate-frito",
+    "name_es": "Tomate frito",
+    "aliases": [
+      "salsa de tomate",
+      "tomate frito casero",
+      "salsa pomodoro",
+      "salsa marinara"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "tomate-concentrado",
+    "name_es": "Tomate concentrado",
+    "aliases": [
+      "concentrado de tomate",
+      "pasta de tomate",
+      "puré de tomate",
+      "doble concentrado de tomate"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "tomate-seco",
+    "name_es": "Tomate seco",
+    "aliases": [
+      "tomate secado al sol",
+      "tomate seco en aceite",
+      "tomate deshidratado"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "ketchup",
+    "name_es": "Ketchup",
+    "aliases": [
+      "catsup",
+      "catchup",
+      "salsa ketchup"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "pimiento-rojo",
+    "name_es": "Pimiento rojo",
+    "aliases": [
+      "pimiento",
+      "pimiento morrón",
+      "morrón",
+      "ají morrón",
+      "chile morrón",
+      "pimentón rojo fresco",
+      "pimiento rojo asar",
+      "pimientos variados",
+      "pimiento tricolor",
+      "pimiento romano",
+      "pimiento dulce"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "pimiento-verde",
+    "name_es": "Pimiento verde",
+    "aliases": [
+      "morrón verde",
+      "ají verde dulce",
+      "pimiento verde grande"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "pimiento-amarillo",
+    "name_es": "Pimiento amarillo",
+    "aliases": [
+      "morrón amarillo",
+      "pimiento naranja"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "pimiento-italiano",
+    "name_es": "Pimiento italiano",
+    "aliases": [
+      "pimiento verde italiano",
+      "cubanela",
+      "pimiento cubanela",
+      "pimiento de freír",
+      "pimiento banana",
+      "ají cubanela"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "pimiento-padron",
+    "name_es": "Pimiento de Padrón",
+    "aliases": [
+      "padrón"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "pimiento-piquillo",
+    "name_es": "Pimiento del piquillo",
+    "aliases": [
+      "piquillo",
+      "pimiento piquillo",
+      "pimientos del piquillo asados",
+      "peppadew"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "pimiento-asado",
+    "name_es": "Pimiento asado",
+    "aliases": [
+      "pimiento rojo asado",
+      "pimiento asado en tiras",
+      "pimiento morrón asado",
+      "escalivada"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "guindilla-fresca",
+    "name_es": "Guindilla fresca",
+    "aliases": [
+      "chile",
+      "chile fresco",
+      "ají picante",
+      "chile verde",
+      "chile rojo",
+      "ají",
+      "guindilla verde",
+      "guindilla roja",
+      "chile ojo de pájaro",
+      "habanero",
+      "chile habanero",
+      "scotch bonnet",
+      "chile serrano",
+      "rocoto"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "jalapeno",
+    "name_es": "Jalapeño",
+    "aliases": [
+      "chile jalapeño",
+      "jalapeños en vinagre"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "guindilla-seca",
+    "name_es": "Guindilla seca",
+    "aliases": [
+      "guindilla",
+      "chile seco",
+      "ají seco",
+      "chile de árbol",
+      "chile ancho",
+      "chile guajillo",
+      "chile pasilla",
+      "ñora",
+      "guindilla cayena"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "chile-copos",
+    "name_es": "Chile en copos",
+    "aliases": [
+      "guindilla triturada",
+      "pimienta roja triturada",
+      "chili flakes",
+      "ají molido",
+      "copos de guindilla",
+      "chile quebrado",
+      "pul biber"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "chile-polvo",
+    "name_es": "Chile en polvo",
+    "aliases": [
+      "chili en polvo",
+      "chile molido",
+      "chili molido",
+      "ají en polvo",
+      "guindilla molida"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "cayena",
+    "name_es": "Cayena molida",
+    "aliases": [
+      "cayena",
+      "pimienta de cayena",
+      "cayena en polvo"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "pepino",
+    "name_es": "Pepino",
+    "aliases": [
+      "pepino holandés",
+      "pepino corto"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "pepinillo",
+    "name_es": "Pepinillo",
+    "aliases": [
+      "pepinillo en vinagre",
+      "encurtido",
+      "pepinillo agridulce",
+      "pepinillo al eneldo",
+      "banderilla"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "zanahoria",
+    "name_es": "Zanahoria",
+    "aliases": [
+      "zanahoria baby",
+      "zanahoria rallada"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "patata",
+    "name_es": "Patata",
+    "aliases": [
+      "papa",
+      "patata nueva",
+      "patata para guisar",
+      "patata para freír",
+      "patata baby",
+      "patata roja",
+      "patata agria",
+      "patata monalisa",
+      "papa criolla",
+      "patata para cocer",
+      "patata pequeña"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "patatas-fritas-congeladas",
+    "name_es": "Patatas fritas congeladas",
+    "aliases": [
+      "papas fritas",
+      "patatas prefritas",
+      "patatas fritas",
+      "patatas para horno",
+      "papas a la francesa"
+    ],
+    "is_staple": false,
+    "category": "congelados"
+  },
+  {
+    "id": "boniato",
+    "name_es": "Boniato",
+    "aliases": [
+      "batata",
+      "camote",
+      "papa dulce",
+      "moniato",
+      "patata dulce"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "yuca",
+    "name_es": "Yuca",
+    "aliases": [
+      "mandioca",
+      "casava",
+      "aipim"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "malanga",
+    "name_es": "Malanga",
+    "aliases": [
+      "taro",
+      "yautía",
+      "ocumo",
+      "eddo",
+      "otoe",
+      "papa china"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "name",
+    "name_es": "Ñame",
+    "aliases": [
+      "yam",
+      "ñame blanco"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "calabacin",
+    "name_es": "Calabacín",
+    "aliases": [
+      "zucchini",
+      "zapallito",
+      "zapallito italiano",
+      "calabacita",
+      "zuchini",
+      "zapallo italiano",
+      "calabacín verde"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "berenjena",
+    "name_es": "Berenjena",
+    "aliases": [
+      "berenjena morada",
+      "berenjena baby",
+      "berenjena china"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "calabaza",
+    "name_es": "Calabaza",
+    "aliases": [
+      "zapallo",
+      "auyama",
+      "ahuyama",
+      "calabaza butternut",
+      "calabaza violín",
+      "zapallo anco",
+      "calabaza cacahuete",
+      "ayote",
+      "calabaza de invierno",
+      "butternut"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "pure-calabaza",
+    "name_es": "Puré de calabaza",
+    "aliases": [
+      "calabaza en puré",
+      "crema de calabaza"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "brocoli",
+    "name_es": "Brócoli",
+    "aliases": [
+      "brécol",
+      "bróculi",
+      "brocolini",
+      "bimi",
+      "brócoli chino",
+      "kai lan"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "coliflor",
+    "name_es": "Coliflor",
+    "aliases": [
+      "coliflor morada",
+      "ramillete de coliflor"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "repollo",
+    "name_es": "Repollo",
+    "aliases": [
+      "col",
+      "berza",
+      "col blanca",
+      "repollo blanco",
+      "col de milán",
+      "col lisa",
+      "col picuda",
+      "hoja de col",
+      "hoja de repollo"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "lombarda",
+    "name_es": "Lombarda",
+    "aliases": [
+      "col morada",
+      "repollo morado",
+      "col lombarda",
+      "repollo rojo"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "col-china",
+    "name_es": "Col china",
+    "aliases": [
+      "repollo chino",
+      "col de napa",
+      "col napa",
+      "pekinensis",
+      "col de pekín"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "pak-choi",
+    "name_es": "Pak choi",
+    "aliases": [
+      "bok choy",
+      "bok choi",
+      "acelga china",
+      "col china de hoja"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "kale",
+    "name_es": "Kale",
+    "aliases": [
+      "col rizada",
+      "berza rizada",
+      "col crespa"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "espinaca",
+    "name_es": "Espinaca",
+    "aliases": [
+      "espinaca baby",
+      "espinaca fresca",
+      "espinaca congelada",
+      "hojas verdes",
+      "amaranto",
+      "callaloo",
+      "espinaca de agua",
+      "morning glory",
+      "mulukhiya"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "acelga",
+    "name_es": "Acelga",
+    "aliases": [
+      "acelga verde",
+      "penca de acelga",
+      "acelga roja"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "lechuga",
+    "name_es": "Lechuga",
+    "aliases": [
+      "lechuga romana",
+      "cogollo",
+      "lechuga iceberg",
+      "cogollo de tudela",
+      "lechuga trocadero",
+      "mezcla de lechugas",
+      "brotes tiernos",
+      "mezclum",
+      "ensalada verde",
+      "lechuga hoja de roble",
+      "lechuga batavia"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "rucula",
+    "name_es": "Rúcula",
+    "aliases": [
+      "rúgula",
+      "arúgula",
+      "rucola",
+      "roqueta"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "canonigos",
+    "name_es": "Canónigos",
+    "aliases": [
+      "hierba de los canónigos",
+      "valerianela",
+      "lechuga de campo",
+      "milamores"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "apio",
+    "name_es": "Apio",
+    "aliases": [
+      "rama de apio",
+      "apio verde",
+      "tallo de apio"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "apionabo",
+    "name_es": "Apionabo",
+    "aliases": [
+      "raíz de apio",
+      "apio nabo",
+      "apio rábano"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "puerro",
+    "name_es": "Puerro",
+    "aliases": [
+      "ajo porro",
+      "poro",
+      "ajo puerro"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "hinojo",
+    "name_es": "Hinojo",
+    "aliases": [
+      "bulbo de hinojo",
+      "hinojo fresco"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "esparrago-verde",
+    "name_es": "Espárrago verde",
+    "aliases": [
+      "espárrago",
+      "espárrago triguero",
+      "triguero",
+      "espárrago fino"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "esparrago-blanco",
+    "name_es": "Espárrago blanco",
+    "aliases": [
+      "espárrago de navarra",
+      "espárrago en conserva",
+      "espárrago blanco en lata"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "alcachofa",
+    "name_es": "Alcachofa",
+    "aliases": [
+      "alcaucil",
+      "corazón de alcachofa",
+      "alcachofa en conserva"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "tupinambo",
+    "name_es": "Tupinambo",
+    "aliases": [
+      "aguaturma",
+      "pataca",
+      "alcachofa de jerusalén",
+      "topinambur"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "champinon",
+    "name_es": "Champiñón",
+    "aliases": [
+      "hongo",
+      "champiñón laminado",
+      "champiñón portobello",
+      "portobello",
+      "champiñón marrón",
+      "champiñón blanco",
+      "cremini"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "seta",
+    "name_es": "Seta",
+    "aliases": [
+      "seta de ostra",
+      "seta de cardo",
+      "níscalo",
+      "boletus",
+      "hongo silvestre",
+      "seta variada",
+      "girgola",
+      "shimeji",
+      "enoki",
+      "rebozuelo"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "shiitake",
+    "name_es": "Shiitake",
+    "aliases": [
+      "seta shiitake",
+      "hongo shiitake"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "oreja-judas",
+    "name_es": "Oreja de Judas",
+    "aliases": [
+      "hongo negro",
+      "seta oreja de judas",
+      "hongo oreja de judas",
+      "wood ear"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "judia-verde",
+    "name_es": "Judía verde",
+    "aliases": [
+      "ejote",
+      "vainita",
+      "chaucha",
+      "habichuela",
+      "judía plana",
+      "judía redonda",
+      "judía verde fina",
+      "bajoca",
+      "frijol verde",
+      "judía larga china"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "tirabeque",
+    "name_es": "Tirabeque",
+    "aliases": [
+      "guisante mollar",
+      "arveja china",
+      "bisalto",
+      "snow peas",
+      "sugar snap",
+      "vaina de guisante"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "guisante",
+    "name_es": "Guisante",
+    "aliases": [
+      "arveja",
+      "chícharo",
+      "petit pois",
+      "guisante fino",
+      "guisante congelado",
+      "arverja"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "maiz-dulce",
+    "name_es": "Maíz dulce",
+    "aliases": [
+      "maíz",
+      "choclo",
+      "elote",
+      "mazorca",
+      "maíz en lata",
+      "jojoto",
+      "mazorca de maíz",
+      "maíz en grano",
+      "crema de maíz"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "remolacha",
+    "name_es": "Remolacha",
+    "aliases": [
+      "betabel",
+      "betarraga",
+      "remolacha cocida",
+      "remolacha roja"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "rabano",
+    "name_es": "Rábano",
+    "aliases": [
+      "rabanito",
+      "rabanito rojo"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "daikon",
+    "name_es": "Rábano daikon",
+    "aliases": [
+      "daikon",
+      "rábano japonés",
+      "nabo japonés",
+      "rábano blanco",
+      "rábano chino"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "nabo",
+    "name_es": "Nabo",
+    "aliases": [
+      "colinabo",
+      "nabo sueco",
+      "nabiza",
+      "grelo"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "chirivia",
+    "name_es": "Chirivía",
+    "aliases": [
+      "pastinaca",
+      "chirivía blanca"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "brotes-soja",
+    "name_es": "Brotes de soja",
+    "aliases": [
+      "germinado de soja",
+      "brotes de frijol",
+      "germen de soja",
+      "brotes de judía mungo",
+      "germinados",
+      "soja germinada"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "brotes-bambu",
+    "name_es": "Brotes de bambú",
+    "aliases": [
+      "bambú",
+      "brote de bambú en lata"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "castana-agua",
+    "name_es": "Castaña de agua",
+    "aliases": [
+      "castaña de agua china"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "palmito",
+    "name_es": "Palmito",
+    "aliases": [
+      "corazón de palmito",
+      "palmitos en lata"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "hoja-parra",
+    "name_es": "Hoja de parra",
+    "aliases": [
+      "hoja de vid",
+      "hojas de parra en salmuera",
+      "dolma"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "hoja-platano",
+    "name_es": "Hoja de plátano",
+    "aliases": [
+      "hoja de banano",
+      "hoja de bijao",
+      "hoja de banana"
+    ],
+    "is_staple": false,
+    "category": "otros"
+  },
+  {
+    "id": "hoja-pandan",
+    "name_es": "Hoja de pandan",
+    "aliases": [
+      "pandan",
+      "pandano"
+    ],
+    "is_staple": false,
+    "category": "otros"
+  },
+  {
+    "id": "hoja-lima-kaffir",
+    "name_es": "Hoja de lima kaffir",
+    "aliases": [
+      "hoja de lima",
+      "hoja de combava",
+      "lima kaffir",
+      "hoja de makrut",
+      "hoja de limero"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "verduras-variadas",
+    "name_es": "Verduras variadas",
+    "aliases": [
+      "verdura",
+      "mezcla de verduras",
+      "menestra",
+      "verduras asadas",
+      "hortalizas",
+      "verduras para asar",
+      "verduras al horno"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "verduras-wok",
+    "name_es": "Verduras para wok",
+    "aliases": [
+      "salteado de verduras",
+      "verduras para saltear",
+      "verduras salteadas congeladas",
+      "mezcla oriental"
+    ],
+    "is_staple": false,
+    "category": "congelados"
+  },
+  {
+    "id": "aguacate",
+    "name_es": "Aguacate",
+    "aliases": [
+      "palta",
+      "avocado",
+      "aguacate hass"
+    ],
+    "is_staple": false,
+    "category": "verdura"
+  },
+  {
+    "id": "soja-grano",
+    "name_es": "Soja en grano",
+    "aliases": [
+      "edamame",
+      "frijol de soja",
+      "haba de soja",
+      "soja verde"
+    ],
+    "is_staple": false,
+    "category": "legumbres"
+  },
+  {
+    "id": "soja-texturizada",
+    "name_es": "Soja texturizada",
+    "aliases": [
+      "proteína de soja texturizada",
+      "carne de soja",
+      "heura"
+    ],
+    "is_staple": false,
+    "category": "legumbres"
+  },
+  {
+    "id": "manzana",
+    "name_es": "Manzana",
+    "aliases": [
+      "manzana golden",
+      "manzana reineta",
+      "manzana fuji",
+      "manzana roja",
+      "manzana verde",
+      "manzana granny smith",
+      "manzana pink lady",
+      "manzana gala",
+      "manzana para cocinar"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "pera",
+    "name_es": "Pera",
+    "aliases": [
+      "pera conferencia",
+      "pera blanquilla",
+      "pera ercolini"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "platano",
+    "name_es": "Plátano",
+    "aliases": [
+      "banana",
+      "banano",
+      "cambur",
+      "guineo",
+      "plátano de canarias",
+      "banana madura"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "platano-macho",
+    "name_es": "Plátano macho",
+    "aliases": [
+      "plátano para freír",
+      "plátano verde",
+      "maduro",
+      "plátano maduro",
+      "tostón",
+      "plantain",
+      "cocoyam"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "naranja",
+    "name_es": "Naranja",
+    "aliases": [
+      "naranja de zumo",
+      "naranja de mesa",
+      "ralladura de naranja",
+      "piel de naranja",
+      "cáscara de naranja"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "mandarina",
+    "name_es": "Mandarina",
+    "aliases": [
+      "clementina",
+      "satsuma"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "zumo-naranja",
+    "name_es": "Zumo de naranja",
+    "aliases": [
+      "jugo de naranja",
+      "zumo de naranja natural"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "limon",
+    "name_es": "Limón",
+    "aliases": [
+      "limón amarillo",
+      "zumo de limón",
+      "jugo de limón",
+      "ralladura de limón",
+      "piel de limón",
+      "cáscara de limón",
+      "limón sin tratar"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "lima",
+    "name_es": "Lima",
+    "aliases": [
+      "limón verde",
+      "lima ácida",
+      "zumo de lima",
+      "jugo de lima",
+      "ralladura de lima",
+      "limón sutil",
+      "limón persa"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "pomelo",
+    "name_es": "Pomelo",
+    "aliases": [
+      "toronja",
+      "pomelo rosa"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "fresa",
+    "name_es": "Fresa",
+    "aliases": [
+      "frutilla",
+      "fresón"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "frambuesa",
+    "name_es": "Frambuesa",
+    "aliases": [
+      "frambuesa fresca"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "arandano",
+    "name_es": "Arándano",
+    "aliases": [
+      "mora azul",
+      "blueberry",
+      "arándano azul",
+      "baya de saskatoon"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "mora",
+    "name_es": "Mora",
+    "aliases": [
+      "zarzamora",
+      "mora silvestre"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "arandano-rojo",
+    "name_es": "Arándano rojo",
+    "aliases": [
+      "cranberry",
+      "arándano rojo deshidratado",
+      "arándano seco",
+      "arándano rojo seco"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "grosella",
+    "name_es": "Grosella",
+    "aliases": [
+      "grosella roja",
+      "grosella negra",
+      "casis",
+      "zarzaparrilla roja"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "cereza",
+    "name_es": "Cereza",
+    "aliases": [
+      "picota",
+      "cereza seca",
+      "cereza deshidratada",
+      "guinda"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "cereza-confitada",
+    "name_es": "Cereza confitada",
+    "aliases": [
+      "guinda confitada",
+      "cereza en almíbar",
+      "cereza glaseada",
+      "cereza al marrasquino"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "melocoton",
+    "name_es": "Melocotón",
+    "aliases": [
+      "durazno",
+      "paraguayo",
+      "nectarina",
+      "melocotón en almíbar"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "albaricoque",
+    "name_es": "Albaricoque",
+    "aliases": [
+      "damasco",
+      "chabacano",
+      "albérchigo"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "orejon",
+    "name_es": "Orejón",
+    "aliases": [
+      "albaricoque seco",
+      "orejón de albaricoque",
+      "damasco seco",
+      "albaricoque deshidratado"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "higo",
+    "name_es": "Higo",
+    "aliases": [
+      "breva",
+      "higo seco"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "mango",
+    "name_es": "Mango",
+    "aliases": [
+      "mango maduro"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "papaya-verde",
+    "name_es": "Papaya verde",
+    "aliases": [
+      "lechosa verde",
+      "papaya"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "pina",
+    "name_es": "Piña",
+    "aliases": [
+      "ananá",
+      "piña en almíbar",
+      "piña en lata",
+      "piña natural"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "zumo-pina",
+    "name_es": "Zumo de piña",
+    "aliases": [
+      "jugo de piña",
+      "jugo de ananá"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "zumo-melocoton",
+    "name_es": "Zumo de melocotón",
+    "aliases": [
+      "jugo de durazno",
+      "néctar de melocotón",
+      "jugo de melocotón"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "granada",
+    "name_es": "Granada",
+    "aliases": [
+      "granos de granada"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "maracuya",
+    "name_es": "Maracuyá",
+    "aliases": [
+      "fruta de la pasión",
+      "parchita",
+      "pulpa de maracuyá",
+      "chinola",
+      "granadilla"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "coco",
+    "name_es": "Coco",
+    "aliases": [
+      "coco fresco",
+      "pulpa de coco"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "coco-rallado",
+    "name_es": "Coco rallado",
+    "aliases": [
+      "coco deshidratado",
+      "coco en copos",
+      "lámina de coco",
+      "coco desecado",
+      "chips de coco"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "ruibarbo",
+    "name_es": "Ruibarbo",
+    "aliases": [
+      "tallo de ruibarbo"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "ackee",
+    "name_es": "Ackee",
+    "aliases": [
+      "akí",
+      "seso vegetal"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "fruta-pan",
+    "name_es": "Fruta del pan",
+    "aliases": [
+      "árbol del pan",
+      "mapén",
+      "pana"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "longan",
+    "name_es": "Longan",
+    "aliases": [
+      "ojo de dragón"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "kiwi",
+    "name_es": "Kiwi",
+    "aliases": [
+      "kiwi verde",
+      "kiwi amarillo"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "uva",
+    "name_es": "Uva",
+    "aliases": [
+      "uva blanca",
+      "uva negra",
+      "uva sin pepitas"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "melon",
+    "name_es": "Melón",
+    "aliases": [
+      "melón piel de sapo",
+      "melón cantalupo",
+      "melón galia"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "sandia",
+    "name_es": "Sandía",
+    "aliases": [
+      "patilla"
+    ],
+    "is_staple": false,
+    "category": "fruta"
+  },
+  {
+    "id": "frutos-rojos-congelados",
+    "name_es": "Frutos rojos congelados",
+    "aliases": [
+      "frutos del bosque",
+      "mezcla de frutos rojos",
+      "frutos del bosque congelados",
+      "berries congelados",
+      "frutos rojos"
+    ],
+    "is_staple": false,
+    "category": "congelados"
+  },
+  {
+    "id": "datil",
+    "name_es": "Dátil",
+    "aliases": [
+      "dátil medjool",
+      "dátil sin hueso",
+      "dátil deglet nour"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "ciruela-pasa",
+    "name_es": "Ciruela pasa",
+    "aliases": [
+      "ciruela seca",
+      "ciruela deshidratada",
+      "ciruela sin hueso"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "uva-pasa",
+    "name_es": "Uva pasa",
+    "aliases": [
+      "pasas",
+      "pasa sultana",
+      "pasa de corinto",
+      "sultanas",
+      "pasa moscatel",
+      "pasa rubia"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "fruta-deshidratada",
+    "name_es": "Fruta deshidratada",
+    "aliases": [
+      "mezcla de frutas secas",
+      "fruta desecada",
+      "macedonia de fruta seca",
+      "relleno de frutas"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "fruta-confitada",
+    "name_es": "Fruta confitada",
+    "aliases": [
+      "piel de naranja confitada",
+      "cáscara confitada",
+      "fruta escarchada",
+      "naranja confitada",
+      "cidra confitada"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "flor-jamaica",
+    "name_es": "Flor de Jamaica",
+    "aliases": [
+      "hibisco",
+      "flor de hibisco",
+      "rosa de jamaica",
+      "sorrel"
+    ],
+    "is_staple": false,
+    "category": "otros"
+  },
+  {
+    "id": "garbanzo",
+    "name_es": "Garbanzo",
+    "aliases": [
+      "garbanzo cocido",
+      "garbanzos de bote",
+      "garbanzos en conserva",
+      "garbanzo seco",
+      "garbanzo en lata",
+      "chícharo garbanzo"
+    ],
+    "is_staple": false,
+    "category": "legumbres"
+  },
+  {
+    "id": "lenteja",
+    "name_es": "Lenteja",
+    "aliases": [
+      "lenteja pardina",
+      "lenteja verde",
+      "lenteja beluga",
+      "lenteja cocida",
+      "lentejas de bote",
+      "lenteja castellana",
+      "lenteja rubia",
+      "lentejas en conserva"
+    ],
+    "is_staple": false,
+    "category": "legumbres"
+  },
+  {
+    "id": "lenteja-roja",
+    "name_es": "Lenteja roja",
+    "aliases": [
+      "lenteja coral",
+      "masoor dal",
+      "lenteja turca",
+      "lenteja naranja"
+    ],
+    "is_staple": false,
+    "category": "legumbres"
+  },
+  {
+    "id": "guisante-partido",
+    "name_es": "Guisante seco partido",
+    "aliases": [
+      "chícharo partido",
+      "arveja partida",
+      "guisante partido",
+      "dal amarillo",
+      "toor dal",
+      "chana dal"
+    ],
+    "is_staple": false,
+    "category": "legumbres"
+  },
+  {
+    "id": "alubia-blanca",
+    "name_es": "Alubia blanca",
+    "aliases": [
+      "judía blanca",
+      "frijol blanco",
+      "poroto blanco",
+      "alubia cocida",
+      "alubias de bote",
+      "faba",
+      "fabes",
+      "alubia riñón",
+      "frijol navy",
+      "alubias en conserva",
+      "cannellini"
+    ],
+    "is_staple": false,
+    "category": "legumbres"
+  },
+  {
+    "id": "judion",
+    "name_es": "Judión",
+    "aliases": [
+      "alubia de la granja",
+      "garrofón",
+      "frijol lima",
+      "pallar",
+      "alubia mantequilla",
+      "judión de la granja"
+    ],
+    "is_staple": false,
+    "category": "legumbres"
+  },
+  {
+    "id": "alubia-roja",
+    "name_es": "Alubia roja",
+    "aliases": [
+      "frijol rojo",
+      "poroto rojo",
+      "judía roja",
+      "alubia pinta",
+      "frijol pinto",
+      "frijol bayo",
+      "alubia borlotti",
+      "alubia riojana",
+      "caraota roja"
+    ],
+    "is_staple": false,
+    "category": "legumbres"
+  },
+  {
+    "id": "alubia-negra",
+    "name_es": "Alubia negra",
+    "aliases": [
+      "frijol negro",
+      "poroto negro",
+      "caraota negra",
+      "judía negra",
+      "caraota"
+    ],
+    "is_staple": false,
+    "category": "legumbres"
+  },
+  {
+    "id": "judia-carilla",
+    "name_es": "Judía carilla",
+    "aliases": [
+      "frijol carita",
+      "alubia carilla",
+      "chícharo de ojo negro",
+      "caupí",
+      "frijol ojo negro"
+    ],
+    "is_staple": false,
+    "category": "legumbres"
+  },
+  {
+    "id": "haba",
+    "name_es": "Haba",
+    "aliases": [
+      "haba baby",
+      "haba tierna",
+      "haba congelada"
+    ],
+    "is_staple": false,
+    "category": "legumbres"
+  },
+  {
+    "id": "frijoles-refritos",
+    "name_es": "Frijoles refritos",
+    "aliases": [
+      "frijoles fritos"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "alubias-tomate",
+    "name_es": "Alubias con tomate",
+    "aliases": [
+      "baked beans",
+      "judías con tomate",
+      "alubias cocidas en salsa de tomate"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "soja-negra-fermentada",
+    "name_es": "Soja negra fermentada",
+    "aliases": [
+      "frijol negro fermentado",
+      "douchi",
+      "judías negras fermentadas"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "pasta-mungo",
+    "name_es": "Pasta de judía mungo",
+    "aliases": [
+      "pasta de frijol mungo",
+      "pasta de soja verde"
+    ],
+    "is_staple": false,
+    "category": "otros"
+  },
+  {
+    "id": "tofu",
+    "name_es": "Tofu",
+    "aliases": [
+      "tofu firme",
+      "tofu sedoso",
+      "tofu marinado",
+      "tofu ahumado",
+      "queso de soja"
+    ],
+    "is_staple": false,
+    "category": "legumbres"
+  },
+  {
+    "id": "tempeh",
+    "name_es": "Tempeh",
+    "aliases": [
+      "tempe"
+    ],
+    "is_staple": false,
+    "category": "legumbres"
+  },
+  {
+    "id": "hummus",
+    "name_es": "Hummus",
+    "aliases": [
+      "humus",
+      "paté de garbanzos",
+      "crema de garbanzos"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "falafel",
+    "name_es": "Falafel",
+    "aliases": [
+      "croqueta de garbanzo"
+    ],
+    "is_staple": false,
+    "category": "congelados"
+  },
+  {
+    "id": "arroz",
+    "name_es": "Arroz",
+    "aliases": [
+      "arroz blanco",
+      "arroz redondo",
+      "arroz largo",
+      "arroz bomba",
+      "arroz para paella",
+      "arroz senia",
+      "arroz de grano largo",
+      "arroz vaporizado",
+      "arroz para postres",
+      "arroz sos"
+    ],
+    "is_staple": false,
+    "category": "pasta-arroz"
+  },
+  {
+    "id": "arroz-basmati",
+    "name_es": "Arroz basmati",
+    "aliases": [
+      "basmati"
+    ],
+    "is_staple": false,
+    "category": "pasta-arroz"
+  },
+  {
+    "id": "arroz-jazmin",
+    "name_es": "Arroz jazmín",
+    "aliases": [
+      "arroz thai",
+      "arroz tailandés",
+      "arroz aromático"
+    ],
+    "is_staple": false,
+    "category": "pasta-arroz"
+  },
+  {
+    "id": "arroz-integral",
+    "name_es": "Arroz integral",
+    "aliases": [
+      "arroz moreno",
+      "arroz integral largo",
+      "arroz salvaje"
+    ],
+    "is_staple": false,
+    "category": "pasta-arroz"
+  },
+  {
+    "id": "arroz-sushi",
+    "name_es": "Arroz para sushi",
+    "aliases": [
+      "arroz glutinoso",
+      "arroz japonés",
+      "arroz pegajoso",
+      "arroz dulce",
+      "arroz sushi"
+    ],
+    "is_staple": false,
+    "category": "pasta-arroz"
+  },
+  {
+    "id": "fideos-arroz",
+    "name_es": "Fideos de arroz",
+    "aliases": [
+      "tallarines de arroz",
+      "vermicelli de arroz",
+      "fideos chinos de arroz",
+      "noodles de arroz",
+      "fideos pad thai",
+      "fideo de arroz integral",
+      "fideo de arroz ancho"
+    ],
+    "is_staple": false,
+    "category": "pasta-arroz"
+  },
+  {
+    "id": "fideos-huevo",
+    "name_es": "Fideos chinos de huevo",
+    "aliases": [
+      "noodles",
+      "fideos chinos",
+      "tallarines chinos",
+      "noodles de huevo",
+      "ramen",
+      "fideos de huevo",
+      "noodles de trigo",
+      "fideos instantáneos",
+      "yakisoba"
+    ],
+    "is_staple": false,
+    "category": "pasta-arroz"
+  },
+  {
+    "id": "udon",
+    "name_es": "Udon",
+    "aliases": [
+      "fideos udon",
+      "noodles udon"
+    ],
+    "is_staple": false,
+    "category": "pasta-arroz"
+  },
+  {
+    "id": "papel-arroz",
+    "name_es": "Papel de arroz",
+    "aliases": [
+      "oblea de arroz",
+      "lámina de arroz",
+      "obleas para rollitos"
+    ],
+    "is_staple": false,
+    "category": "otros"
+  },
+  {
+    "id": "masa-wonton",
+    "name_es": "Masa para wonton",
+    "aliases": [
+      "masa wonton",
+      "lámina de wonton",
+      "oblea de rollito de primavera",
+      "masa de gyoza",
+      "obleas para gyozas",
+      "masa para rollitos"
+    ],
+    "is_staple": false,
+    "category": "otros"
+  },
+  {
+    "id": "rollito-primavera",
+    "name_es": "Rollito de primavera",
+    "aliases": [
+      "rollo primavera",
+      "rollito vietnamita"
+    ],
+    "is_staple": false,
+    "category": "congelados"
+  },
+  {
+    "id": "espagueti",
+    "name_es": "Espagueti",
+    "aliases": [
+      "spaghetti",
+      "espaguetti",
+      "linguine",
+      "spaguetti",
+      "tallarín largo"
+    ],
+    "is_staple": false,
+    "category": "pasta-arroz"
+  },
+  {
+    "id": "tallarin",
+    "name_es": "Tallarín",
+    "aliases": [
+      "fettuccine",
+      "tagliatelle",
+      "cinta",
+      "tallarín al huevo",
+      "pappardelle",
+      "nido de pasta"
+    ],
+    "is_staple": false,
+    "category": "pasta-arroz"
+  },
+  {
+    "id": "macarron",
+    "name_es": "Macarrón",
+    "aliases": [
+      "penne",
+      "pluma",
+      "rigatoni",
+      "maccheroni",
+      "paccheri",
+      "tortiglioni",
+      "hélice",
+      "espiral",
+      "fusilli",
+      "codito",
+      "pasta corta"
+    ],
+    "is_staple": false,
+    "category": "pasta-arroz"
+  },
+  {
+    "id": "pasta-lazos",
+    "name_es": "Pasta de lazos",
+    "aliases": [
+      "farfalle",
+      "mariposa",
+      "moñito",
+      "lacito"
+    ],
+    "is_staple": false,
+    "category": "pasta-arroz"
+  },
+  {
+    "id": "lasana",
+    "name_es": "Placa de lasaña",
+    "aliases": [
+      "lasaña",
+      "lámina de lasaña",
+      "pasta para lasaña",
+      "placa de canelón",
+      "canelones"
+    ],
+    "is_staple": false,
+    "category": "pasta-arroz"
+  },
+  {
+    "id": "fideo",
+    "name_es": "Fideo",
+    "aliases": [
+      "fideo fino",
+      "fideo cabellín",
+      "fideo de sopa",
+      "fideuá",
+      "cabello de ángel",
+      "fideo grueso",
+      "sevaiyan",
+      "vermicelli"
+    ],
+    "is_staple": false,
+    "category": "pasta-arroz"
+  },
+  {
+    "id": "pasta-integral",
+    "name_es": "Pasta integral",
+    "aliases": [
+      "macarrones integrales",
+      "espagueti integral",
+      "pasta de trigo integral",
+      "pasta de legumbres"
+    ],
+    "is_staple": false,
+    "category": "pasta-arroz"
+  },
+  {
+    "id": "cuscus",
+    "name_es": "Cuscús",
+    "aliases": [
+      "couscous",
+      "cus cus",
+      "cuscús integral",
+      "sémola de cuscús"
+    ],
+    "is_staple": false,
+    "category": "pasta-arroz"
+  },
+  {
+    "id": "bulgur",
+    "name_es": "Bulgur",
+    "aliases": [
+      "trigo bulgur",
+      "burgol",
+      "trigo partido",
+      "trigo verde",
+      "freekeh",
+      "frikeh"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "quinoa",
+    "name_es": "Quinoa",
+    "aliases": [
+      "quinua",
+      "quinoa blanca",
+      "quinoa roja",
+      "quinoa real"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "trigo-sarraceno",
+    "name_es": "Trigo sarraceno",
+    "aliases": [
+      "alforfón",
+      "trigo negro",
+      "kasha"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "trigo-grano",
+    "name_es": "Trigo en grano",
+    "aliases": [
+      "trigo",
+      "trigo tierno",
+      "cereales variados",
+      "mezcla de cereales",
+      "espelta",
+      "cebada perlada",
+      "cebada"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "centeno",
+    "name_es": "Centeno en grano",
+    "aliases": [
+      "centeno",
+      "grano de centeno"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "maiz-blanco-seco",
+    "name_es": "Maíz blanco seco",
+    "aliases": [
+      "mote",
+      "maíz pozolero",
+      "maíz para pozole",
+      "maíz pelado",
+      "maíz cancha",
+      "maíz trillado"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "copos-avena",
+    "name_es": "Copos de avena",
+    "aliases": [
+      "avena",
+      "avena en copos",
+      "hojuelas de avena",
+      "porridge",
+      "avena integral",
+      "copos de avena finos",
+      "avena instantánea",
+      "gachas de avena",
+      "avena arrollada"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "harina-avena",
+    "name_es": "Harina de avena",
+    "aliases": [
+      "avena molida",
+      "avena en polvo"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "semola",
+    "name_es": "Sémola de trigo",
+    "aliases": [
+      "sémola",
+      "semolina",
+      "sémola de trigo duro",
+      "semolín"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "polenta",
+    "name_es": "Polenta",
+    "aliases": [
+      "sémola de maíz",
+      "harina de maíz amarilla",
+      "harina de maíz gruesa",
+      "grits",
+      "harina de maíz blanca",
+      "fubá"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "harina-maiz-precocida",
+    "name_es": "Harina de maíz precocida",
+    "aliases": [
+      "masarepa",
+      "harina pan",
+      "harina para arepas",
+      "masa harina",
+      "harina de maíz nixtamalizada"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "maicena",
+    "name_es": "Maicena",
+    "aliases": [
+      "almidón de maíz",
+      "fécula de maíz",
+      "harina fina de maíz",
+      "maizena",
+      "fécula de patata",
+      "almidón",
+      "almidón de patata",
+      "fécula"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "tapioca",
+    "name_es": "Tapioca",
+    "aliases": [
+      "perla de tapioca",
+      "almidón de yuca",
+      "almidón de mandioca"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "harina-tempura",
+    "name_es": "Harina para tempura",
+    "aliases": [
+      "harina tempura",
+      "preparado para tempura",
+      "harina para rebozar"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "harina-trigo",
+    "name_es": "Harina de trigo",
+    "aliases": [
+      "harina",
+      "harina común",
+      "harina de todo uso",
+      "harina 000",
+      "harina normal",
+      "harina blanca",
+      "harina floja",
+      "harina de trigo blanca",
+      "harina 0000"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "harina-fuerza",
+    "name_es": "Harina de fuerza",
+    "aliases": [
+      "harina panificable",
+      "harina de panadería",
+      "harina para pan",
+      "harina de gran fuerza",
+      "preparado para pan",
+      "harina manitoba"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "harina-integral",
+    "name_es": "Harina integral",
+    "aliases": [
+      "harina de trigo integral",
+      "harina integral de trigo",
+      "harina de espelta integral"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "harina-levadura",
+    "name_es": "Harina con levadura",
+    "aliases": [
+      "harina leudante",
+      "harina para bizcochos",
+      "harina autoleudante",
+      "harina de repostería",
+      "harina con polvos de hornear"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "harina-centeno",
+    "name_es": "Harina de centeno",
+    "aliases": [
+      "harina de centeno integral"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "harina-arroz",
+    "name_es": "Harina de arroz",
+    "aliases": [
+      "harina de arroz glutinoso",
+      "harina de arroz integral",
+      "mochiko"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "harina-garbanzo",
+    "name_es": "Harina de garbanzo",
+    "aliases": [
+      "besan",
+      "harina de chícharo",
+      "harina de garbanzos tostados"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "harina-trigo-sarraceno",
+    "name_es": "Harina de trigo sarraceno",
+    "aliases": [
+      "harina de alforfón",
+      "harina de trigo negro"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "harina-yuca",
+    "name_es": "Harina de yuca",
+    "aliases": [
+      "harina de mandioca",
+      "fariña",
+      "farofa",
+      "harina de casabe"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "tortitas-arroz",
+    "name_es": "Tortitas de arroz",
+    "aliases": [
+      "tortita de maíz",
+      "galleta de arroz",
+      "tortita de arroz integral",
+      "tortitas de cereales"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "cereales-desayuno",
+    "name_es": "Cereales de desayuno",
+    "aliases": [
+      "cereales",
+      "muesli",
+      "granola",
+      "copos de maíz",
+      "cereales integrales"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "arroz-inflado",
+    "name_es": "Arroz inflado",
+    "aliases": [
+      "cereales de arroz inflado",
+      "arroz tostado",
+      "arroz crujiente"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "salvado-avena",
+    "name_es": "Salvado de avena",
+    "aliases": [
+      "salvado",
+      "fibra de avena"
+    ],
+    "is_staple": false,
+    "category": "cereales"
+  },
+  {
+    "id": "pan",
+    "name_es": "Pan",
+    "aliases": [
+      "barra de pan",
+      "pan blanco",
+      "pan de barra",
+      "pan duro",
+      "chapata",
+      "ciabatta",
+      "baguette",
+      "pan francés",
+      "pan rústico",
+      "pan de hogaza",
+      "hogaza",
+      "pan del día",
+      "pan cubano",
+      "pan de pueblo",
+      "pan candeal",
+      "pan de leña"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "pan-molde",
+    "name_es": "Pan de molde",
+    "aliases": [
+      "pan de sándwich",
+      "pan lactal",
+      "pan tostado",
+      "tostada",
+      "pan de molde blanco",
+      "pan sin corteza"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "pan-integral",
+    "name_es": "Pan integral",
+    "aliases": [
+      "pan de molde integral",
+      "pan multicereales",
+      "pan de semillas",
+      "pan de espelta",
+      "pan con semillas"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "pan-centeno",
+    "name_es": "Pan de centeno",
+    "aliases": [
+      "pan negro",
+      "pumpernickel",
+      "pan de centeno integral"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "panecillo",
+    "name_es": "Panecillo",
+    "aliases": [
+      "bollo de pan",
+      "pan de hamburguesa",
+      "pan de perrito",
+      "pan de hot dog",
+      "mollete",
+      "bocadillo",
+      "muffin inglés",
+      "pan de leche"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "pan-pita",
+    "name_es": "Pan de pita",
+    "aliases": [
+      "pita",
+      "pan árabe",
+      "pan de shawarma"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "pan-naan",
+    "name_es": "Pan naan",
+    "aliases": [
+      "naan",
+      "pan indio",
+      "pan chapati"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "tortilla-trigo",
+    "name_es": "Tortilla de trigo",
+    "aliases": [
+      "tortita mexicana",
+      "wrap",
+      "tortilla para fajitas",
+      "tortilla para burrito",
+      "tortilla de harina",
+      "tortilla mexicana",
+      "rap"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "tortilla-maiz",
+    "name_es": "Tortilla de maíz",
+    "aliases": [
+      "tortilla para tacos",
+      "tortilla de maíz blanca"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "taco-crujiente",
+    "name_es": "Taco crujiente",
+    "aliases": [
+      "taco duro",
+      "tostada de maíz",
+      "concha de taco",
+      "taco shell"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "arepa",
+    "name_es": "Arepa",
+    "aliases": [
+      "arepa de queso",
+      "arepa rellena",
+      "arepa de choclo"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "casabe",
+    "name_es": "Pan de casabe",
+    "aliases": [
+      "casabe",
+      "cazabe",
+      "torta de casabe"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "pan-rallado",
+    "name_es": "Pan rallado",
+    "aliases": [
+      "panko",
+      "pan molido",
+      "miga de pan",
+      "rebozado"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "masa-hojaldre",
+    "name_es": "Masa de hojaldre",
+    "aliases": [
+      "hojaldre",
+      "lámina de hojaldre",
+      "masa hojaldrada"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "masa-quebrada",
+    "name_es": "Masa quebrada",
+    "aliases": [
+      "masa brisa",
+      "masa para tartas",
+      "masa de tarta",
+      "masa sablée",
+      "masa para quiche",
+      "base de tarta"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "masa-filo",
+    "name_es": "Masa filo",
+    "aliases": [
+      "pasta filo",
+      "hoja de filo",
+      "phyllo",
+      "masa brick",
+      "pasta brick"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "masa-kataifi",
+    "name_es": "Masa kataifi",
+    "aliases": [
+      "kadaif",
+      "kataifi",
+      "kunafa",
+      "knafeh",
+      "cabello de ángel de masa"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "masa-pizza",
+    "name_es": "Masa de pizza",
+    "aliases": [
+      "base de pizza",
+      "masa para pizza",
+      "base para pizza"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "levadura-panadero",
+    "name_es": "Levadura de panadería",
+    "aliases": [
+      "levadura seca",
+      "levadura fresca",
+      "levadura instantánea",
+      "levadura biológica",
+      "levadura de panadero",
+      "levadura liofilizada",
+      "levadura prensada"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "levadura-quimica",
+    "name_es": "Levadura química",
+    "aliases": [
+      "polvo de hornear",
+      "polvo para hornear",
+      "impulsor",
+      "gasificante",
+      "polvo leudante"
+    ],
+    "is_staple": false,
+    "category": "panaderia"
+  },
+  {
+    "id": "bicarbonato",
+    "name_es": "Bicarbonato sódico",
+    "aliases": [
+      "bicarbonato",
+      "bicarbonato de sodio",
+      "bicarbonato de soda"
+    ],
+    "is_staple": false,
+    "category": "otros"
+  },
+  {
+    "id": "cremor-tartaro",
+    "name_es": "Cremor tártaro",
+    "aliases": [
+      "bitartrato de potasio"
+    ],
+    "is_staple": false,
+    "category": "otros"
+  },
+  {
+    "id": "almendra",
+    "name_es": "Almendra",
+    "aliases": [
+      "almendra cruda",
+      "almendra tostada",
+      "almendra laminada",
+      "almendra fileteada",
+      "almendra marcona",
+      "almendra pelada"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "almendra-molida",
+    "name_es": "Almendra molida",
+    "aliases": [
+      "harina de almendra",
+      "almendra en polvo"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "nuez",
+    "name_es": "Nuez",
+    "aliases": [
+      "nuez de nogal",
+      "nuez pelada",
+      "nuez molida",
+      "nuez californiana"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "avellana",
+    "name_es": "Avellana",
+    "aliases": [
+      "avellana tostada",
+      "avellana pelada"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "anacardo",
+    "name_es": "Anacardo",
+    "aliases": [
+      "castaña de cajú",
+      "nuez de la india",
+      "marañón",
+      "cajú",
+      "anacardo tostado"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "cacahuete",
+    "name_es": "Cacahuete",
+    "aliases": [
+      "maní",
+      "cacahuate",
+      "cacahuete tostado",
+      "cacahuete sin sal",
+      "cacahuete pelado",
+      "maní tostado"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "crema-cacahuete",
+    "name_es": "Crema de cacahuete",
+    "aliases": [
+      "mantequilla de cacahuete",
+      "mantequilla de maní",
+      "mantequilla de cacahuate",
+      "crema de maní",
+      "peanut butter",
+      "crema de cacahuete natural"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "pistacho",
+    "name_es": "Pistacho",
+    "aliases": [
+      "pistacho pelado",
+      "pistacho molido",
+      "pistacho sin sal"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "crema-pistacho",
+    "name_es": "Crema de pistacho",
+    "aliases": [
+      "pasta de pistacho",
+      "pistacho en crema"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "pinon",
+    "name_es": "Piñón",
+    "aliases": [
+      "piñones pelados"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "nuez-pecana",
+    "name_es": "Nuez pecana",
+    "aliases": [
+      "pacana",
+      "nuez pecán",
+      "nuez de pecán",
+      "pecana"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "castana",
+    "name_es": "Castaña",
+    "aliases": [
+      "castaña cocida",
+      "castaña asada",
+      "castaña pelada"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "sesamo",
+    "name_es": "Sésamo",
+    "aliases": [
+      "ajonjolí",
+      "semilla de sésamo",
+      "sésamo tostado",
+      "sésamo negro"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "tahini",
+    "name_es": "Tahini",
+    "aliases": [
+      "tahín",
+      "pasta de sésamo",
+      "crema de sésamo",
+      "salsa de sésamo",
+      "tahina"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "semillas-variadas",
+    "name_es": "Semillas variadas",
+    "aliases": [
+      "mix de semillas",
+      "semilla",
+      "mezcla de semillas",
+      "pipas de girasol",
+      "pipas de calabaza",
+      "semilla de calabaza",
+      "semilla de girasol"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "semilla-amapola",
+    "name_es": "Semilla de amapola",
+    "aliases": [
+      "amapola",
+      "semilla de adormidera",
+      "khus khus"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "chia",
+    "name_es": "Semilla de chía",
+    "aliases": [
+      "chía",
+      "chía negra"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "semilla-lino",
+    "name_es": "Semilla de lino",
+    "aliases": [
+      "linaza",
+      "lino",
+      "lino molido",
+      "huevo de lino"
+    ],
+    "is_staple": false,
+    "category": "frutos-secos"
+  },
+  {
+    "id": "mazapan",
+    "name_es": "Mazapán",
+    "aliases": [
+      "pasta de almendra",
+      "marzipán",
+      "pasta de mazapán"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "crocanti",
+    "name_es": "Crocanti",
+    "aliases": [
+      "guirlache",
+      "crocante",
+      "nougatine",
+      "crocante de cacahuete",
+      "garrapiñada",
+      "praliné"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "sal",
+    "name_es": "Sal",
+    "aliases": [
+      "sal fina",
+      "sal marina",
+      "sal gruesa",
+      "sal en escamas",
+      "sal kosher",
+      "sal maldon",
+      "sal yodada",
+      "sal de mesa"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "pimienta-negra",
+    "name_es": "Pimienta negra",
+    "aliases": [
+      "pimienta",
+      "pimienta molida",
+      "pimienta en grano",
+      "pimienta negra molida",
+      "pimienta recién molida",
+      "pimienta blanca",
+      "pimienta de kampot"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "pimienta-sichuan",
+    "name_es": "Pimienta de Sichuan",
+    "aliases": [
+      "pimienta de szechuan",
+      "pimienta china"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "pimienta-jamaica",
+    "name_es": "Pimienta de Jamaica",
+    "aliases": [
+      "pimienta dulce",
+      "allspice",
+      "malagueta",
+      "pimienta gorda",
+      "pimienta guayabita"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "comino",
+    "name_es": "Comino",
+    "aliases": [
+      "comino molido",
+      "comino en grano",
+      "semilla de comino"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "alcaravea",
+    "name_es": "Alcaravea",
+    "aliases": [
+      "comino de prado",
+      "semilla de alcaravea",
+      "kümmel"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "pimenton",
+    "name_es": "Pimentón dulce",
+    "aliases": [
+      "pimentón",
+      "paprika",
+      "pimentón de la vera",
+      "pimentón ahumado",
+      "pimentón dulce ahumado",
+      "páprika ahumada"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "pimenton-picante",
+    "name_es": "Pimentón picante",
+    "aliases": [
+      "pimentón picante ahumado",
+      "paprika picante",
+      "pimentón agridulce"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "oregano",
+    "name_es": "Orégano",
+    "aliases": [
+      "orégano seco",
+      "orégano fresco"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "canela",
+    "name_es": "Canela",
+    "aliases": [
+      "canela molida",
+      "canela en rama",
+      "rama de canela",
+      "canela en polvo"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "laurel",
+    "name_es": "Laurel",
+    "aliases": [
+      "hoja de laurel",
+      "laurel seco"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "tomillo",
+    "name_es": "Tomillo",
+    "aliases": [
+      "tomillo seco",
+      "tomillo fresco",
+      "tomillo limonero"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "romero",
+    "name_es": "Romero",
+    "aliases": [
+      "romero seco",
+      "romero fresco",
+      "rama de romero"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "curry",
+    "name_es": "Curry en polvo",
+    "aliases": [
+      "curry",
+      "polvo de curry",
+      "curry suave",
+      "curry picante",
+      "curry jamaicano",
+      "curry madrás en polvo"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "nuez-moscada",
+    "name_es": "Nuez moscada",
+    "aliases": [
+      "nuez moscada molida",
+      "macis"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "curcuma",
+    "name_es": "Cúrcuma",
+    "aliases": [
+      "cúrcuma molida",
+      "cúrcuma en polvo",
+      "palillo",
+      "azafrán de la india"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "clavo",
+    "name_es": "Clavo",
+    "aliases": [
+      "clavo de olor",
+      "clavo molido",
+      "clavo de especia"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "cilantro-molido",
+    "name_es": "Cilantro molido",
+    "aliases": [
+      "semilla de cilantro",
+      "coriandro molido",
+      "cilantro en grano",
+      "cilantro seco"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "mejorana",
+    "name_es": "Mejorana",
+    "aliases": [
+      "mejorana seca",
+      "orégano dulce"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "hierbas-provenzales",
+    "name_es": "Hierbas provenzales",
+    "aliases": [
+      "hierbas italianas",
+      "finas hierbas",
+      "bouquet garni",
+      "ramillete de hierbas",
+      "hierbas aromáticas",
+      "ajedrea",
+      "sazonador italiano",
+      "hierbas secas"
+    ],
+    "is_staple": true,
+    "category": "especias"
+  },
+  {
+    "id": "cardamomo",
+    "name_es": "Cardamomo",
+    "aliases": [
+      "cardamomo verde",
+      "cardamomo molido",
+      "vaina de cardamomo"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "anis-estrellado",
+    "name_es": "Anís estrellado",
+    "aliases": [
+      "badiana",
+      "anís estrella"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "semilla-hinojo",
+    "name_es": "Semilla de hinojo",
+    "aliases": [
+      "hinojo en grano",
+      "matalahúva",
+      "anís en grano",
+      "anís verde"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "semilla-mostaza",
+    "name_es": "Semilla de mostaza",
+    "aliases": [
+      "mostaza en grano",
+      "mostaza negra en grano"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "mostaza-polvo",
+    "name_es": "Mostaza en polvo",
+    "aliases": [
+      "mostaza molida",
+      "harina de mostaza"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "fenogreco",
+    "name_es": "Fenogreco",
+    "aliases": [
+      "alholva",
+      "methi",
+      "semilla de fenogreco"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "garam-masala",
+    "name_es": "Garam masala",
+    "aliases": [
+      "masala",
+      "biryani masala",
+      "especias indias",
+      "tandoori masala",
+      "especias para biryani"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "ras-el-hanout",
+    "name_es": "Ras el hanout",
+    "aliases": [
+      "especias marroquíes",
+      "especias árabes",
+      "baharat",
+      "especias kabsa",
+      "mezcla de especias árabes"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "cinco-especias",
+    "name_es": "Cinco especias chinas",
+    "aliases": [
+      "cinco especias",
+      "five spice"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "especias-reposteria",
+    "name_es": "Especias para repostería",
+    "aliases": [
+      "mezcla de especias dulces",
+      "especias de pan de jengibre",
+      "especias speculoos",
+      "especias para galletas",
+      "pumpkin spice"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "sazonador",
+    "name_es": "Sazonador universal",
+    "aliases": [
+      "sazonador",
+      "condimento",
+      "sazón",
+      "especias variadas",
+      "mezcla de especias",
+      "sazonador para carnes",
+      "especias cajún",
+      "cajún",
+      "sazonador jerk",
+      "jerk",
+      "sazonador para fajitas",
+      "sal de apio",
+      "sal de cebolla",
+      "sal de ajo",
+      "sazón goya",
+      "avecrem en polvo"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "azafran",
+    "name_es": "Azafrán",
+    "aliases": [
+      "hebra de azafrán",
+      "azafrán en hebras",
+      "azafrán molido",
+      "colorante azafranado"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "colorante",
+    "name_es": "Colorante alimentario",
+    "aliases": [
+      "colorante",
+      "colorante amarillo",
+      "colorante rojo",
+      "colorante rosa",
+      "colorante en gel"
+    ],
+    "is_staple": false,
+    "category": "otros"
+  },
+  {
+    "id": "achiote",
+    "name_es": "Achiote",
+    "aliases": [
+      "annatto",
+      "onoto",
+      "bija",
+      "pasta de achiote",
+      "urucum",
+      "achiote molido",
+      "semilla de achiote"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "zumaque",
+    "name_es": "Zumaque",
+    "aliases": [
+      "sumac",
+      "sumaq"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "mahleb",
+    "name_es": "Mahleb",
+    "aliases": [
+      "mahlab",
+      "mahaleb",
+      "hueso de cereza molido"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "enebro",
+    "name_es": "Baya de enebro",
+    "aliases": [
+      "enebro",
+      "nebrina"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "vainilla",
+    "name_es": "Vainilla",
+    "aliases": [
+      "vaina de vainilla",
+      "rama de vainilla",
+      "vainilla en rama",
+      "vainilla bourbon"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "extracto-vainilla",
+    "name_es": "Extracto de vainilla",
+    "aliases": [
+      "esencia de vainilla",
+      "aroma de vainilla",
+      "pasta de vainilla",
+      "vainilla líquida",
+      "vainilla en polvo"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "azucar-vainillado",
+    "name_es": "Azúcar avainillado",
+    "aliases": [
+      "azúcar de vainilla",
+      "azúcar vainillado",
+      "azúcar vainillada"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "aroma-almendra",
+    "name_es": "Aroma de almendra",
+    "aliases": [
+      "esencia de almendra",
+      "extracto de almendra",
+      "esencia de almendra amarga"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "agua-azahar",
+    "name_es": "Agua de azahar",
+    "aliases": [
+      "agua de flor de naranjo",
+      "esencia de azahar"
+    ],
+    "is_staple": false,
+    "category": "otros"
+  },
+  {
+    "id": "agua-rosas",
+    "name_es": "Agua de rosas",
+    "aliases": [
+      "esencia de rosas"
+    ],
+    "is_staple": false,
+    "category": "otros"
+  },
+  {
+    "id": "perejil",
+    "name_es": "Perejil",
+    "aliases": [
+      "perejil fresco",
+      "perejil picado",
+      "perejil seco",
+      "perejil liso",
+      "perejil rizado"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "cilantro",
+    "name_es": "Cilantro",
+    "aliases": [
+      "cilantro fresco",
+      "coriandro",
+      "hoja de cilantro",
+      "culantro",
+      "cilantro picado"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "albahaca",
+    "name_es": "Albahaca",
+    "aliases": [
+      "albahaca fresca",
+      "hoja de albahaca",
+      "albahaca seca",
+      "albahaca tailandesa"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "hierbabuena",
+    "name_es": "Hierbabuena",
+    "aliases": [
+      "menta",
+      "menta fresca",
+      "menta seca",
+      "hoja de menta",
+      "yerbabuena",
+      "menta piperita"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "eneldo",
+    "name_es": "Eneldo",
+    "aliases": [
+      "eneldo fresco",
+      "eneldo seco"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "cebollino",
+    "name_es": "Cebollino",
+    "aliases": [
+      "ciboulette",
+      "cebollino fresco",
+      "cebollino picado",
+      "ciboulet"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "salvia",
+    "name_es": "Salvia",
+    "aliases": [
+      "salvia fresca",
+      "salvia seca"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "estragon",
+    "name_es": "Estragón",
+    "aliases": [
+      "estragón fresco",
+      "estragón seco"
+    ],
+    "is_staple": false,
+    "category": "especias"
+  },
+  {
+    "id": "aceite-oliva",
+    "name_es": "Aceite de oliva",
+    "aliases": [
+      "aceite de oliva virgen extra",
+      "aove",
+      "aceite de oliva virgen",
+      "aceite",
+      "aceite de oliva suave",
+      "aceite de oliva intenso",
+      "aceite de orujo"
+    ],
+    "is_staple": true,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "aceite-girasol",
+    "name_es": "Aceite de girasol",
+    "aliases": [
+      "aceite vegetal",
+      "aceite de semillas",
+      "aceite de canola",
+      "aceite de colza",
+      "aceite de maíz",
+      "aceite para freír",
+      "aceite de soja"
+    ],
+    "is_staple": true,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "aceite-cacahuete",
+    "name_es": "Aceite de cacahuete",
+    "aliases": [
+      "aceite de maní",
+      "aceite de cacahuate"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "aceite-sesamo",
+    "name_es": "Aceite de sésamo",
+    "aliases": [
+      "aceite de ajonjolí",
+      "aceite de sésamo tostado"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "aceite-coco",
+    "name_es": "Aceite de coco",
+    "aliases": [
+      "grasa de coco",
+      "aceite de coco virgen"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "aceite-trufa",
+    "name_es": "Aceite de trufa",
+    "aliases": [
+      "aceite trufado",
+      "aceite con trufa"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "manteca-vegetal",
+    "name_es": "Manteca vegetal",
+    "aliases": [
+      "grasa vegetal",
+      "shortening",
+      "manteca vegetal para repostería",
+      "crisco"
+    ],
+    "is_staple": false,
+    "category": "otros"
+  },
+  {
+    "id": "vinagre",
+    "name_es": "Vinagre",
+    "aliases": [
+      "vinagre de vino blanco",
+      "vinagre blanco",
+      "vinagre de alcohol",
+      "vinagre de vino",
+      "vinagre de malta"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "vinagre-tinto",
+    "name_es": "Vinagre de vino tinto",
+    "aliases": [
+      "vinagre tinto",
+      "vinagre de tinto"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "vinagre-manzana",
+    "name_es": "Vinagre de manzana",
+    "aliases": [
+      "vinagre de sidra",
+      "vinagre de sidra de manzana"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "vinagre-balsamico",
+    "name_es": "Vinagre balsámico",
+    "aliases": [
+      "vinagre de módena",
+      "crema de balsámico",
+      "reducción de balsámico",
+      "balsámico"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "vinagre-jerez",
+    "name_es": "Vinagre de Jerez",
+    "aliases": [
+      "vinagre de jerez reserva"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "vinagre-arroz",
+    "name_es": "Vinagre de arroz",
+    "aliases": [
+      "vinagre de arroz sazonado",
+      "vinagre para sushi"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "salsa-soja",
+    "name_es": "Salsa de soja",
+    "aliases": [
+      "sillao",
+      "shoyu",
+      "salsa de soya",
+      "tamari",
+      "salsa de soja oscura",
+      "salsa de soja baja en sal",
+      "salsa de soja dulce",
+      "kecap manis"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "salsa-pescado",
+    "name_es": "Salsa de pescado",
+    "aliases": [
+      "nam pla",
+      "salsa de pescado tailandesa",
+      "nuoc mam",
+      "pasta de pescado fermentado",
+      "prahok"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "salsa-ostras",
+    "name_es": "Salsa de ostras",
+    "aliases": [
+      "salsa de ostión"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "salsa-hoisin",
+    "name_es": "Salsa hoisin",
+    "aliases": [
+      "hoisin",
+      "salsa para pato pekín"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "salsa-ciruela",
+    "name_es": "Salsa de ciruela",
+    "aliases": [
+      "salsa agridulce",
+      "salsa de pato",
+      "salsa china agridulce"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "salsa-worcestershire",
+    "name_es": "Salsa Worcestershire",
+    "aliases": [
+      "salsa perrins",
+      "salsa inglesa",
+      "worcestershire",
+      "salsa lizano"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "salsa-picante",
+    "name_es": "Salsa picante",
+    "aliases": [
+      "tabasco",
+      "salsa tabasco",
+      "sriracha",
+      "salsa de chile",
+      "salsa de ají",
+      "salsa brava",
+      "salsa valentina",
+      "salsa de guindilla",
+      "picante"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "salsa-chile-dulce",
+    "name_es": "Salsa de chile dulce",
+    "aliases": [
+      "salsa chili dulce",
+      "sweet chili",
+      "mermelada de chile",
+      "mermelada de guindilla"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "gochujang",
+    "name_es": "Gochujang",
+    "aliases": [
+      "pasta de chile coreana",
+      "pasta de pimiento rojo",
+      "pasta de ají coreana"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "doubanjiang",
+    "name_es": "Doubanjiang",
+    "aliases": [
+      "pasta de judía picante",
+      "pasta de soja picante",
+      "pasta de frijol picante"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "mayonesa",
+    "name_es": "Mayonesa",
+    "aliases": [
+      "mahonesa",
+      "mayo",
+      "mayonesa light"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "alioli",
+    "name_es": "Alioli",
+    "aliases": [
+      "allioli",
+      "salsa de ajo",
+      "ajoaceite",
+      "aioli ahumado"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "mostaza",
+    "name_es": "Mostaza",
+    "aliases": [
+      "mostaza de dijon",
+      "mostaza antigua",
+      "mostaza a la antigua",
+      "mostaza inglesa",
+      "mostaza en grano antigua",
+      "mostaza amarilla",
+      "dijon"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "salsa-barbacoa",
+    "name_es": "Salsa barbacoa",
+    "aliases": [
+      "salsa bbq",
+      "bbq",
+      "salsa barbecue"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "salsa-mexicana",
+    "name_es": "Salsa mexicana",
+    "aliases": [
+      "pico de gallo",
+      "salsa verde mexicana",
+      "salsa para nachos",
+      "salsa de enchiladas",
+      "salsa roja mexicana",
+      "salsa taquera",
+      "salsa casera mexicana"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "chimichurri",
+    "name_es": "Chimichurri",
+    "aliases": [
+      "salsa chimichurri"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "vinagreta",
+    "name_es": "Vinagreta",
+    "aliases": [
+      "aliño",
+      "aderezo",
+      "aliño de ensalada",
+      "salsa para ensalada",
+      "vinagreta de mostaza"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "rabano-picante",
+    "name_es": "Rábano picante",
+    "aliases": [
+      "salsa de rábano picante",
+      "rábano rusticano",
+      "raifort",
+      "horseradish"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "tamarindo",
+    "name_es": "Tamarindo",
+    "aliases": [
+      "pasta de tamarindo",
+      "pulpa de tamarindo",
+      "concentrado de tamarindo"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "pasta-curry",
+    "name_es": "Pasta de curry",
+    "aliases": [
+      "pasta de curry rojo",
+      "pasta de curry verde",
+      "curry rojo",
+      "curry verde",
+      "pasta de curry massaman",
+      "curry massaman",
+      "pasta de curry panang",
+      "pasta de curry madrás",
+      "pasta de curry amarillo"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "harissa",
+    "name_es": "Harissa",
+    "aliases": [
+      "pasta harissa",
+      "harissa en polvo"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "aceituna-negra",
+    "name_es": "Aceituna negra",
+    "aliases": [
+      "oliva negra",
+      "aceituna negra sin hueso",
+      "aceituna de aragón",
+      "aceituna kalamata"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "aceituna-verde",
+    "name_es": "Aceituna verde",
+    "aliases": [
+      "oliva verde",
+      "aceituna rellena",
+      "aceituna manzanilla",
+      "aceituna gordal",
+      "aceituna rellena de pimiento",
+      "aceituna rellena de anchoa"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "alcaparra",
+    "name_es": "Alcaparra",
+    "aliases": [
+      "alcaparrón",
+      "alcaparras en vinagre"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "chucrut",
+    "name_es": "Chucrut",
+    "aliases": [
+      "col fermentada",
+      "sauerkraut",
+      "repollo fermentado",
+      "choucroute"
+    ],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "pesto",
+    "name_es": "Pesto",
+    "aliases": [
+      "salsa pesto",
+      "pesto genovés",
+      "pesto de albahaca"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "caldo-pollo",
+    "name_es": "Caldo de pollo",
+    "aliases": [
+      "pastilla de caldo de pollo",
+      "caldo de ave",
+      "cubito de caldo de pollo",
+      "caldo de gallina",
+      "consomé de pollo",
+      "fondo de ave",
+      "caldo de pollo en polvo"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "caldo-carne",
+    "name_es": "Caldo de carne",
+    "aliases": [
+      "caldo de ternera",
+      "caldo de res",
+      "pastilla de caldo de carne",
+      "fondo oscuro",
+      "caldo de huesos",
+      "caldo de cordero",
+      "consomé",
+      "salsa gravy",
+      "gravy",
+      "concentrado de carne"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "caldo-verduras",
+    "name_es": "Caldo de verduras",
+    "aliases": [
+      "pastilla de caldo",
+      "cubito de caldo",
+      "caldo vegetal",
+      "caldo de verdura casero",
+      "pastilla de caldo de verduras",
+      "caldo en polvo"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "caldo-pescado",
+    "name_es": "Caldo de pescado",
+    "aliases": [
+      "fumet",
+      "fumet de pescado",
+      "caldo de marisco",
+      "fondo de pescado",
+      "caldo de gambas",
+      "caldo de paella"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "azucar",
+    "name_es": "Azúcar",
+    "aliases": [
+      "azúcar blanco",
+      "azúcar blanquilla",
+      "azúcar granulado",
+      "azúcar refinado",
+      "azúcar fino",
+      "azúcar extrafino",
+      "azúcar dorado"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "azucar-moreno",
+    "name_es": "Azúcar moreno",
+    "aliases": [
+      "azúcar morena",
+      "azúcar de caña",
+      "panela",
+      "azúcar mascabado",
+      "azúcar integral de caña",
+      "piloncillo",
+      "azúcar demerara",
+      "azúcar de coco",
+      "azúcar de palma",
+      "chancaca",
+      "rapadura",
+      "azúcar mascabo"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "azucar-glas",
+    "name_es": "Azúcar glas",
+    "aliases": [
+      "azúcar glass",
+      "azúcar impalpable",
+      "azúcar en polvo",
+      "azúcar flor",
+      "azúcar lustre",
+      "azúcar glacé"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "edulcorante",
+    "name_es": "Edulcorante",
+    "aliases": [
+      "eritritol",
+      "stevia",
+      "sacarina",
+      "sucralosa",
+      "edulcorante líquido",
+      "xilitol",
+      "edulcorante en polvo",
+      "endulzante"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "miel",
+    "name_es": "Miel",
+    "aliases": [
+      "miel de abeja",
+      "miel de flores",
+      "miel de romero",
+      "miel líquida",
+      "miel de azahar"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "sirope-arce",
+    "name_es": "Sirope de arce",
+    "aliases": [
+      "jarabe de arce",
+      "miel de maple",
+      "maple syrup",
+      "sirope de maple"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "melaza",
+    "name_es": "Melaza",
+    "aliases": [
+      "miel de caña",
+      "melaza de caña",
+      "jarabe de melaza",
+      "sirope de manzana y pera"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "sirope-datil",
+    "name_es": "Sirope de dátil",
+    "aliases": [
+      "melaza de dátil",
+      "jarabe de dátil",
+      "crema de dátil"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "melaza-granada",
+    "name_es": "Melaza de granada",
+    "aliases": [
+      "reducción de granada",
+      "sirope de granada",
+      "dibs rumman"
+    ],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  },
+  {
+    "id": "sirope-dorado",
+    "name_es": "Sirope dorado",
+    "aliases": [
+      "jarabe de azúcar",
+      "almíbar",
+      "jarabe dorado",
+      "sirope de azúcar invertido",
+      "jarabe simple",
+      "golden syrup"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "caramelo-liquido",
+    "name_es": "Caramelo líquido",
+    "aliases": [
+      "sirope de caramelo",
+      "salsa de caramelo",
+      "caramelo",
+      "toffee",
+      "salsa toffee",
+      "caramelo salado"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "dulce-leche",
+    "name_es": "Dulce de leche",
+    "aliases": [
+      "arequipe",
+      "cajeta",
+      "manjar",
+      "manjar blanco"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "mermelada",
+    "name_es": "Mermelada",
+    "aliases": [
+      "confitura",
+      "mermelada de fresa",
+      "mermelada de frambuesa",
+      "mermelada de albaricoque",
+      "mermelada de ciruela",
+      "mermelada de grosella",
+      "mermelada de melocotón",
+      "jalea",
+      "mermelada sin azúcar",
+      "jalea de vino tinto",
+      "mermelada de naranja"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "chocolate-negro",
+    "name_es": "Chocolate negro",
+    "aliases": [
+      "chocolate fondant",
+      "chocolate para fundir",
+      "chocolate amargo",
+      "chocolate 70%",
+      "chocolate puro",
+      "chocolate para postres",
+      "chocolate negro 85%",
+      "chocolate semiamargo",
+      "chocolate"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "chocolate-leche",
+    "name_es": "Chocolate con leche",
+    "aliases": [
+      "chocolatina",
+      "barrita de chocolate",
+      "chocolate de leche"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "chocolate-blanco",
+    "name_es": "Chocolate blanco",
+    "aliases": [
+      "chocolate blanco para fundir",
+      "pepitas de chocolate blanco"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "pepitas-chocolate",
+    "name_es": "Pepitas de chocolate",
+    "aliases": [
+      "chips de chocolate",
+      "gotas de chocolate",
+      "chispas de chocolate",
+      "pepitas de chocolate negro"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "cacao-polvo",
+    "name_es": "Cacao puro en polvo",
+    "aliases": [
+      "cacao en polvo",
+      "cacao puro",
+      "cacao desgrasado",
+      "cacao sin azúcar",
+      "cacao",
+      "cocoa",
+      "cacao 100%",
+      "cacao amargo",
+      "cacao soluble"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "crema-cacao",
+    "name_es": "Crema de cacao y avellanas",
+    "aliases": [
+      "crema de avellanas",
+      "crema de chocolate",
+      "crema de cacao",
+      "nocilla",
+      "nutella"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "gelatina",
+    "name_es": "Gelatina neutra",
+    "aliases": [
+      "hoja de gelatina",
+      "gelatina en polvo",
+      "cola de pescado",
+      "gelatina sin sabor",
+      "grenetina",
+      "agar agar",
+      "lámina de gelatina"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "nube",
+    "name_es": "Nube",
+    "aliases": [
+      "malvavisco",
+      "marshmallow",
+      "esponjita",
+      "bombón de nube",
+      "mini nubes"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "merengue",
+    "name_es": "Merengue",
+    "aliases": [
+      "nido de merengue",
+      "merengue seco",
+      "suspiro"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "delicia-turca",
+    "name_es": "Delicia turca",
+    "aliases": [
+      "lokum",
+      "rahat lokum"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "pudin-navidad",
+    "name_es": "Pudin de Navidad",
+    "aliases": [
+      "christmas pudding",
+      "pudding navideño",
+      "budín de navidad"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "polvo-natillas",
+    "name_es": "Polvos para natillas",
+    "aliases": [
+      "preparado para natillas",
+      "preparado para flan",
+      "polvo para flan",
+      "natillas en polvo",
+      "custard en polvo"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "galleta-digestive",
+    "name_es": "Galleta digestive",
+    "aliases": [
+      "galleta tipo digestive",
+      "galleta integral",
+      "galleta graham",
+      "migas de galleta",
+      "galleta de avena"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "galleta-maria",
+    "name_es": "Galleta María",
+    "aliases": [
+      "galleta maría dorada",
+      "galleta tostada"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "galleta-chocolate-rellena",
+    "name_es": "Galleta de chocolate rellena",
+    "aliases": [
+      "oreo",
+      "galleta tipo oreo",
+      "galleta de chocolate con crema",
+      "galleta rellena de crema"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "galleta-cacahuete",
+    "name_es": "Galleta de cacahuete",
+    "aliases": [
+      "galleta de maní",
+      "cookie de cacahuete"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "palomitas",
+    "name_es": "Palomitas de maíz",
+    "aliases": [
+      "palomitas",
+      "pochoclo",
+      "cotufa",
+      "canchita",
+      "palomitas de caramelo",
+      "pororó",
+      "maíz para palomitas"
+    ],
+    "is_staple": false,
+    "category": "dulces"
+  },
+  {
+    "id": "pretzel",
+    "name_es": "Pretzel",
+    "aliases": [
+      "bretzel",
+      "pretzels salados",
+      "lazo salado"
+    ],
+    "is_staple": false,
+    "category": "otros"
+  },
+  {
+    "id": "agua",
+    "name_es": "Agua",
+    "aliases": [
+      "agua del grifo",
+      "agua mineral",
+      "agua caliente",
+      "agua fría",
+      "agua hirviendo",
+      "agua tibia"
+    ],
+    "is_staple": true,
+    "category": "bebidas"
+  },
+  {
+    "id": "hielo",
+    "name_es": "Hielo",
+    "aliases": [
+      "cubito de hielo",
+      "hielo picado"
+    ],
+    "is_staple": false,
+    "category": "congelados"
+  },
+  {
+    "id": "agua-gas",
+    "name_es": "Agua con gas",
+    "aliases": [
+      "soda",
+      "sifón",
+      "agua carbonatada",
+      "gaseosa",
+      "agua mineral con gas",
+      "club soda"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "vino-blanco",
+    "name_es": "Vino blanco",
+    "aliases": [
+      "vino blanco seco",
+      "vino para cocinar",
+      "vino de cocina",
+      "vino blanco de cocina"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "vino-tinto",
+    "name_es": "Vino tinto",
+    "aliases": [
+      "vino tinto joven",
+      "vino rioja",
+      "vino tinto de cocina"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "vino-jerez",
+    "name_es": "Vino de Jerez",
+    "aliases": [
+      "jerez",
+      "vino fino",
+      "vino oloroso",
+      "amontillado",
+      "pedro ximénez",
+      "vino dulce",
+      "moscatel",
+      "vino de oporto",
+      "oporto"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "cerveza",
+    "name_es": "Cerveza",
+    "aliases": [
+      "cerveza negra",
+      "cerveza rubia",
+      "stout",
+      "cerveza tostada",
+      "cerveza lager",
+      "birra",
+      "chela"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "sidra",
+    "name_es": "Sidra",
+    "aliases": [
+      "sidra natural",
+      "sidra asturiana"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "brandy",
+    "name_es": "Brandy",
+    "aliases": [
+      "coñac",
+      "coñá",
+      "licor de brandy",
+      "cognac"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "ron",
+    "name_es": "Ron",
+    "aliases": [
+      "ron oscuro",
+      "ron añejo",
+      "ron negro",
+      "ron blanco"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "licor-naranja",
+    "name_es": "Licor de naranja",
+    "aliases": [
+      "grand marnier",
+      "cointreau",
+      "triple sec",
+      "curaçao"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "mirin",
+    "name_es": "Mirin",
+    "aliases": [
+      "vino de arroz dulce"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "sake",
+    "name_es": "Sake",
+    "aliases": [
+      "sake japonés",
+      "sake de cocina"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "vino-arroz",
+    "name_es": "Vino de arroz Shaoxing",
+    "aliases": [
+      "vino de arroz",
+      "vino shaoxing",
+      "vino chino",
+      "vino de arroz chino"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "sirope-jengibre",
+    "name_es": "Sirope de jengibre",
+    "aliases": [
+      "cordial de jengibre",
+      "jarabe de jengibre",
+      "licor de jengibre"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  },
+  {
+    "id": "cafe",
+    "name_es": "Café",
+    "aliases": [
+      "café molido",
+      "café espresso",
+      "café soluble",
+      "café en grano",
+      "café cubano",
+      "café instantáneo"
+    ],
+    "is_staple": false,
+    "category": "bebidas"
+  }
+]
