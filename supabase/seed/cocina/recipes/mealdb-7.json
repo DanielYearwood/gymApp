@@ -2326,56 +2326,6 @@
   ]
  },
  {
-  "id": "gambas-al-ajillo-53144",
-  "title_es": "Gambas al ajillo",
-  "summary": "El clásico de tapeo: langostinos en aceite de oliva con ajo laminado y guindilla.",
-  "minutes": 15,
-  "difficulty": "sencilla",
-  "meal": "comida",
-  "tags": [
-   "rapida"
-  ],
-  "servings": 2,
-  "protein_g": null,
-  "image_url": "https://www.themealdb.com/images/media/meals/ze8uwg1763196123.jpg",
-  "image_credit": "TheMealDB",
-  "source_name": "TheMealDB",
-  "source_url": "https://www.themealdb.com/meal/53144",
-  "steps": [
-   "Pela los langostinos dejando la cola y quítales el intestino. Sálalos ligeramente.",
-   "Pon el aceite, el ajo laminado y las guindillas en una cazuela de barro o sartén a fuego fuerte.",
-   "Cuando el ajo empiece a dorarse, añade los langostinos y cocina 1-2 minutos por lado hasta que estén rosados.",
-   "Espolvorea perejil y pimienta y sirve al momento, con pan para mojar."
-  ],
-  "ingredients": [
-   {
-    "ingredient_id": "langostino",
-    "quantity": "12",
-    "note": "crudos"
-   },
-   {
-    "ingredient_id": "ajo",
-    "quantity": "3 dientes"
-   },
-   {
-    "ingredient_id": "aceite-oliva",
-    "quantity": "100 ml"
-   },
-   {
-    "ingredient_id": "cayena",
-    "quantity": "3"
-   },
-   {
-    "ingredient_id": "perejil",
-    "quantity": "1 cda"
-   },
-   {
-    "ingredient_id": "sal",
-    "quantity": "1 pizca"
-   }
-  ]
- },
- {
   "id": "arroz-frito-tailandes-con-langostinos-y-guisantes-53198",
   "title_es": "Arroz frito tailandés con langostinos y guisantes",
   "summary": "Arroz integral salteado al wok con langostinos y guisantes, coronado con huevo frito.",

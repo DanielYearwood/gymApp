@@ -1,2625 +1,2625 @@
 [
-  {
-    "id": "lentejas-con-verduras",
-    "title_es": "Lentejas con verduras",
-    "summary": "Las lentejas de toda la vida, solo con verdura: plato de cuchara barato, saciante y perfecto para la semana.",
-    "minutes": 75,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "para-dejar-hecho",
-      "veggie"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Preparaci%C3%B3n_de_guiso_de_lentejas_con_verduras_y_caldo_de_carne_en_cocina_dom%C3%A9stica_argentina.jpg/960px-Preparaci%C3%B3n_de_guiso_de_lentejas_con_verduras_y_caldo_de_carne_en_cocina_dom%C3%A9stica_argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Horacio Cambeiro · CC BY-SA 3.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/como-hacer-lentejas-guisadas-receta",
-    "steps": [
-      "Pica en trocitos pequeños el ajo, la cebolla, la zanahoria, el pimiento y el puerro.",
-      "Sofríe la verdura a fuego bajo en una olla con un poco de aceite unos 5 minutos, sala un poco y añade el tomate frito; 3 minutos más.",
-      "Echa las lentejas, el laurel y la patata cascada en trozos; remueve un par de minutos.",
-      "Cubre con agua fría abundante y cuece tapado 40-50 minutos, hasta que estén tiernas. Añade agua si se quedan secas.",
-      "Templa un chorrito de aceite en una sartén, retira del fuego, añade el pimentón y échalo a la olla. Cuece 5 minutos más y sirve."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "lenteja",
-        "quantity": "250 g"
-      },
-      {
-        "ingredient_id": "patata",
-        "quantity": "250 g"
-      },
-      {
-        "ingredient_id": "zanahoria",
-        "quantity": "100 g"
-      },
-      {
-        "ingredient_id": "pimiento-verde",
-        "quantity": "100 g"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "80 g"
-      },
-      {
-        "ingredient_id": "puerro",
-        "quantity": "70 g"
-      },
-      {
-        "ingredient_id": "tomate-frito",
-        "quantity": "50 g"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "1 diente"
-      },
-      {
-        "ingredient_id": "laurel",
-        "quantity": "1 hoja"
-      },
-      {
-        "ingredient_id": "pimenton",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "garbanzos-con-espinacas",
-    "title_es": "Garbanzos con espinacas",
-    "summary": "El clásico sevillano: garbanzos y espinacas con un majado de pan frito, ajo y comino que lo hace adictivo.",
-    "minutes": 40,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "para-dejar-hecho",
-      "veggie"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/GarbanzosConEspinacas.jpg/960px-GarbanzosConEspinacas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Tubamirum at French Wikipedia · Dominio público · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-vegetarianas/garbanzos-con-espinacas-receta-tradicional",
-    "steps": [
-      "Cuece las espinacas congeladas en una cazuela con un dedo de agua hasta que se descongelen (unos 15 minutos). Escúrrelas y pícalas.",
-      "Fríe los ajos pelados en el aceite hasta que se doren y pásalos al vaso de la batidora. En ese mismo aceite dora la rebanada de pan.",
-      "Tritura el pan y los ajos con el comino, el cilantro molido, el pimentón, la pimienta, el tomate frito, el vinagre, el agua, la mitad del aceite y una pizca de sal.",
-      "Calienta el resto del aceite en una cazuela grande, echa las espinacas y luego los garbanzos escurridos.",
-      "Añade el majado, mezcla y deja que todo cueza unos minutos a fuego suave para que se integre. Ajusta de sal."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "garbanzo",
-        "quantity": "500 g",
-        "note": "cocidos"
-      },
-      {
-        "ingredient_id": "espinaca",
-        "quantity": "400 g",
-        "note": "congelada"
-      },
-      {
-        "ingredient_id": "pan",
-        "quantity": "1 rebanada",
-        "note": "de hogaza"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "2 dientes"
-      },
-      {
-        "ingredient_id": "tomate-frito",
-        "quantity": "60 g"
-      },
-      {
-        "ingredient_id": "vinagre-manzana",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "comino",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "cilantro-molido",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "pimenton",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "pimienta-negra",
-        "quantity": "1 pizca",
-        "note": "mejor blanca"
-      },
-      {
-        "ingredient_id": "agua",
-        "quantity": "100 ml"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "100 ml"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "alubias-blancas-con-verduras",
-    "title_es": "Alubias blancas con verduras",
-    "summary": "Alubias guisadas solo con verduras: cremosas, ligeras y con todo el sabor de un buen guiso.",
-    "minutes": 90,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "para-dejar-hecho",
-      "veggie"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Guiso_de_alubias_blancas.jpg/960px-Guiso_de_alubias_blancas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Juan Emilio Prades Bel · CC BY 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/receta-alubias-blancas-verduras-clasico-para-comer-legumbres-sanas",
-    "steps": [
-      "Deja las alubias en remojo la noche anterior.",
-      "Parte por la mitad la zanahoria, la cebolla, el puerro y los pimientos. Pica una mitad de cada en daditos y deja la otra entera.",
-      "Pon las alubias en la olla con las mitades enteras de verdura, los ajos y el tomate, cubre con agua fría y cuece a fuego suave hasta que estén tiernas, cortando el hervor con agua fría un par de veces.",
-      "Mientras, pocha en una sartén con 3 cucharadas de aceite la verdura picada.",
-      "Saca las verduras enteras, tritúralas con un poco de caldo y devuélvelas a la olla junto al sofrito. Cuece 10 minutos más y sala."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "alubia-blanca",
-        "quantity": "400 g",
-        "note": "secas"
-      },
-      {
-        "ingredient_id": "zanahoria",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "puerro",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "pimiento-italiano",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "pimiento-rojo",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "tomate",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "2 dientes"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "3 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "potaje-de-vigilia",
-    "title_es": "Potaje de vigilia",
-    "summary": "Garbanzos con bacalao, espinacas y huevo duro: el potaje de Semana Santa, contundente y lleno de proteína.",
-    "minutes": 45,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "para-dejar-hecho",
-      "alto-proteina"
-    ],
-    "servings": 6,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Potaje_de_vigilia.jpg/960px-Potaje_de_vigilia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Toniher · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "El Mundo",
-    "source_url": "https://recetasdecocina.elmundo.es/2020/03/potaje-vigilia-garbanzos-receta-facil.html",
-    "steps": [
-      "Desala el bacalao 48 horas antes cambiando el agua cada pocas horas, y pon los garbanzos en remojo en agua fría la noche anterior.",
-      "Cuece los garbanzos con las zanahorias, el puerro, los ajos y el laurel (15-20 minutos en olla exprés o unas 2 horas en olla normal). Retira luego esas verduras.",
-      "Pocha la cebolla muy picada en una sartén con aceite, añade el pimentón a fuego bajo, remueve sin que se queme y échalo a los garbanzos.",
-      "Agrega las espinacas poco a poco y cuece 10 minutos.",
-      "Añade el bacalao en trozos y cuece unos minutos más. Sirve con el huevo duro picado por encima o aparte."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "garbanzo",
-        "quantity": "500 g",
-        "note": "secos"
-      },
-      {
-        "ingredient_id": "bacalao-salado",
-        "quantity": "400 g"
-      },
-      {
-        "ingredient_id": "espinaca",
-        "quantity": "400 g"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "3",
-        "note": "cocidos"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "zanahoria",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "puerro",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "4 dientes"
-      },
-      {
-        "ingredient_id": "pimenton",
-        "quantity": "1 cda"
-      },
-      {
-        "ingredient_id": "laurel",
-        "quantity": "1 hoja"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "pisto-manchego",
-    "title_es": "Pisto manchego",
-    "summary": "Verduras de huerta pochadas despacio hasta quedar melosas: sirve solo, con huevo o como guarnición.",
-    "minutes": 125,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "para-dejar-hecho",
-      "veggie"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Pisto_manchego.jpg/960px-Pisto_manchego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "El Mono Español · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/pisto-manchego-receta",
-    "steps": [
-      "Escalda los tomates 15-20 segundos en agua hirviendo, pásalos a agua helada, pélalos y tritúralos.",
-      "Pica fino el ajo y la cebolla, y corta el resto de verduras en dados pequeños del mismo tamaño, por separado.",
-      "Pocha el ajo y la cebolla en aceite generoso a fuego suave unos 15 minutos.",
-      "Añade los pimientos y pocha otros 15 minutos.",
-      "Incorpora el calabacín y el tomate, salpimienta, tapa y deja hacerse a fuego muy bajo al menos una hora, removiendo de vez en cuando, hasta que quede meloso."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "calabacin",
-        "quantity": "300 g"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "250 g"
-      },
-      {
-        "ingredient_id": "pimiento-verde",
-        "quantity": "200 g"
-      },
-      {
-        "ingredient_id": "pimiento-rojo",
-        "quantity": "200 g"
-      },
-      {
-        "ingredient_id": "tomate",
-        "quantity": "4"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "2 dientes"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "4 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "pimienta-negra",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "gazpacho-andaluz",
-    "title_es": "Gazpacho andaluz",
-    "summary": "El de siempre: tomate maduro, pepino, pimiento verde y buen aceite, bien frío.",
-    "minutes": 15,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida",
-      "para-dejar-hecho"
-    ],
-    "servings": 6,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Gazpacho_andaluz.jpg/960px-Gazpacho_andaluz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Juan Emilio Prades Bel · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-sopas-y-cremas/receta-de-gazpacho-andaluz-tradicional",
-    "steps": [
-      "Lava y trocea los tomates, el pimiento verde y el pepino pelado; pela los ajos.",
-      "Pon todo en el vaso de la batidora con el pan, el agua, el vinagre y la sal, y tritura bien.",
-      "Con la batidora en marcha, añade el aceite poco a poco para que emulsione.",
-      "Pásalo por un colador fino si lo quieres muy suave y prueba de sal y vinagre.",
-      "Enfríalo en la nevera al menos un par de horas y sírvelo bien frío."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "tomate",
-        "quantity": "1 kg",
-        "note": "tipo pera, maduro"
-      },
-      {
-        "ingredient_id": "pimiento-italiano",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "pepino",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "2 dientes"
-      },
-      {
-        "ingredient_id": "pan",
-        "quantity": "50 g",
-        "note": "del día anterior"
-      },
-      {
-        "ingredient_id": "agua",
-        "quantity": "250 ml"
-      },
-      {
-        "ingredient_id": "vinagre-jerez",
-        "quantity": "30 ml"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "50 ml"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "5 g"
-      }
-    ]
-  },
-  {
-    "id": "salmorejo-cordobes",
-    "title_es": "Salmorejo cordobés",
-    "summary": "Crema fría de tomate, pan y aceite, espesa y sedosa. Un clásico del verano que se hace en un momento.",
-    "minutes": 45,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "veggie"
-    ],
-    "servings": 6,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Salmorejo.jpg/960px-Salmorejo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Juan Emilio Prades Bel · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-sopas-y-cremas/receta-de-salmorejo-cordobes-tradicional",
-    "steps": [
-      "Lava los tomates, quítales el pedúnculo, tritúralos y pasa el puré por un colador fino.",
-      "Pon el pan troceado en un bol, cúbrelo con el tomate y déjalo empapar unos 10 minutos.",
-      "Añade el ajo y tritura hasta tener una crema espesa.",
-      "Agrega el aceite en hilo mientras sigues triturando para que emulsione, y sala al gusto.",
-      "Enfría en la nevera y sirve bien frío."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "tomate",
-        "quantity": "1 kg"
-      },
-      {
-        "ingredient_id": "pan",
-        "quantity": "200 g",
-        "note": "de hogaza"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "150 ml"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "1 diente"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "ensalada-campera",
-    "title_es": "Ensalada campera",
-    "summary": "Patata, huevo, atún y hortalizas frescas: la ensalada completa del verano, que vale como plato único.",
-    "minutes": 40,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano"
-    ],
-    "servings": 2,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Ensalada_campera%2C_gastronom%C3%ADa_de_Espa%C3%B1a.jpg/960px-Ensalada_campera%2C_gastronom%C3%ADa_de_Espa%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Juan Emilio Prades Bel · CC BY 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-ensaladas/ensalada-campera-receta-facil-imprescindible-para-verano",
-    "steps": [
-      "Cuece las patatas lavadas en agua con sal y, en la misma olla, los huevos durante 10-11 minutos. Enfría los huevos y deja templar las patatas.",
-      "Pica la cebolleta, los pimientos y los tomates en trozos de bocado.",
-      "Pela las patatas y los huevos y córtalos en trozos.",
-      "Mezcla en una fuente las patatas, las hortalizas, el atún escurrido y las aceitunas.",
-      "Bate el aceite con el vinagre, el limón, sal y pimienta, aliña y añade el huevo y el perejil. Mejor no servirla demasiado fría."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "patata",
-        "quantity": "400 g"
-      },
-      {
-        "ingredient_id": "tomate",
-        "quantity": "3",
-        "note": "tipo pera"
-      },
-      {
-        "ingredient_id": "pimiento-italiano",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "pimiento-rojo",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "cebolleta",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "atun-lata",
-        "quantity": "1 lata"
-      },
-      {
-        "ingredient_id": "aceituna-verde",
-        "quantity": "10"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "60 ml"
-      },
-      {
-        "ingredient_id": "vinagre-jerez",
-        "quantity": "15 ml"
-      },
-      {
-        "ingredient_id": "limon",
-        "quantity": "1 cdta",
-        "note": "zumo"
-      },
-      {
-        "ingredient_id": "perejil",
-        "quantity": "al gusto",
-        "optional": true
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "pimienta-negra",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "ensalada-de-garbanzos",
-    "title_es": "Ensalada de garbanzos",
-    "summary": "Garbanzos de bote, atún, pimientos y una vinagreta con huevo: fresca, rápida y para llevar en táper.",
-    "minutes": 30,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ensalada_de_Garbanzo_-_Barcelona.JPG/960px-Ensalada_de_Garbanzo_-_Barcelona.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Tamorlan · CC BY 3.0 · Wikimedia Commons",
-    "source_name": "Pequerecetas",
-    "source_url": "https://www.pequerecetas.com/receta/ensalada-de-garbanzos/",
-    "steps": [
-      "Escurre y enjuaga los garbanzos y ponlos en un bol.",
-      "Pica en trocitos los pimientos y la cebolla, parte los tomates cherry en cuartos y añádelo todo.",
-      "Agrega el atún escurrido y, si te gustan, las aceitunas en rodajas.",
-      "Cuece el huevo 11 minutos, pélalo y pícalo. Agita en un bote el vinagre con sal y pimienta, añade el aceite y el huevo.",
-      "Aliña justo antes de servir, o deja reposar en la nevera para que coja sabor."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "garbanzo",
-        "quantity": "400 g",
-        "note": "cocidos"
-      },
-      {
-        "ingredient_id": "tomate-cherry",
-        "quantity": "250 g"
-      },
-      {
-        "ingredient_id": "pimiento-rojo",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "pimiento-verde",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "1/2"
-      },
-      {
-        "ingredient_id": "atun-lata",
-        "quantity": "2 latas (160 g)"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "aceituna-verde",
-        "quantity": "al gusto",
-        "optional": true
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "150 ml"
-      },
-      {
-        "ingredient_id": "vinagre",
-        "quantity": "50 ml"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "pimienta-negra",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "crema-de-calabacin",
-    "title_es": "Crema de calabacín",
-    "summary": "Crema suave y ligera de calabacín y patata, ideal para una cena rápida y reconfortante.",
-    "minutes": 50,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Crema_de_calabac%C3%ADn_-_Krista.jpg/960px-Crema_de_calabac%C3%ADn_-_Krista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Krista · CC BY 2.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/crema-calabacin-receta-ideal-para-cena-saludable",
-    "steps": [
-      "Corta la cebolla en juliana y póchala a fuego lento en una cazuela con un poco de aceite (con el ajo, si lo usas).",
-      "Añade la patata pelada y el calabacín en trozos y rehoga unos minutos.",
-      "Cubre con el caldo, salpimienta y cuece unos 20-25 minutos, hasta que la patata esté tierna.",
-      "Tritura hasta que quede fina y, si quieres, añade un chorrito de nata al final."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "calabacin",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "patata",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "caldo-verduras",
-        "quantity": "500 ml"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "1 diente",
-        "optional": true
-      },
-      {
-        "ingredient_id": "nata",
-        "quantity": "30 ml",
-        "optional": true
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "pimienta-negra",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "crema-de-calabaza",
-    "title_es": "Crema de calabaza",
-    "summary": "La crema de calabaza de Arguiñano: solo verduras, agua y aceite, dulce y muy fácil.",
-    "minutes": 40,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 2,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Cremas_de_calabaza.jpg/960px-Cremas_de_calabaza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Boca Dorada · CC BY-SA 2.0 · Wikimedia Commons",
-    "source_name": "Hogarmanía",
-    "source_url": "https://www.hogarmania.com/cocina/recetas/sopas-cremas/crema-calabaza-3140.html",
-    "steps": [
-      "Calienta en una cazuela unos 5 vasos de agua con el aceite.",
-      "Pela y trocea la calabaza, la zanahoria y la patata; limpia y corta el puerro en rodajas.",
-      "Echa las verduras al agua, sala, tapa y cuece unos 25 minutos a fuego medio, hasta que estén blandas.",
-      "Tritura hasta dejarla fina. Si la quieres más espesa, pon menos agua."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "calabaza",
-        "quantity": "400 g"
-      },
-      {
-        "ingredient_id": "zanahoria",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "patata",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "puerro",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "agua",
-        "quantity": "1 l"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "porrusalda",
-    "title_es": "Porrusalda con bacalao",
-    "summary": "Sopa vasca de puerro, patata y zanahoria con unos tacos de bacalao: humilde, ligera y muy sabrosa.",
-    "minutes": 50,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "para-dejar-hecho"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Cuisine_of_the_Basque_Country-Porrusalda_002.jpg/960px-Cuisine_of_the_Basque_Country-Porrusalda_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Valdavia · CC BY-SA 3.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-sopas-y-cremas/porrusalda-vasca",
-    "steps": [
-      "Lava bien los puerros (parte blanca y verde clara) y córtalos en trozos de 1-2 cm. Pela las patatas y las zanahorias y corta estas en rodajas.",
-      "Pocha la cebolla picada fina con aceite y una pizca de sal hasta que esté tierna; añade el puerro y rehoga un par de minutos.",
-      "Incorpora la zanahoria y la patata cascada, sazona y cubre con el caldo.",
-      "Cuece a fuego suave unos 25 minutos, hasta que la patata esté hecha.",
-      "Añade el bacalao en trozos de bocado, cuece unos minutos más y termina con perejil picado."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "puerro",
-        "quantity": "300 g"
-      },
-      {
-        "ingredient_id": "patata",
-        "quantity": "300 g"
-      },
-      {
-        "ingredient_id": "zanahoria",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "bacalao",
-        "quantity": "250 g",
-        "note": "o bacalao desalado"
-      },
-      {
-        "ingredient_id": "caldo-verduras",
-        "quantity": "1 l"
-      },
-      {
-        "ingredient_id": "perejil",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "menestra-de-verduras",
-    "title_es": "Menestra de verduras",
-    "summary": "Verduras de temporada al vapor con algunas rebozadas y una salsa ligera: la menestra de toda la vida.",
-    "minutes": 90,
-    "difficulty": "elaborada",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "veggie"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Menestra_ascension.jpg/960px-Menestra_ascension.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Jrfdiaz · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/menestra-verduras-tradicional-receta-toda-vida-que-vegana",
-    "steps": [
-      "Cuece las alcachofas partidas por la mitad en agua con sal unos 25 minutos; escúrrelas y quita las hojas duras.",
-      "Prepara el resto: coliflor en ramilletes, judías en trozos, zanahoria en rodajas, y separa las hojas de las pencas de acelga cortando estas en trozos.",
-      "Cuece al vapor las verduras 15-20 minutos, sacando cada una cuando esté casi hecha.",
-      "Pasa por harina y huevo algunas piezas (alcachofas, pencas, coliflor) y fríelas en aceite.",
-      "Pocha la cebolla, añade la maicena disuelta en el agua y saltea ahí las espinacas y el resto de verduras. Coloca encima las rebozadas y sirve."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "alcachofa",
-        "quantity": "4"
-      },
-      {
-        "ingredient_id": "coliflor",
-        "quantity": "1/2"
-      },
-      {
-        "ingredient_id": "judia-verde",
-        "quantity": "200 g",
-        "note": "planas"
-      },
-      {
-        "ingredient_id": "zanahoria",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "acelga",
-        "quantity": "2 pencas con hojas"
-      },
-      {
-        "ingredient_id": "espinaca",
-        "quantity": "200 g"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "harina-trigo",
-        "quantity": "50 g"
-      },
-      {
-        "ingredient_id": "maicena",
-        "quantity": "1 cda"
-      },
-      {
-        "ingredient_id": "agua",
-        "quantity": "100 ml"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "para freír"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "pimienta-negra",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "espinacas-a-la-catalana",
-    "title_es": "Espinacas a la catalana",
-    "summary": "Espinacas salteadas con piñones y pasas: cena ligera, rápida y con un punto dulce.",
-    "minutes": 20,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Espinacs_amb_panses_i_pinyons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "image_credit": "Slastic · Dominio público · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/espinacas-catalana-receta-sencilla-para-cena-saludable",
-    "steps": [
-      "Saltea las espinacas en una sartén grande con una cucharada de aceite hasta que suelten toda el agua (unos 15 minutos). Reserva.",
-      "En la misma sartén tuesta los piñones y, cuando cojan color, añade el ajo picado y las pasas.",
-      "Vuelve a echar las espinacas, mezcla, sala y sirve."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "espinaca",
-        "quantity": "500 g",
-        "note": "fresca"
-      },
-      {
-        "ingredient_id": "pinon",
-        "quantity": "50 g"
-      },
-      {
-        "ingredient_id": "uva-pasa",
-        "quantity": "50 g"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "1 diente"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "1 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "berenjenas-rellenas-de-carne",
-    "title_es": "Berenjenas rellenas de carne",
-    "summary": "Berenjenas asadas rellenas de carne picada con tomate y gratinadas con bechamel y queso.",
-    "minutes": 45,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "para-dejar-hecho"
-    ],
-    "servings": 3,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Berenjena_rellena.jpg/960px-Berenjena_rellena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Juan Emilio Prades Bel · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/berenjenas-rellenas-carne-gratinadas-horno-nuestra-mejor-receta",
-    "steps": [
-      "Parte las berenjenas a lo largo, haz cortes en rejilla en la pulpa, añade sal y un hilo de aceite y ásalas 30 minutos a 180 ºC (o 15 minutos en el microondas).",
-      "Saca la pulpa con una cuchara sin romper la piel y pícala.",
-      "Sofríe la cebolla y el pimiento muy picados, añade la carne y, cuando cambie de color, la pulpa de berenjena y el tomate frito. Salpimienta.",
-      "Rellena las berenjenas, cubre cada una con un par de cucharadas de bechamel y queso rallado.",
-      "Gratina en el horno hasta que se doren por arriba."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "berenjena",
-        "quantity": "3"
-      },
-      {
-        "ingredient_id": "carne-picada-ternera",
-        "quantity": "200 g"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "pimiento-italiano",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "tomate-frito",
-        "quantity": "4 cda"
-      },
-      {
-        "ingredient_id": "leche",
-        "quantity": "250 ml",
-        "note": "para la bechamel"
-      },
-      {
-        "ingredient_id": "harina-trigo",
-        "quantity": "20 g",
-        "note": "para la bechamel"
-      },
-      {
-        "ingredient_id": "mantequilla",
-        "quantity": "20 g",
-        "note": "para la bechamel"
-      },
-      {
-        "ingredient_id": "queso-rallado",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "1 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "pimienta-negra",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "pimientos-del-piquillo-rellenos-de-carne",
-    "title_es": "Pimientos del piquillo rellenos de carne",
-    "summary": "Piquillos rellenos de carne picada y guisados en una salsa de tomate y jerez, al estilo de Arguiñano.",
-    "minutes": 32,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "para-dejar-hecho"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Pimientos_del_piquillo_rellenos_en_cazuela.jpg/960px-Pimientos_del_piquillo_rellenos_en_cazuela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Juan Mejuto · CC BY-SA 2.0 · Wikimedia Commons",
-    "source_name": "Hogarmanía",
-    "source_url": "https://www.hogarmania.com/cocina/recetas/ensaladas-verduras/pimientos-rellenos-carne-10916.html",
-    "steps": [
-      "Para la salsa, rehoga una cebolla y un ajo picados en aceite. Cuando empiecen a dorarse, añade la harina, el tomate frito, el caldo y el jerez, y deja reducir unos 10 minutos.",
-      "Para el relleno, pocha la otra cebolla y el otro ajo con sal, añade la carne salpimentada y cocina un par de minutos.",
-      "Agrega la nata al relleno y deja reducir 3-4 minutos.",
-      "Rellena los pimientos, colócalos en una cazuela ancha, cubre con la salsa y cuece a fuego lento 10-15 minutos."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "pimiento-piquillo",
-        "quantity": "16"
-      },
-      {
-        "ingredient_id": "carne-picada-ternera",
-        "quantity": "150 g"
-      },
-      {
-        "ingredient_id": "carne-picada-cerdo",
-        "quantity": "150 g"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "2 dientes"
-      },
-      {
-        "ingredient_id": "tomate-frito",
-        "quantity": "1 vaso"
-      },
-      {
-        "ingredient_id": "caldo-carne",
-        "quantity": "1 vaso"
-      },
-      {
-        "ingredient_id": "vino-jerez",
-        "quantity": "1 vaso"
-      },
-      {
-        "ingredient_id": "nata",
-        "quantity": "1/2 vaso"
-      },
-      {
-        "ingredient_id": "harina-trigo",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "pimienta-negra",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "tortilla-de-patatas",
-    "title_es": "Tortilla de patatas",
-    "summary": "La tortilla de siempre, jugosa por dentro: con o sin cebolla, tú decides.",
-    "minutes": 40,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "veggie"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Tortilla_de_patatas_con_cebolla.jpg/960px-Tortilla_de_patatas_con_cebolla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Mentxuwiki · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Pequerecetas",
-    "source_url": "https://www.pequerecetas.com/receta/tortilla-de-patatas/",
-    "steps": [
-      "Pela las patatas y córtalas en láminas finas, igual que la cebolla si la usas.",
-      "Pocha patata y cebolla cubiertas de aceite a fuego medio-suave hasta que estén tiernas y empiecen a dorarse. Escúrrelas bien.",
-      "Bate los huevos con sal, mézclalos con las patatas y deja reposar un par de minutos.",
-      "Calienta un par de cucharadas de aceite en una sartén, vierte la mezcla y dale forma por los bordes mientras cuaja por abajo.",
-      "Dale la vuelta con un plato y deja 1-3 minutos más según la quieras de jugosa."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "patata",
-        "quantity": "500 g"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "5"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "1",
-        "optional": true
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "para pochar"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "tortilla-de-calabacin",
-    "title_es": "Tortilla de calabacín",
-    "summary": "Tortilla jugosa de calabacín y cebolla pochados: más ligera que la de patata y lista en un rato.",
-    "minutes": 20,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tortilla_de_calabac%C3%ADn.jpg/960px-Tortilla_de_calabac%C3%ADn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Juan Emilio Prades Bel · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Consumer (Eroski)",
-    "source_url": "https://www.consumer.es/alimentacion/tortilla-de-calabacin.html",
-    "steps": [
-      "Lava el calabacín (si la piel es fina no hace falta pelarlo) y córtalo en rodajas finas. Pica la cebolla en daditos.",
-      "Pocha la cebolla en el aceite y, cuando esté hecha, añade el calabacín y cocínalo hasta que esté tierno. Escurre el exceso de aceite.",
-      "Bate los huevos con la sal y mézclalos con la verdura.",
-      "Cuaja la tortilla en una sartén con unas gotas de aceite, dale la vuelta y termina por el otro lado."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "calabacin",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "6"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "100 ml",
-        "note": "para pochar, luego se escurre"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "4 g"
-      }
-    ]
-  },
-  {
-    "id": "revuelto-de-setas",
-    "title_es": "Revuelto de setas",
-    "summary": "Huevos cremosos con setas salteadas y ajo, al estilo vasco: cena rápida y llena de sabor.",
-    "minutes": 30,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "veggie"
-    ],
-    "servings": 2,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Revuelto_de_huevo_con_setas-02.JPG/960px-Revuelto_de_huevo_con_setas-02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Tamorlan · CC BY-SA 3.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-huevos-y-tortillas/revuelto-setas-receta-inspiracion-vasca-facil-como-sabrosa",
-    "steps": [
-      "Casca los huevos en un bol sin batirlos demasiado, añade las yemas y una pizca de sal.",
-      "Dora el ajo muy picado en dos cucharadas de aceite, sube el fuego y saltea las setas.",
-      "Sala las setas y échalas sobre los huevos.",
-      "Cuaja el revuelto a fuego bajo removiendo sin parar hasta que quede cremoso, con pimienta y perejil picado."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "huevo",
-        "quantity": "4"
-      },
-      {
-        "ingredient_id": "yema-huevo",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "seta",
-        "quantity": "150 g"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "1 diente"
-      },
-      {
-        "ingredient_id": "perejil",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "pimienta-negra",
-        "quantity": "al gusto",
-        "note": "mejor blanca"
-      }
-    ]
-  },
-  {
-    "id": "huevos-a-la-flamenca",
-    "title_es": "Huevos a la flamenca",
-    "summary": "Huevos sobre un sofrito con guisantes, patata crujiente y chorizo: el clásico andaluz para mojar pan.",
-    "minutes": 40,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [],
-    "servings": 2,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Huevos_flamenquina_o_huevo_al_plato.jpg/960px-Huevos_flamenquina_o_huevo_al_plato.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Gini10 · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-huevos-y-tortillas/huevos-a-flamenca-receta-clasico-versatil-delicioso-cocina-espanola",
-    "steps": [
-      "Corta la patata en dados de 1 cm, fríela a fuego suave y dórala al final a fuego fuerte. Escurre y reserva caliente.",
-      "Pocha la cebolla, el ajo y el pimiento picados unos 10 minutos, añade el tomate rallado y cocina 5 minutos más.",
-      "Incorpora los guisantes, retira del fuego y tapa para que se hagan con el calor.",
-      "Dora el chorizo en rodajas en una sartén sin aceite.",
-      "Fríe dos huevos por persona y monta el plato: sofrito, patatas, chorizo y los huevos encima."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "huevo",
-        "quantity": "4"
-      },
-      {
-        "ingredient_id": "patata",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "tomate",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "pimiento-verde",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "guisante",
-        "quantity": "80 g"
-      },
-      {
-        "ingredient_id": "chorizo",
-        "quantity": "60 g"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "2 dientes"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "para freír"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "pollo-al-ajillo",
-    "title_es": "Pollo al ajillo",
-    "summary": "Pollo troceado dorado con ajo, limón y jerez hasta quedar tierno y con una salsa corta riquísima.",
-    "minutes": 40,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "alto-proteina"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Pollo_al_ajillo.jpg/960px-Pollo_al_ajillo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Juan Emilio Prades Bel · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/receta-tradicional-de-pollo-al-ajillo",
-    "steps": [
-      "Pide el pollo troceado para ajillo. Fríe unos ajos con piel en el aceite para aromatizarlo y retíralos cuando se tuesten.",
-      "Sazona el pollo, pásalo ligeramente por harina y dóralo a fuego fuerte en ese aceite.",
-      "Quita parte del aceite y añade el zumo de limón, removiendo para que lo impregne.",
-      "Añade el caldo, dos ajos crudos laminados y el laurel, y cuece a borbotones hasta que el caldo casi se evapore.",
-      "Agrega el jerez y deja reducir unos minutos más, hasta que quede una salsa corta."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "pollo",
-        "quantity": "1 (unos 1,5 kg)",
-        "note": "troceado"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "5 dientes"
-      },
-      {
-        "ingredient_id": "caldo-pollo",
-        "quantity": "500 ml"
-      },
-      {
-        "ingredient_id": "vino-jerez",
-        "quantity": "150 ml"
-      },
-      {
-        "ingredient_id": "limon",
-        "quantity": "10 ml",
-        "note": "zumo"
-      },
-      {
-        "ingredient_id": "harina-trigo",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "laurel",
-        "quantity": "1 hoja"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "4 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "pollo-al-horno-con-limon",
-    "title_es": "Pollo al horno con limón",
-    "summary": "Cuartos de pollo asados en una marinada de limón, mostaza y hierbas: jugosos y sin complicaciones.",
-    "minutes": 60,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "alto-proteina"
-    ],
-    "servings": 2,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Lemon_%26_Garlic_Roasted_Chicken_%288733072162%29.jpg/960px-Lemon_%26_Garlic_Roasted_Chicken_%288733072162%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Cajsa Lilliehook from Portland · CC BY-SA 2.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/pollo-al-horno-con-limon",
-    "steps": [
-      "Precalienta el horno a 180 ºC. Limpia y seca los cuartos de pollo y ponlos en una fuente de horno.",
-      "Exprime 2-3 limones (unos 60 ml) y bate el zumo con la mostaza, la salsa Worcestershire, el aceite, el vino, la miel, las hierbas, sal y pimienta.",
-      "Corta la cebolla en cuartos, pica el ajo y el resto de limones en rodajas; repártelo alrededor del pollo con el tomillo.",
-      "Riega con la marinada (si tienes tiempo, déjalo marinar unas horas en la nevera).",
-      "Asa alrededor de 45 minutos, regando con el jugo de vez en cuando, hasta que la piel esté dorada."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "muslo-pollo",
-        "quantity": "2 cuartos traseros"
-      },
-      {
-        "ingredient_id": "limon",
-        "quantity": "4"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "1 diente"
-      },
-      {
-        "ingredient_id": "mostaza",
-        "quantity": "1 cdta",
-        "note": "de Dijon"
-      },
-      {
-        "ingredient_id": "salsa-worcestershire",
-        "quantity": "unas gotas"
-      },
-      {
-        "ingredient_id": "vino-blanco",
-        "quantity": "45 ml"
-      },
-      {
-        "ingredient_id": "miel",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "hierbas-provenzales",
-        "quantity": "1 cda"
-      },
-      {
-        "ingredient_id": "tomillo",
-        "quantity": "2 ramitas"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "30 ml"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "pimienta-negra",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "pollo-en-pepitoria",
-    "title_es": "Pollo en pepitoria",
-    "summary": "Guiso tradicional de pollo con salsa blanca de almendra, azafrán y jerez. De los de domingo.",
-    "minutes": 50,
-    "difficulty": "elaborada",
-    "meal": "comida",
-    "tags": [
-      "alto-proteina",
-      "para-dejar-hecho"
-    ],
-    "servings": 6,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Pollo_en_pepitoria-2010.JPG/960px-Pollo_en_pepitoria-2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Tamorlan · CC BY-SA 3.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/como-hacer-pollo-en-pepitoria-casero-y-tradicional-receta",
-    "steps": [
-      "Pocha la cebolla en juliana a fuego lento, sin que coja color, hasta que esté transparente.",
-      "Salpimienta el pollo troceado, pásalo por harina y fríelo ligeramente sin llegar a dorarlo.",
-      "Añade a la cebolla el ajo laminado y la almendra molida, remueve y riega con el jerez; deja reducir.",
-      "Mete el pollo, cubre casi con el caldo, añade el azafrán y cuece a fuego suave hasta que esté tierno.",
-      "Espesa la salsa con la yema del huevo cocido machacada y sirve con la almendra laminada tostada por encima."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "pollo",
-        "quantity": "1",
-        "note": "troceado"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "1 diente"
-      },
-      {
-        "ingredient_id": "almendra-molida",
-        "quantity": "50 g"
-      },
-      {
-        "ingredient_id": "almendra",
-        "quantity": "50 g",
-        "note": "laminada"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "1",
-        "note": "cocido"
-      },
-      {
-        "ingredient_id": "caldo-pollo",
-        "quantity": "500 ml"
-      },
-      {
-        "ingredient_id": "vino-jerez",
-        "quantity": "1 chorro"
-      },
-      {
-        "ingredient_id": "harina-trigo",
-        "quantity": "40 g"
-      },
-      {
-        "ingredient_id": "azafran",
-        "quantity": "unas hebras"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "3 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "pimienta-negra",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "albondigas-en-salsa",
-    "title_es": "Albóndigas en salsa",
-    "summary": "Las albóndigas de Arguiñano: tiernas, en una salsa de cebolla, zanahoria y vino que pide pan.",
-    "minutes": 35,
-    "difficulty": "elaborada",
-    "meal": "comida",
-    "tags": [
-      "alto-proteina",
-      "para-dejar-hecho"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Alb%C3%B3ndigas_en_salsa_con_patatas_fritas._Espa%C3%B1a.jpg/960px-Alb%C3%B3ndigas_en_salsa_con_patatas_fritas._Espa%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Avicentegil · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/albondigas-salsa-receta-maestra-karlos-arguinano",
-    "steps": [
-      "Mezcla la carne con un ajo picado, el huevo, la miga de pan remojada en leche, perejil picado y sal hasta tener una masa homogénea.",
-      "Forma las albóndigas, pásalas por harina y dóralas en aceite. Reserva.",
-      "Pocha a fuego lento dos ajos, la zanahoria y las cebollas picados. Añade una cucharada de harina y el vino y deja reducir.",
-      "Agrega el caldo, cuece 15-20 minutos y tritura la salsa.",
-      "Mete las albóndigas en la salsa, cuece 10 minutos, apaga y deja reposar tapado unos minutos."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "carne-picada-ternera",
-        "quantity": "500 g"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "pan",
-        "quantity": "50 g",
-        "note": "miga"
-      },
-      {
-        "ingredient_id": "leche",
-        "quantity": "100 ml"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "zanahoria",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "3 dientes"
-      },
-      {
-        "ingredient_id": "vino-blanco",
-        "quantity": "200 ml"
-      },
-      {
-        "ingredient_id": "caldo-pollo",
-        "quantity": "500 ml"
-      },
-      {
-        "ingredient_id": "harina-trigo",
-        "quantity": "para rebozar"
-      },
-      {
-        "ingredient_id": "perejil",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "para freír"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "solomillo-de-cerdo-al-horno-con-patatas",
-    "title_es": "Solomillo de cerdo al horno con patatas",
-    "summary": "Solomillo de cerdo asado sobre una cama de patatas con vino y tomillo: fácil y muy resultón.",
-    "minutes": 70,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "alto-proteina"
-    ],
-    "servings": 2,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Seared_and_roasted_Pork_Tenderloin_in_Cast_Iron_Skillet.jpg/960px-Seared_and_roasted_Pork_Tenderloin_in_Cast_Iron_Skillet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Taylorderek · CC BY 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/receta-solomillo-cerdo-al-horno-patatas-asado-facil-resulton",
-    "steps": [
-      "Pela las patatas y córtalas en rodajas de medio centímetro.",
-      "Unta la fuente con aceite y haz una cama con las patatas; añade un vasito de vino, otro de agua, el tomillo, sal y pimienta.",
-      "Tapa con papel de aluminio y hornea 40 minutos a 170 ºC.",
-      "Salpimienta el solomillo, colócalo sobre las patatas, destapa y asa hasta que la carne esté hecha pero jugosa (unos 20 minutos).",
-      "Deja reposar la carne un par de minutos, córtala en medallones y sirve con las patatas."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "lomo-cerdo",
-        "quantity": "1 solomillo (unos 500 g)"
-      },
-      {
-        "ingredient_id": "patata",
-        "quantity": "4"
-      },
-      {
-        "ingredient_id": "vino-blanco",
-        "quantity": "1 vasito"
-      },
-      {
-        "ingredient_id": "agua",
-        "quantity": "1 vasito"
-      },
-      {
-        "ingredient_id": "tomillo",
-        "quantity": "1 ramita"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "pimienta-negra",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "ternera-en-salsa",
-    "title_es": "Ternera en salsa",
-    "summary": "Guiso de ternera a fuego lento con verduras y vino tinto: tierna, con salsa para mojar y mejor al día siguiente.",
-    "minutes": 72,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "alto-proteina",
-      "para-dejar-hecho"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Guiso_de_ternera_con_salsa.jpg/960px-Guiso_de_ternera_con_salsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Juan Emilio Prades Bel · CC BY 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/ternera-salsa-receta-facil-guiso-toda-vida",
-    "steps": [
-      "Salpimienta la carne troceada y dórala unos minutos en una cazuela con aceite muy caliente. Reserva.",
-      "Pica fino la cebolla, la zanahoria, el pimiento y el apio. Sofríe la cebolla 5 minutos y luego el resto otros 5.",
-      "Echa el vino tinto y deja evaporar el alcohol 3 minutos a fuego vivo.",
-      "Vuelve a meter la carne con el tomate frito, el concentrado, la pastilla de caldo y el laurel, y lleva a ebullición.",
-      "Baja a fuego medio y guisa alrededor de 1 hora, hasta que la carne esté tierna."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "ternera-guisar",
-        "quantity": "500 g",
-        "note": "falda"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "zanahoria",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "pimiento-italiano",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "apio",
-        "quantity": "1 rama"
-      },
-      {
-        "ingredient_id": "tomate-frito",
-        "quantity": "100 ml"
-      },
-      {
-        "ingredient_id": "tomate-concentrado",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "vino-tinto",
-        "quantity": "1 vaso"
-      },
-      {
-        "ingredient_id": "caldo-carne",
-        "quantity": "1 pastilla"
-      },
-      {
-        "ingredient_id": "laurel",
-        "quantity": "1 hoja"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "pimienta-negra",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "merluza-en-salsa-verde",
-    "title_es": "Merluza en salsa verde",
-    "summary": "Rodajas de merluza con almejas en una salsa de ajo, perejil y vino: un clásico vasco ligero y elegante.",
-    "minutes": 30,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "alto-proteina"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Merluza_%28salsa_verde%29.jpg/960px-Merluza_%28salsa_verde%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Tamorlan · CC BY-SA 3.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/como-hacer-merluza-en-salsa-verde-receta",
-    "steps": [
-      "Rehoga el ajo picado en una cazuela baja con aceite sin que se queme, y añade la cebolla rallada; pocha a fuego suave.",
-      "Incorpora la harina, remueve un minuto y riega con el vino; deja que se evapore el alcohol.",
-      "Añade el caldo de pescado y abundante perejil picado, y cuece unos minutos para que espese.",
-      "Coloca las rodajas de merluza saladas y las almejas, y cocina moviendo la cazuela unos 5-6 minutos, hasta que se abran las almejas.",
-      "Decora con los espárragos y sirve enseguida."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "merluza",
-        "quantity": "4 rodajas"
-      },
-      {
-        "ingredient_id": "almeja",
-        "quantity": "12"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "125 g"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "2 dientes"
-      },
-      {
-        "ingredient_id": "vino-blanco",
-        "quantity": "100 ml"
-      },
-      {
-        "ingredient_id": "caldo-pescado",
-        "quantity": "200 ml"
-      },
-      {
-        "ingredient_id": "harina-trigo",
-        "quantity": "10 g"
-      },
-      {
-        "ingredient_id": "perejil",
-        "quantity": "1 manojo"
-      },
-      {
-        "ingredient_id": "esparrago-blanco",
-        "quantity": "4",
-        "optional": true
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "3 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "merluza-al-horno-con-patatas",
-    "title_es": "Merluza al horno con patatas",
-    "summary": "Merluza jugosa sobre patatas, cebolleta y pimiento, con un refrito de ajo por encima. Receta de Arguiñano.",
-    "minutes": 40,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "alto-proteina"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Filetes_de_merluza_argentina_al_horno.jpg/960px-Filetes_de_merluza_argentina_al_horno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Horacio Cambeiro · CC BY-SA 3.0 · Wikimedia Commons",
-    "source_name": "Hogarmanía",
-    "source_url": "https://www.hogarmania.com/cocina/recetas/pescados-mariscos/merluza-horno-16435.html",
-    "steps": [
-      "Corta las patatas en rodajas de medio centímetro y fríelas en aceite con la cebolleta y los pimientos en juliana, con sal, 10-15 minutos.",
-      "Escurre y reparte la mezcla en 4 montones sobre la bandeja del horno.",
-      "Corta la merluza en 4 trozos, sazónalos y pon uno sobre cada montón. Riega con un poco de aceite y el vino.",
-      "Hornea a 220 ºC unos 12-15 minutos, según el grosor.",
-      "Dora el ajo laminado en aceite, añade perejil picado y vierte el refrito sobre el pescado."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "merluza",
-        "quantity": "1 kg",
-        "note": "cola, en 4 trozos"
-      },
-      {
-        "ingredient_id": "patata",
-        "quantity": "3"
-      },
-      {
-        "ingredient_id": "cebolleta",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "pimiento-verde",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "vino-blanco",
-        "quantity": "50 ml",
-        "note": "o txakoli"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "2 dientes"
-      },
-      {
-        "ingredient_id": "perejil",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "para freír"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "bacalao-a-la-vizcaina",
-    "title_es": "Bacalao a la vizcaína",
-    "summary": "Bacalao con la salsa vasca de pimiento choricero y cebolla: intensa, rojiza y muy poco tomate.",
-    "minutes": 60,
-    "difficulty": "elaborada",
-    "meal": "comida",
-    "tags": [
-      "sano"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Bacalao_Vizcaina_%28Marug%C3%A1n%29.jpg/960px-Bacalao_Vizcaina_%28Marug%C3%A1n%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Tamorlan · CC BY-SA 3.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-tradicionales/bacalao-a-vizcaina-receta-tradicional-euskadi-mucho-pimiento-choricero-poco-tomate",
-    "steps": [
-      "Remoja los pimientos choriceros una hora, escáldalos tres veces (un minuto cada vez, cambiando el agua) y saca su carne.",
-      "Rehoga la cebolla troceada en aceite; cuando esté transparente añade el ajo picado y el pan desmigado y dóralo.",
-      "Incorpora la carne de choricero y el tomate frito, añade un poco de agua y sal, y cuece la salsa unos 20 minutos.",
-      "Seca el bacalao desalado, enharínalo ligeramente y márcalo un minuto por cada lado en una sartén.",
-      "Tritura y cuela la salsa, ponla en una cazuela con el bacalao y cuece unos minutos moviendo la cazuela."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "bacalao-salado",
-        "quantity": "400 g",
-        "note": "desalado"
-      },
-      {
-        "ingredient_id": "pimiento-choricero-clasicasa",
-        "quantity": "5"
-      },
-      {
-        "ingredient_id": "cebolla-morada",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "3 dientes"
-      },
-      {
-        "ingredient_id": "pan",
-        "quantity": "1 rebanada",
-        "note": "de hogaza"
-      },
-      {
-        "ingredient_id": "tomate-frito",
-        "quantity": "30 g"
-      },
-      {
-        "ingredient_id": "harina-trigo",
-        "quantity": "1 cda"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "30 ml"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "salmon-al-horno-con-verduras",
-    "title_es": "Salmón al horno con verduras",
-    "summary": "Salmón asado sobre una cama de patata, pimiento, cebolleta y tomate. Media hora y a la mesa.",
-    "minutes": 30,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "alto-proteina"
-    ],
-    "servings": 5,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Salmon_al_horno.jpg/960px-Salmon_al_horno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "LordT · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/salmon-al-horno-la-receta-mas-facil-del-mundo",
-    "steps": [
-      "Corta las patatas en rodajas de medio centímetro, el pimiento y la cebolleta en juliana y el tomate en rodajas finas.",
-      "Reparte las verduras en la bandeja del horno, sazona y riega con aceite, un poco de agua y un chorrito de vino.",
-      "Hornea las verduras a 200 ºC hasta que la patata empiece a estar tierna.",
-      "Coloca encima el salmón salpimentado y hornea unos 12-15 minutos más, hasta que esté en su punto."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "salmon",
-        "quantity": "1 kg"
-      },
-      {
-        "ingredient_id": "patata",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "pimiento-italiano",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "cebolleta",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "tomate",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "vino-blanco",
-        "quantity": "1 chorrito"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "pimienta-negra",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "sepia-a-la-plancha",
-    "title_es": "Sepia a la plancha",
-    "summary": "Sepia dorada a la plancha con aceite de ajo y perejil: tierna, rápida y llena de proteína.",
-    "minutes": 16,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "alto-proteina",
-      "rapida"
-    ],
-    "servings": 3,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Sepia_a_la_plancha%2C_sepia_troceada%2C_gastronom%C3%ADa_del_Grao_de_Castell%C3%B3n.jpg/960px-Sepia_a_la_plancha%2C_sepia_troceada%2C_gastronom%C3%ADa_del_Grao_de_Castell%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Juan Emilio Prades Bel · CC BY 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/sepia-a-plancha-alioli-receta-mitica-tapa-espanola",
-    "steps": [
-      "Pide la sepia limpia y sin piel. Separa los tentáculos y las aletas para dejar el cuerpo entero.",
-      "Mezcla aceite con el ajo y el perejil muy picados y reserva.",
-      "Pinta la sepia con un poco de aceite y dórala en una sartén o plancha muy caliente, con un papel de horno y peso encima para que se marque bien.",
-      "Dale la vuelta, termina de dorar, córtala en tiras y sírvela regada con el aceite de ajo y perejil."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "sepia",
-        "quantity": "1 grande"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "2 dientes"
-      },
-      {
-        "ingredient_id": "perejil",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "3 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "mejillones-al-vapor",
-    "title_es": "Mejillones al vapor",
-    "summary": "Mejillones abiertos al vapor con limón y un toque de pimentón: en 15 minutos y casi sin grasa.",
-    "minutes": 15,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "rapida"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mejillones_al_vapor%2C_Grao_de_Castell%C3%B3n.jpg/960px-Mejillones_al_vapor%2C_Grao_de_Castell%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Juan Emilio Prades Bel · CC BY 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/mejillones-al-vapor-pimenton-receta",
-    "steps": [
-      "Limpia bien los mejillones y ponlos en una cacerola.",
-      "Riégalos con el zumo del limón, espolvorea el pimentón y añade el chorrito de aceite.",
-      "Tapa y cocina a fuego fuerte, moviendo la olla, hasta que se abran (unos minutos). Desecha los que no se abran.",
-      "Sirve enseguida con su jugo."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "mejillon",
-        "quantity": "24"
-      },
-      {
-        "ingredient_id": "limon",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "pimenton",
-        "quantity": "1 cdta",
-        "note": "de la Vera"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "1 cdta"
-      }
-    ]
-  },
-  {
-    "id": "gambas-al-ajillo",
-    "title_es": "Gambas al ajillo",
-    "summary": "Gambas peladas en aceite chisporroteante con ajo y guindilla. El aperitivo de siempre en 10 minutos.",
-    "minutes": 10,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "rapida"
-    ],
-    "servings": 3,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cazuela_de_gambas_al_ajillo.jpg/960px-Cazuela_de_gambas_al_ajillo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Juan Emilio Prades Bel · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-aperitivos/mejor-receta-gambas-al-ajillo",
-    "steps": [
-      "Pela las gambas (guarda cabezas y cáscaras para un caldo) y quítales el hilo negro.",
-      "Calienta el aceite en una cazuela de barro con el ajo fileteado y la cayena, hasta que el ajo se dore sin quemarse.",
-      "Echa las gambas con un poco de sal y cocínalas solo un minuto o dos, hasta que cambien de color.",
-      "Sirve enseguida, burbujeando."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "gamba",
-        "quantity": "15 colas"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "2 dientes"
-      },
-      {
-        "ingredient_id": "cayena",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "50 ml"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "atun-encebollado",
-    "title_es": "Atún encebollado",
-    "summary": "Atún fresco en dados con mucha cebolla pochada, pimentón y jerez: el clásico gaditano en 25 minutos.",
-    "minutes": 25,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "alto-proteina"
-    ],
-    "servings": 2,
-    "protein_g": null,
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/12-atun-encebollado1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "image_credit": "Soledadsanjose · CC BY-SA 3.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/receta-atun-encebollado-a-andaluza",
-    "steps": [
-      "Corta la cebolla en juliana y póchala a fuego medio-bajo con dos cucharadas de aceite y sal unos 10 minutos.",
-      "Cuando empiece a coger color, añade el ajo laminado, el laurel y el orégano, luego el pimentón, y riega con el jerez.",
-      "Deja reducir unos 5 minutos.",
-      "Corta el atún en dados de unos 2 cm, salpimiéntalo y márcalo brevemente en la sartén.",
-      "Junta el atún con la cebolla y cocina un par de minutos más, sin que se seque."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "atun",
-        "quantity": "400 g",
-        "note": "fresco"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "3"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "2 dientes"
-      },
-      {
-        "ingredient_id": "vino-jerez",
-        "quantity": "1 chorro",
-        "note": "oloroso"
-      },
-      {
-        "ingredient_id": "pimenton",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "laurel",
-        "quantity": "1 hoja"
-      },
-      {
-        "ingredient_id": "oregano",
-        "quantity": "1 pizca"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "pimienta-negra",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "arroz-con-pollo-y-verduras",
-    "title_es": "Arroz con pollo y verduras",
-    "summary": "Arroz meloso con pechuga de pollo, pimientos y guisantes: plato completo, fácil y con buena proteína.",
-    "minutes": 55,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "alto-proteina"
-    ],
-    "servings": 2,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Arroz-con-Pollo.jpg/960px-Arroz-con-Pollo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Kobako · CC BY-SA 2.5 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-arroces/arroz-pollo-facil",
-    "steps": [
-      "Pica fino la cebolleta y el ajo, los pimientos en daditos y el pollo en tacos. Calienta el caldo.",
-      "Sofríe la cebolleta con sal, añade el ajo y después los pimientos, 6-8 minutos.",
-      "Añade el pollo salpimentado y saltéalo a fuego más fuerte hasta que coja color.",
-      "Echa el tomate y el vino y deja evaporar; incorpora el arroz y nacaralo un par de minutos.",
-      "Vierte el caldo caliente con el azafrán y el tomillo, y cuece unos 18 minutos, añadiendo los guisantes al final. Reposa y sirve con limón."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "arroz",
-        "quantity": "180 g",
-        "note": "redondo"
-      },
-      {
-        "ingredient_id": "pechuga-pollo",
-        "quantity": "200 g"
-      },
-      {
-        "ingredient_id": "cebolleta",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "pimiento-rojo",
-        "quantity": "1/2"
-      },
-      {
-        "ingredient_id": "pimiento-verde",
-        "quantity": "1/2"
-      },
-      {
-        "ingredient_id": "guisante",
-        "quantity": "1 puñado"
-      },
-      {
-        "ingredient_id": "tomate-concentrado",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "vino-blanco",
-        "quantity": "120 ml"
-      },
-      {
-        "ingredient_id": "caldo-pollo",
-        "quantity": "750 ml"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "1 diente"
-      },
-      {
-        "ingredient_id": "limon",
-        "quantity": "1/2"
-      },
-      {
-        "ingredient_id": "azafran",
-        "quantity": "unas hebras"
-      },
-      {
-        "ingredient_id": "tomillo",
-        "quantity": "1 pizca"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "2 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "pimienta-negra",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "paella-de-verduras",
-    "title_es": "Paella de verduras",
-    "summary": "Paella de huerta con alcachofa, judía plana y garrofón: todo el sabor de la paella, sin carne.",
-    "minutes": 45,
-    "difficulty": "elaborada",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "veggie"
-    ],
-    "servings": 6,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Paella_de_verdura.jpg/960px-Paella_de_verdura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Jose castillo · CC BY-SA 2.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-arroces/paella-de-verduras-receta",
-    "steps": [
-      "Deja el garrofón en remojo la noche anterior.",
-      "Dora el ajo picado en aceite en la paella, añade el tomate rallado y el pimiento troceado y haz un sofrito.",
-      "Incorpora las verduras troceadas (menos las alcachofas), el garrofón escurrido y las judías, y rehógalas.",
-      "Añade el agua (o caldo), el azafrán y la sal, y cuando hierva echa el arroz repartido y las alcachofas en cuartos.",
-      "Cuece unos 18 minutos sin remover, con unas ramitas de romero al final, y deja reposar antes de servir."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "arroz",
-        "quantity": "4 vasitos",
-        "note": "bomba"
-      },
-      {
-        "ingredient_id": "agua",
-        "quantity": "10 vasitos",
-        "note": "u 8 de caldo"
-      },
-      {
-        "ingredient_id": "alcachofa",
-        "quantity": "12"
-      },
-      {
-        "ingredient_id": "judia-verde",
-        "quantity": "30",
-        "note": "planas"
-      },
-      {
-        "ingredient_id": "judion",
-        "quantity": "30",
-        "note": "garrofón"
-      },
-      {
-        "ingredient_id": "tomate",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "pimiento-italiano",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "verduras-variadas",
-        "quantity": "al gusto",
-        "note": "coliflor, brócoli, calabacín…"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "1 diente"
-      },
-      {
-        "ingredient_id": "azafran",
-        "quantity": "unas hebras"
-      },
-      {
-        "ingredient_id": "romero",
-        "quantity": "unas ramitas"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "4 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "escalivada",
-    "title_es": "Escalivada",
-    "summary": "Berenjena, pimiento, cebolla y tomate asados lentamente y aliñados con buen aceite. Catalana y sencilla.",
-    "minutes": 105,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Escalivada%2C_verduras_asadas.jpg/960px-Escalivada%2C_verduras_asadas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Juan Emilio Prades Bel · CC BY 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/receta-de-escalivada",
-    "steps": [
-      "Lava y seca las verduras; quita la capa exterior a las cebollas y a la cabeza de ajos y pincha la berenjena.",
-      "Colócalas en una bandeja (menos los tomates), riégalas con aceite y ásalas a 170 ºC una hora.",
-      "Dales la vuelta, añade los tomates y asa 30 minutos más, hasta que todo esté tierno.",
-      "Deja templar, pela el pimiento y la berenjena, quita pepitas y corta todo en tiras.",
-      "Aliña con aceite de oliva y sal gruesa y sirve templada o fría."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "berenjena",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "pimiento-rojo",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "tomate",
-        "quantity": "3"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "1 cabeza"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "4 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto",
-        "note": "gruesa"
-      }
-    ]
-  },
-  {
-    "id": "marmitako",
-    "title_es": "Marmitako de bonito",
-    "summary": "El guiso marinero vasco de patata y bonito con pimiento choricero: reconfortante y muy proteico.",
-    "minutes": 50,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "alto-proteina",
-      "para-dejar-hecho"
-    ],
-    "servings": 6,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Marmitako.JPG/960px-Marmitako.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Núria Pueyo · CC BY-SA 2.5 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/receta-de-marmitako-de-bonito-cocinado-a-fuego-lento",
-    "steps": [
-      "Saltea en una cazuela ancha con aceite la cebolla en juliana, el pimiento en tiras y el ajo picado. Baja el fuego, añade la zanahoria picada y pocha.",
-      "Incorpora la carne de pimiento choricero, la guindilla, el pimentón y el tomate frito.",
-      "Riega con el vino y deja evaporar el alcohol.",
-      "Añade las patatas cascadas en trozos, rehoga y cubre con el caldo de pescado y el laurel. Cuece hasta que la patata esté tierna (unos 20 minutos).",
-      "Apaga el fuego, añade el bonito en dados salado y deja que se haga con el calor residual unos minutos."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "bonito",
-        "quantity": "1 kg",
-        "note": "fresco"
-      },
-      {
-        "ingredient_id": "patata",
-        "quantity": "5"
-      },
-      {
-        "ingredient_id": "cebolla",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "pimiento-italiano",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "zanahoria",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "ajo",
-        "quantity": "2 dientes"
-      },
-      {
-        "ingredient_id": "pimiento-choricero-clasicasa",
-        "quantity": "1 cda",
-        "note": "carne"
-      },
-      {
-        "ingredient_id": "guindilla-seca",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "caldo-pescado",
-        "quantity": "1 l"
-      },
-      {
-        "ingredient_id": "vino-blanco",
-        "quantity": "200 ml"
-      },
-      {
-        "ingredient_id": "pimenton",
-        "quantity": "15 g"
-      },
-      {
-        "ingredient_id": "tomate-frito",
-        "quantity": "30 g"
-      },
-      {
-        "ingredient_id": "laurel",
-        "quantity": "1 hoja"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "3 cda"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto"
-      }
-    ]
-  },
-  {
-    "id": "pulpo-a-la-gallega",
-    "title_es": "Pulpo a la gallega",
-    "summary": "Pulpo cocido sobre cachelos con pimentón, sal gruesa y aceite: el pulpo á feira de toda la vida.",
-    "minutes": 45,
-    "difficulty": "sencilla",
-    "meal": "comida",
-    "tags": [
-      "sano",
-      "alto-proteina"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pulpo_a_la_gallega_con_cachelos.jpg/960px-Pulpo_a_la_gallega_con_cachelos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "image_credit": "Juan Emilio Prades Bel · CC BY 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/receta-de-pulpo-a-la-gallega-o-pulpo-a-feira",
-    "steps": [
-      "Si el pulpo es fresco, congélalo antes; descongélalo la víspera en la nevera dentro de un recipiente grande.",
-      "Calienta agua sin sal en una olla alta y, justo antes de hervir, asusta el pulpo metiéndolo y sacándolo tres veces.",
-      "Cuécelo unos 30-40 minutos (según tamaño) hasta que esté tierno y déjalo reposar en el agua unos minutos.",
-      "Cuece las patatas con piel en el agua del pulpo, pélalas y córtalas en rodajas (cachelos).",
-      "Corta el pulpo con tijera sobre las patatas y aliña con sal gruesa, pimentón y aceite de oliva."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "pulpo",
-        "quantity": "2 kg"
-      },
-      {
-        "ingredient_id": "patata",
-        "quantity": "1 kg"
-      },
-      {
-        "ingredient_id": "pimenton",
-        "quantity": "al gusto",
-        "note": "de la Vera, dulce o picante"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "al gusto",
-        "note": "gruesa"
-      }
-    ]
-  }
+ {
+  "id": "lentejas-con-verduras",
+  "title_es": "Lentejas con verduras",
+  "summary": "Las lentejas de toda la vida, solo con verdura: plato de cuchara barato, saciante y perfecto para la semana.",
+  "minutes": 75,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "para-dejar-hecho",
+   "veggie"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Preparaci%C3%B3n_de_guiso_de_lentejas_con_verduras_y_caldo_de_carne_en_cocina_dom%C3%A9stica_argentina.jpg/960px-Preparaci%C3%B3n_de_guiso_de_lentejas_con_verduras_y_caldo_de_carne_en_cocina_dom%C3%A9stica_argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Horacio Cambeiro · CC BY-SA 3.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/como-hacer-lentejas-guisadas-receta",
+  "steps": [
+   "Pica en trocitos pequeños el ajo, la cebolla, la zanahoria, el pimiento y el puerro.",
+   "Sofríe la verdura a fuego bajo en una olla con un poco de aceite unos 5 minutos, sala un poco y añade el tomate frito; 3 minutos más.",
+   "Echa las lentejas, el laurel y la patata cascada en trozos; remueve un par de minutos.",
+   "Cubre con agua fría abundante y cuece tapado 40-50 minutos, hasta que estén tiernas. Añade agua si se quedan secas.",
+   "Templa un chorrito de aceite en una sartén, retira del fuego, añade el pimentón y échalo a la olla. Cuece 5 minutos más y sirve."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "lenteja",
+    "quantity": "250 g"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "250 g"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "100 g"
+   },
+   {
+    "ingredient_id": "pimiento-verde",
+    "quantity": "100 g"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "80 g"
+   },
+   {
+    "ingredient_id": "puerro",
+    "quantity": "70 g"
+   },
+   {
+    "ingredient_id": "tomate-frito",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente"
+   },
+   {
+    "ingredient_id": "laurel",
+    "quantity": "1 hoja"
+   },
+   {
+    "ingredient_id": "pimenton",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "garbanzos-con-espinacas",
+  "title_es": "Garbanzos con espinacas",
+  "summary": "El clásico sevillano: garbanzos y espinacas con un majado de pan frito, ajo y comino que lo hace adictivo.",
+  "minutes": 40,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "para-dejar-hecho",
+   "veggie"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/GarbanzosConEspinacas.jpg/960px-GarbanzosConEspinacas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Tubamirum at French Wikipedia · Dominio público · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-vegetarianas/garbanzos-con-espinacas-receta-tradicional",
+  "steps": [
+   "Cuece las espinacas congeladas en una cazuela con un dedo de agua hasta que se descongelen (unos 15 minutos). Escúrrelas y pícalas.",
+   "Fríe los ajos pelados en el aceite hasta que se doren y pásalos al vaso de la batidora. En ese mismo aceite dora la rebanada de pan.",
+   "Tritura el pan y los ajos con el comino, el cilantro molido, el pimentón, la pimienta, el tomate frito, el vinagre, el agua, la mitad del aceite y una pizca de sal.",
+   "Calienta el resto del aceite en una cazuela grande, echa las espinacas y luego los garbanzos escurridos.",
+   "Añade el majado, mezcla y deja que todo cueza unos minutos a fuego suave para que se integre. Ajusta de sal."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "garbanzo",
+    "quantity": "500 g",
+    "note": "cocidos"
+   },
+   {
+    "ingredient_id": "espinaca",
+    "quantity": "400 g",
+    "note": "congelada"
+   },
+   {
+    "ingredient_id": "pan",
+    "quantity": "1 rebanada",
+    "note": "de hogaza"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "tomate-frito",
+    "quantity": "60 g"
+   },
+   {
+    "ingredient_id": "vinagre-manzana",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "comino",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "cilantro-molido",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "pimenton",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "1 pizca",
+    "note": "mejor blanca"
+   },
+   {
+    "ingredient_id": "agua",
+    "quantity": "100 ml"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "100 ml"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "alubias-blancas-con-verduras",
+  "title_es": "Alubias blancas con verduras",
+  "summary": "Alubias guisadas solo con verduras: cremosas, ligeras y con todo el sabor de un buen guiso.",
+  "minutes": 90,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "para-dejar-hecho",
+   "veggie"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Guiso_de_alubias_blancas.jpg/960px-Guiso_de_alubias_blancas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Juan Emilio Prades Bel · CC BY 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/receta-alubias-blancas-verduras-clasico-para-comer-legumbres-sanas",
+  "steps": [
+   "Deja las alubias en remojo la noche anterior.",
+   "Parte por la mitad la zanahoria, la cebolla, el puerro y los pimientos. Pica una mitad de cada en daditos y deja la otra entera.",
+   "Pon las alubias en la olla con las mitades enteras de verdura, los ajos y el tomate, cubre con agua fría y cuece a fuego suave hasta que estén tiernas, cortando el hervor con agua fría un par de veces. Hiérvelas fuerte los primeros 10 minutos (las alubias secas lo necesitan para ser seguras) y luego baja el fuego.",
+   "Mientras, pocha en una sartén con 3 cucharadas de aceite la verdura picada.",
+   "Saca las verduras enteras, tritúralas con un poco de caldo y devuélvelas a la olla junto al sofrito. Cuece 10 minutos más y sala."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "alubia-blanca",
+    "quantity": "400 g",
+    "note": "secas"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "puerro",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pimiento-italiano",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pimiento-rojo",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "tomate",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "3 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "potaje-de-vigilia",
+  "title_es": "Potaje de vigilia",
+  "summary": "Garbanzos con bacalao, espinacas y huevo duro: el potaje de Semana Santa, contundente y lleno de proteína.",
+  "minutes": 160,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "para-dejar-hecho",
+   "alto-proteina"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Potaje_de_vigilia.jpg/960px-Potaje_de_vigilia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Toniher · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "El Mundo",
+  "source_url": "https://recetasdecocina.elmundo.es/2020/03/potaje-vigilia-garbanzos-receta-facil.html",
+  "steps": [
+   "Desala el bacalao 48 horas antes cambiando el agua cada pocas horas, y pon los garbanzos en remojo en agua fría la noche anterior.",
+   "Cuece los garbanzos con las zanahorias, el puerro, los ajos y el laurel (15-20 minutos en olla exprés o unas 2 horas en olla normal). Retira luego esas verduras.",
+   "Pocha la cebolla muy picada en una sartén con aceite, añade el pimentón a fuego bajo, remueve sin que se queme y échalo a los garbanzos.",
+   "Agrega las espinacas poco a poco y cuece 10 minutos.",
+   "Añade el bacalao en trozos y cuece unos minutos más. Sirve con el huevo duro picado por encima o aparte."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "garbanzo",
+    "quantity": "500 g",
+    "note": "secos"
+   },
+   {
+    "ingredient_id": "bacalao-salado",
+    "quantity": "400 g"
+   },
+   {
+    "ingredient_id": "espinaca",
+    "quantity": "400 g"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "3",
+    "note": "cocidos"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "puerro",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "4 dientes"
+   },
+   {
+    "ingredient_id": "pimenton",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "laurel",
+    "quantity": "1 hoja"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "pisto-manchego",
+  "title_es": "Pisto manchego",
+  "summary": "Verduras de huerta pochadas despacio hasta quedar melosas: sirve solo, con huevo o como guarnición.",
+  "minutes": 125,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "para-dejar-hecho",
+   "veggie"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Pisto_manchego.jpg/960px-Pisto_manchego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "El Mono Español · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/pisto-manchego-receta",
+  "steps": [
+   "Escalda los tomates 15-20 segundos en agua hirviendo, pásalos a agua helada, pélalos y tritúralos.",
+   "Pica fino el ajo y la cebolla, y corta el resto de verduras en dados pequeños del mismo tamaño, por separado.",
+   "Pocha el ajo y la cebolla en aceite generoso a fuego suave unos 15 minutos.",
+   "Añade los pimientos y pocha otros 15 minutos.",
+   "Incorpora el calabacín y el tomate, salpimienta, tapa y deja hacerse a fuego muy bajo al menos una hora, removiendo de vez en cuando, hasta que quede meloso."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "calabacin",
+    "quantity": "300 g"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "250 g"
+   },
+   {
+    "ingredient_id": "pimiento-verde",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "pimiento-rojo",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "tomate",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "4 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "gazpacho-andaluz",
+  "title_es": "Gazpacho andaluz",
+  "summary": "El de siempre: tomate maduro, pepino, pimiento verde y buen aceite, bien frío.",
+  "minutes": 15,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida",
+   "para-dejar-hecho"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Gazpacho_andaluz.jpg/960px-Gazpacho_andaluz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Juan Emilio Prades Bel · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-sopas-y-cremas/receta-de-gazpacho-andaluz-tradicional",
+  "steps": [
+   "Lava y trocea los tomates, el pimiento verde y el pepino pelado; pela los ajos.",
+   "Pon todo en el vaso de la batidora con el pan, el agua, el vinagre y la sal, y tritura bien.",
+   "Con la batidora en marcha, añade el aceite poco a poco para que emulsione.",
+   "Pásalo por un colador fino si lo quieres muy suave y prueba de sal y vinagre.",
+   "Enfríalo en la nevera al menos un par de horas y sírvelo bien frío."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "tomate",
+    "quantity": "1 kg",
+    "note": "tipo pera, maduro"
+   },
+   {
+    "ingredient_id": "pimiento-italiano",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pepino",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "pan",
+    "quantity": "50 g",
+    "note": "del día anterior"
+   },
+   {
+    "ingredient_id": "agua",
+    "quantity": "250 ml"
+   },
+   {
+    "ingredient_id": "vinagre-jerez",
+    "quantity": "30 ml"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "50 ml"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "5 g"
+   }
+  ]
+ },
+ {
+  "id": "salmorejo-cordobes",
+  "title_es": "Salmorejo cordobés",
+  "summary": "Crema fría de tomate, pan y aceite, espesa y sedosa. Un clásico del verano que se hace en un momento.",
+  "minutes": 45,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Salmorejo.jpg/960px-Salmorejo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Juan Emilio Prades Bel · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-sopas-y-cremas/receta-de-salmorejo-cordobes-tradicional",
+  "steps": [
+   "Lava los tomates, quítales el pedúnculo, tritúralos y pasa el puré por un colador fino.",
+   "Pon el pan troceado en un bol, cúbrelo con el tomate y déjalo empapar unos 10 minutos.",
+   "Añade el ajo y tritura hasta tener una crema espesa.",
+   "Agrega el aceite en hilo mientras sigues triturando para que emulsione, y sala al gusto.",
+   "Enfría en la nevera y sirve bien frío."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "tomate",
+    "quantity": "1 kg"
+   },
+   {
+    "ingredient_id": "pan",
+    "quantity": "200 g",
+    "note": "de hogaza"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "150 ml"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "ensalada-campera",
+  "title_es": "Ensalada campera",
+  "summary": "Patata, huevo, atún y hortalizas frescas: la ensalada completa del verano, que vale como plato único.",
+  "minutes": 40,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Ensalada_campera%2C_gastronom%C3%ADa_de_Espa%C3%B1a.jpg/960px-Ensalada_campera%2C_gastronom%C3%ADa_de_Espa%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Juan Emilio Prades Bel · CC BY 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-ensaladas/ensalada-campera-receta-facil-imprescindible-para-verano",
+  "steps": [
+   "Cuece las patatas lavadas en agua con sal y, en la misma olla, los huevos durante 10-11 minutos. Enfría los huevos y deja templar las patatas.",
+   "Pica la cebolleta, los pimientos y los tomates en trozos de bocado.",
+   "Pela las patatas y los huevos y córtalos en trozos.",
+   "Mezcla en una fuente las patatas, las hortalizas, el atún escurrido y las aceitunas.",
+   "Bate el aceite con el vinagre, el limón, sal y pimienta, aliña y añade el huevo y el perejil. Mejor no servirla demasiado fría."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "patata",
+    "quantity": "400 g"
+   },
+   {
+    "ingredient_id": "tomate",
+    "quantity": "3",
+    "note": "tipo pera"
+   },
+   {
+    "ingredient_id": "pimiento-italiano",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pimiento-rojo",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "cebolleta",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "atun-lata",
+    "quantity": "1 lata"
+   },
+   {
+    "ingredient_id": "aceituna-verde",
+    "quantity": "10"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "60 ml"
+   },
+   {
+    "ingredient_id": "vinagre-jerez",
+    "quantity": "15 ml"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1 cdta",
+    "note": "zumo"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "al gusto",
+    "optional": true
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "ensalada-de-garbanzos",
+  "title_es": "Ensalada de garbanzos",
+  "summary": "Garbanzos de bote, atún, pimientos y una vinagreta con huevo: fresca, rápida y para llevar en táper.",
+  "minutes": 30,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Ensalada_de_Garbanzo_-_Barcelona.JPG/960px-Ensalada_de_Garbanzo_-_Barcelona.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Tamorlan · CC BY 3.0 · Wikimedia Commons",
+  "source_name": "Pequerecetas",
+  "source_url": "https://www.pequerecetas.com/receta/ensalada-de-garbanzos/",
+  "steps": [
+   "Escurre y enjuaga los garbanzos y ponlos en un bol.",
+   "Pica en trocitos los pimientos y la cebolla, parte los tomates cherry en cuartos y añádelo todo.",
+   "Agrega el atún escurrido y, si te gustan, las aceitunas en rodajas.",
+   "Cuece el huevo 11 minutos, pélalo y pícalo. Agita en un bote el vinagre con sal y pimienta, añade el aceite y el huevo.",
+   "Aliña justo antes de servir, o deja reposar en la nevera para que coja sabor."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "garbanzo",
+    "quantity": "400 g",
+    "note": "cocidos"
+   },
+   {
+    "ingredient_id": "tomate-cherry",
+    "quantity": "250 g"
+   },
+   {
+    "ingredient_id": "pimiento-rojo",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pimiento-verde",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1/2"
+   },
+   {
+    "ingredient_id": "atun-lata",
+    "quantity": "2 latas (160 g)"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "aceituna-verde",
+    "quantity": "al gusto",
+    "optional": true
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "150 ml"
+   },
+   {
+    "ingredient_id": "vinagre",
+    "quantity": "50 ml"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "crema-de-calabacin",
+  "title_es": "Crema de calabacín",
+  "summary": "Crema suave y ligera de calabacín y patata, ideal para una cena rápida y reconfortante.",
+  "minutes": 50,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Crema_de_calabac%C3%ADn_-_Krista.jpg/960px-Crema_de_calabac%C3%ADn_-_Krista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Krista · CC BY 2.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/crema-calabacin-receta-ideal-para-cena-saludable",
+  "steps": [
+   "Corta la cebolla en juliana y póchala a fuego lento en una cazuela con un poco de aceite (con el ajo, si lo usas).",
+   "Añade la patata pelada y el calabacín en trozos y rehoga unos minutos.",
+   "Cubre con el caldo, salpimienta y cuece unos 20-25 minutos, hasta que la patata esté tierna.",
+   "Tritura hasta que quede fina y, si quieres, añade un chorrito de nata al final."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "calabacin",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "caldo-verduras",
+    "quantity": "500 ml"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente",
+    "optional": true
+   },
+   {
+    "ingredient_id": "nata",
+    "quantity": "30 ml",
+    "optional": true
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "crema-de-calabaza",
+  "title_es": "Crema de calabaza",
+  "summary": "La crema de calabaza de Arguiñano: solo verduras, agua y aceite, dulce y muy fácil.",
+  "minutes": 40,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Cremas_de_calabaza.jpg/960px-Cremas_de_calabaza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Boca Dorada · CC BY-SA 2.0 · Wikimedia Commons",
+  "source_name": "Hogarmanía",
+  "source_url": "https://www.hogarmania.com/cocina/recetas/sopas-cremas/crema-calabaza-3140.html",
+  "steps": [
+   "Calienta en una cazuela unos 5 vasos de agua con el aceite.",
+   "Pela y trocea la calabaza, la zanahoria y la patata; limpia y corta el puerro en rodajas.",
+   "Echa las verduras al agua, sala, tapa y cuece unos 25 minutos a fuego medio, hasta que estén blandas.",
+   "Tritura hasta dejarla fina. Si la quieres más espesa, pon menos agua."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "calabaza",
+    "quantity": "400 g"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "puerro",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "agua",
+    "quantity": "1 l"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "porrusalda",
+  "title_es": "Porrusalda con bacalao",
+  "summary": "Sopa vasca de puerro, patata y zanahoria con unos tacos de bacalao: humilde, ligera y muy sabrosa.",
+  "minutes": 50,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "para-dejar-hecho"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Cuisine_of_the_Basque_Country-Porrusalda_002.jpg/960px-Cuisine_of_the_Basque_Country-Porrusalda_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Valdavia · CC BY-SA 3.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-sopas-y-cremas/porrusalda-vasca",
+  "steps": [
+   "Lava bien los puerros (parte blanca y verde clara) y córtalos en trozos de 1-2 cm. Pela las patatas y las zanahorias y corta estas en rodajas.",
+   "Pocha la cebolla picada fina con aceite y una pizca de sal hasta que esté tierna; añade el puerro y rehoga un par de minutos.",
+   "Incorpora la zanahoria y la patata cascada, sazona y cubre con el caldo.",
+   "Cuece a fuego suave unos 25 minutos, hasta que la patata esté hecha.",
+   "Añade el bacalao en trozos de bocado, cuece unos minutos más y termina con perejil picado."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "puerro",
+    "quantity": "300 g"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "300 g"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "bacalao",
+    "quantity": "250 g",
+    "note": "o bacalao desalado"
+   },
+   {
+    "ingredient_id": "caldo-verduras",
+    "quantity": "1 l"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "menestra-de-verduras",
+  "title_es": "Menestra de verduras",
+  "summary": "Verduras de temporada al vapor con algunas rebozadas y una salsa ligera: la menestra de toda la vida.",
+  "minutes": 90,
+  "difficulty": "elaborada",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Menestra_ascension.jpg/960px-Menestra_ascension.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Jrfdiaz · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/menestra-verduras-tradicional-receta-toda-vida-que-vegana",
+  "steps": [
+   "Cuece las alcachofas partidas por la mitad en agua con sal unos 25 minutos; escúrrelas y quita las hojas duras.",
+   "Prepara el resto: coliflor en ramilletes, judías en trozos, zanahoria en rodajas, y separa las hojas de las pencas de acelga cortando estas en trozos.",
+   "Cuece al vapor las verduras 15-20 minutos, sacando cada una cuando esté casi hecha.",
+   "Pasa por harina y huevo algunas piezas (alcachofas, pencas, coliflor) y fríelas en aceite.",
+   "Pocha la cebolla, añade la maicena disuelta en el agua y saltea ahí las espinacas y el resto de verduras. Coloca encima las rebozadas y sirve."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "alcachofa",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "coliflor",
+    "quantity": "1/2"
+   },
+   {
+    "ingredient_id": "judia-verde",
+    "quantity": "200 g",
+    "note": "planas"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "acelga",
+    "quantity": "2 pencas con hojas"
+   },
+   {
+    "ingredient_id": "espinaca",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "harina-trigo",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "maicena",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "agua",
+    "quantity": "100 ml"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "para freír"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "espinacas-a-la-catalana",
+  "title_es": "Espinacas a la catalana",
+  "summary": "Espinacas salteadas con piñones y pasas: cena ligera, rápida y con un punto dulce.",
+  "minutes": 20,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Espinacs_amb_panses_i_pinyons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_credit": "Slastic · Dominio público · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/espinacas-catalana-receta-sencilla-para-cena-saludable",
+  "steps": [
+   "Saltea las espinacas en una sartén grande con una cucharada de aceite hasta que suelten toda el agua (unos 15 minutos). Reserva.",
+   "En la misma sartén tuesta los piñones y, cuando cojan color, añade el ajo picado y las pasas.",
+   "Vuelve a echar las espinacas, mezcla, sala y sirve."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "espinaca",
+    "quantity": "500 g",
+    "note": "fresca"
+   },
+   {
+    "ingredient_id": "pinon",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "uva-pasa",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "berenjenas-rellenas-de-carne",
+  "title_es": "Berenjenas rellenas de carne",
+  "summary": "Berenjenas asadas rellenas de carne picada con tomate y gratinadas con bechamel y queso.",
+  "minutes": 45,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "para-dejar-hecho"
+  ],
+  "servings": 3,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Berenjena_rellena.jpg/960px-Berenjena_rellena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Juan Emilio Prades Bel · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/berenjenas-rellenas-carne-gratinadas-horno-nuestra-mejor-receta",
+  "steps": [
+   "Parte las berenjenas a lo largo, haz cortes en rejilla en la pulpa, añade sal y un hilo de aceite y ásalas 30 minutos a 180 ºC (o 15 minutos en el microondas).",
+   "Saca la pulpa con una cuchara sin romper la piel y pícala.",
+   "Sofríe la cebolla y el pimiento muy picados, añade la carne y, cuando cambie de color, la pulpa de berenjena y el tomate frito. Salpimienta.",
+   "Rellena las berenjenas, cubre cada una con un par de cucharadas de bechamel y queso rallado.",
+   "Gratina en el horno hasta que se doren por arriba."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "berenjena",
+    "quantity": "3"
+   },
+   {
+    "ingredient_id": "carne-picada-ternera",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pimiento-italiano",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "tomate-frito",
+    "quantity": "4 cda"
+   },
+   {
+    "ingredient_id": "leche",
+    "quantity": "250 ml",
+    "note": "para la bechamel"
+   },
+   {
+    "ingredient_id": "harina-trigo",
+    "quantity": "20 g",
+    "note": "para la bechamel"
+   },
+   {
+    "ingredient_id": "mantequilla",
+    "quantity": "20 g",
+    "note": "para la bechamel"
+   },
+   {
+    "ingredient_id": "queso-rallado",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "pimientos-del-piquillo-rellenos-de-carne",
+  "title_es": "Pimientos del piquillo rellenos de carne",
+  "summary": "Piquillos rellenos de carne picada y guisados en una salsa de tomate y jerez, al estilo de Arguiñano.",
+  "minutes": 32,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "para-dejar-hecho"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Pimientos_del_piquillo_rellenos_en_cazuela.jpg/960px-Pimientos_del_piquillo_rellenos_en_cazuela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Juan Mejuto · CC BY-SA 2.0 · Wikimedia Commons",
+  "source_name": "Hogarmanía",
+  "source_url": "https://www.hogarmania.com/cocina/recetas/ensaladas-verduras/pimientos-rellenos-carne-10916.html",
+  "steps": [
+   "Para la salsa, rehoga una cebolla y un ajo picados en aceite. Cuando empiecen a dorarse, añade la harina, el tomate frito, el caldo y el jerez, y deja reducir unos 10 minutos.",
+   "Para el relleno, pocha la otra cebolla y el otro ajo con sal, añade la carne salpimentada y cocina un par de minutos.",
+   "Agrega la nata al relleno y deja reducir 3-4 minutos.",
+   "Rellena los pimientos, colócalos en una cazuela ancha, cubre con la salsa y cuece a fuego lento 10-15 minutos."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "pimiento-piquillo",
+    "quantity": "16"
+   },
+   {
+    "ingredient_id": "carne-picada-ternera",
+    "quantity": "150 g"
+   },
+   {
+    "ingredient_id": "carne-picada-cerdo",
+    "quantity": "150 g"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "tomate-frito",
+    "quantity": "1 vaso"
+   },
+   {
+    "ingredient_id": "caldo-carne",
+    "quantity": "1 vaso"
+   },
+   {
+    "ingredient_id": "vino-jerez",
+    "quantity": "1 vaso"
+   },
+   {
+    "ingredient_id": "nata",
+    "quantity": "1/2 vaso"
+   },
+   {
+    "ingredient_id": "harina-trigo",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "tortilla-de-patatas",
+  "title_es": "Tortilla de patatas",
+  "summary": "La tortilla de siempre, jugosa por dentro: con o sin cebolla, tú decides.",
+  "minutes": 40,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "veggie"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Tortilla_de_patatas_con_cebolla.jpg/960px-Tortilla_de_patatas_con_cebolla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Mentxuwiki · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Pequerecetas",
+  "source_url": "https://www.pequerecetas.com/receta/tortilla-de-patatas/",
+  "steps": [
+   "Pela las patatas y córtalas en láminas finas, igual que la cebolla si la usas.",
+   "Pocha patata y cebolla cubiertas de aceite a fuego medio-suave hasta que estén tiernas y empiecen a dorarse. Escúrrelas bien.",
+   "Bate los huevos con sal, mézclalos con las patatas y deja reposar un par de minutos.",
+   "Calienta un par de cucharadas de aceite en una sartén, vierte la mezcla y dale forma por los bordes mientras cuaja por abajo.",
+   "Dale la vuelta con un plato y deja 1-3 minutos más según la quieras de jugosa."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "patata",
+    "quantity": "500 g"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "5"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1",
+    "optional": true
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "para pochar"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "tortilla-de-calabacin",
+  "title_es": "Tortilla de calabacín",
+  "summary": "Tortilla jugosa de calabacín y cebolla pochados: más ligera que la de patata y lista en un rato.",
+  "minutes": 20,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tortilla_de_calabac%C3%ADn.jpg/960px-Tortilla_de_calabac%C3%ADn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Juan Emilio Prades Bel · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Consumer (Eroski)",
+  "source_url": "https://www.consumer.es/alimentacion/tortilla-de-calabacin.html",
+  "steps": [
+   "Lava el calabacín (si la piel es fina no hace falta pelarlo) y córtalo en rodajas finas. Pica la cebolla en daditos.",
+   "Pocha la cebolla en el aceite y, cuando esté hecha, añade el calabacín y cocínalo hasta que esté tierno. Escurre el exceso de aceite.",
+   "Bate los huevos con la sal y mézclalos con la verdura.",
+   "Cuaja la tortilla en una sartén con unas gotas de aceite, dale la vuelta y termina por el otro lado."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "calabacin",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "6"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "100 ml",
+    "note": "para pochar, luego se escurre"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "4 g"
+   }
+  ]
+ },
+ {
+  "id": "revuelto-de-setas",
+  "title_es": "Revuelto de setas",
+  "summary": "Huevos cremosos con setas salteadas y ajo, al estilo vasco: cena rápida y llena de sabor.",
+  "minutes": 30,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Revuelto_de_huevo_con_setas-02.JPG/960px-Revuelto_de_huevo_con_setas-02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Tamorlan · CC BY-SA 3.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-huevos-y-tortillas/revuelto-setas-receta-inspiracion-vasca-facil-como-sabrosa",
+  "steps": [
+   "Casca los huevos en un bol sin batirlos demasiado, añade las yemas y una pizca de sal.",
+   "Dora el ajo muy picado en dos cucharadas de aceite, sube el fuego y saltea las setas.",
+   "Sala las setas y échalas sobre los huevos.",
+   "Cuaja el revuelto a fuego bajo removiendo sin parar hasta que quede cremoso, con pimienta y perejil picado."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "huevo",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "yema-huevo",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "seta",
+    "quantity": "150 g"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto",
+    "note": "mejor blanca"
+   }
+  ]
+ },
+ {
+  "id": "huevos-a-la-flamenca",
+  "title_es": "Huevos a la flamenca",
+  "summary": "Huevos sobre un sofrito con guisantes, patata crujiente y chorizo: el clásico andaluz para mojar pan.",
+  "minutes": 40,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Huevos_flamenquina_o_huevo_al_plato.jpg/960px-Huevos_flamenquina_o_huevo_al_plato.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Gini10 · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-huevos-y-tortillas/huevos-a-flamenca-receta-clasico-versatil-delicioso-cocina-espanola",
+  "steps": [
+   "Corta la patata en dados de 1 cm, fríela a fuego suave y dórala al final a fuego fuerte. Escurre y reserva caliente.",
+   "Pocha la cebolla, el ajo y el pimiento picados unos 10 minutos, añade el tomate rallado y cocina 5 minutos más.",
+   "Incorpora los guisantes, retira del fuego y tapa para que se hagan con el calor.",
+   "Dora el chorizo en rodajas en una sartén sin aceite.",
+   "Fríe dos huevos por persona y monta el plato: sofrito, patatas, chorizo y los huevos encima."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "huevo",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "tomate",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pimiento-verde",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "guisante",
+    "quantity": "80 g"
+   },
+   {
+    "ingredient_id": "chorizo",
+    "quantity": "60 g"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "para freír"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "pollo-al-ajillo",
+  "title_es": "Pollo al ajillo",
+  "summary": "Pollo troceado dorado con ajo, limón y jerez hasta quedar tierno y con una salsa corta riquísima.",
+  "minutes": 40,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Pollo_al_ajillo.jpg/960px-Pollo_al_ajillo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Juan Emilio Prades Bel · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/receta-tradicional-de-pollo-al-ajillo",
+  "steps": [
+   "Pide el pollo troceado para ajillo. Fríe unos ajos con piel en el aceite para aromatizarlo y retíralos cuando se tuesten.",
+   "Sazona el pollo, pásalo ligeramente por harina y dóralo a fuego fuerte en ese aceite.",
+   "Quita parte del aceite y añade el zumo de limón, removiendo para que lo impregne.",
+   "Añade el caldo, dos ajos crudos laminados y el laurel, y cuece a borbotones hasta que el caldo casi se evapore.",
+   "Agrega el jerez y deja reducir unos minutos más, hasta que quede una salsa corta."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "pollo",
+    "quantity": "1 (unos 1,5 kg)",
+    "note": "troceado"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "5 dientes"
+   },
+   {
+    "ingredient_id": "caldo-pollo",
+    "quantity": "500 ml"
+   },
+   {
+    "ingredient_id": "vino-jerez",
+    "quantity": "150 ml"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "10 ml",
+    "note": "zumo"
+   },
+   {
+    "ingredient_id": "harina-trigo",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "laurel",
+    "quantity": "1 hoja"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "4 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "pollo-al-horno-con-limon",
+  "title_es": "Pollo al horno con limón",
+  "summary": "Cuartos de pollo asados en una marinada de limón, mostaza y hierbas: jugosos y sin complicaciones.",
+  "minutes": 60,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Lemon_%26_Garlic_Roasted_Chicken_%288733072162%29.jpg/960px-Lemon_%26_Garlic_Roasted_Chicken_%288733072162%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Cajsa Lilliehook from Portland · CC BY-SA 2.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/pollo-al-horno-con-limon",
+  "steps": [
+   "Precalienta el horno a 180 ºC. Limpia y seca los cuartos de pollo y ponlos en una fuente de horno.",
+   "Exprime 2-3 limones (unos 60 ml) y bate el zumo con la mostaza, la salsa Worcestershire, el aceite, el vino, la miel, las hierbas, sal y pimienta.",
+   "Corta la cebolla en cuartos, pica el ajo y el resto de limones en rodajas; repártelo alrededor del pollo con el tomillo.",
+   "Riega con la marinada (si tienes tiempo, déjalo marinar unas horas en la nevera).",
+   "Asa alrededor de 45 minutos, regando con el jugo de vez en cuando, hasta que la piel esté dorada."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "muslo-pollo",
+    "quantity": "2 cuartos traseros"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente"
+   },
+   {
+    "ingredient_id": "mostaza",
+    "quantity": "1 cdta",
+    "note": "de Dijon"
+   },
+   {
+    "ingredient_id": "salsa-worcestershire",
+    "quantity": "unas gotas"
+   },
+   {
+    "ingredient_id": "vino-blanco",
+    "quantity": "45 ml"
+   },
+   {
+    "ingredient_id": "miel",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "hierbas-provenzales",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "tomillo",
+    "quantity": "2 ramitas"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "30 ml"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "pollo-en-pepitoria",
+  "title_es": "Pollo en pepitoria",
+  "summary": "Guiso tradicional de pollo con salsa blanca de almendra, azafrán y jerez. De los de domingo.",
+  "minutes": 50,
+  "difficulty": "elaborada",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina",
+   "para-dejar-hecho"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Pollo_en_pepitoria-2010.JPG/960px-Pollo_en_pepitoria-2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Tamorlan · CC BY-SA 3.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/como-hacer-pollo-en-pepitoria-casero-y-tradicional-receta",
+  "steps": [
+   "Pocha la cebolla en juliana a fuego lento, sin que coja color, hasta que esté transparente.",
+   "Salpimienta el pollo troceado, pásalo por harina y fríelo ligeramente sin llegar a dorarlo.",
+   "Añade a la cebolla el ajo laminado y la almendra molida, remueve y riega con el jerez; deja reducir.",
+   "Mete el pollo, cubre casi con el caldo, añade el azafrán y cuece a fuego suave hasta que esté tierno.",
+   "Espesa la salsa con la yema del huevo cocido machacada y sirve con la almendra laminada tostada por encima."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "pollo",
+    "quantity": "1",
+    "note": "troceado"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente"
+   },
+   {
+    "ingredient_id": "almendra-molida",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "almendra",
+    "quantity": "50 g",
+    "note": "laminada"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "1",
+    "note": "cocido"
+   },
+   {
+    "ingredient_id": "caldo-pollo",
+    "quantity": "500 ml"
+   },
+   {
+    "ingredient_id": "vino-jerez",
+    "quantity": "1 chorro"
+   },
+   {
+    "ingredient_id": "harina-trigo",
+    "quantity": "40 g"
+   },
+   {
+    "ingredient_id": "azafran",
+    "quantity": "unas hebras"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "3 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "albondigas-en-salsa",
+  "title_es": "Albóndigas en salsa",
+  "summary": "Las albóndigas de Arguiñano: tiernas, en una salsa de cebolla, zanahoria y vino que pide pan.",
+  "minutes": 35,
+  "difficulty": "elaborada",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina",
+   "para-dejar-hecho"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Alb%C3%B3ndigas_en_salsa_con_patatas_fritas._Espa%C3%B1a.jpg/960px-Alb%C3%B3ndigas_en_salsa_con_patatas_fritas._Espa%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Avicentegil · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/albondigas-salsa-receta-maestra-karlos-arguinano",
+  "steps": [
+   "Mezcla la carne con un ajo picado, el huevo, la miga de pan remojada en leche, perejil picado y sal hasta tener una masa homogénea.",
+   "Forma las albóndigas, pásalas por harina y dóralas en aceite. Reserva.",
+   "Pocha a fuego lento dos ajos, la zanahoria y las cebollas picados. Añade una cucharada de harina y el vino y deja reducir.",
+   "Agrega el caldo, cuece 15-20 minutos y tritura la salsa.",
+   "Mete las albóndigas en la salsa, cuece 10 minutos, apaga y deja reposar tapado unos minutos."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "carne-picada-ternera",
+    "quantity": "500 g"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pan",
+    "quantity": "50 g",
+    "note": "miga"
+   },
+   {
+    "ingredient_id": "leche",
+    "quantity": "100 ml"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "3 dientes"
+   },
+   {
+    "ingredient_id": "vino-blanco",
+    "quantity": "200 ml"
+   },
+   {
+    "ingredient_id": "caldo-pollo",
+    "quantity": "500 ml"
+   },
+   {
+    "ingredient_id": "harina-trigo",
+    "quantity": "para rebozar"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "para freír"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "solomillo-de-cerdo-al-horno-con-patatas",
+  "title_es": "Solomillo de cerdo al horno con patatas",
+  "summary": "Solomillo de cerdo asado sobre una cama de patatas con vino y tomillo: fácil y muy resultón.",
+  "minutes": 70,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Seared_and_roasted_Pork_Tenderloin_in_Cast_Iron_Skillet.jpg/960px-Seared_and_roasted_Pork_Tenderloin_in_Cast_Iron_Skillet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Taylorderek · CC BY 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/receta-solomillo-cerdo-al-horno-patatas-asado-facil-resulton",
+  "steps": [
+   "Pela las patatas y córtalas en rodajas de medio centímetro.",
+   "Unta la fuente con aceite y haz una cama con las patatas; añade un vasito de vino, otro de agua, el tomillo, sal y pimienta.",
+   "Tapa con papel de aluminio y hornea 40 minutos a 170 ºC.",
+   "Salpimienta el solomillo, colócalo sobre las patatas, destapa y asa hasta que la carne esté hecha pero jugosa (unos 20 minutos).",
+   "Deja reposar la carne un par de minutos, córtala en medallones y sirve con las patatas."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "lomo-cerdo",
+    "quantity": "1 solomillo (unos 500 g)"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "vino-blanco",
+    "quantity": "1 vasito"
+   },
+   {
+    "ingredient_id": "agua",
+    "quantity": "1 vasito"
+   },
+   {
+    "ingredient_id": "tomillo",
+    "quantity": "1 ramita"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "ternera-en-salsa",
+  "title_es": "Ternera en salsa",
+  "summary": "Guiso de ternera a fuego lento con verduras y vino tinto: tierna, con salsa para mojar y mejor al día siguiente.",
+  "minutes": 72,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina",
+   "para-dejar-hecho"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Guiso_de_ternera_con_salsa.jpg/960px-Guiso_de_ternera_con_salsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Juan Emilio Prades Bel · CC BY 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/ternera-salsa-receta-facil-guiso-toda-vida",
+  "steps": [
+   "Salpimienta la carne troceada y dórala unos minutos en una cazuela con aceite muy caliente. Reserva.",
+   "Pica fino la cebolla, la zanahoria, el pimiento y el apio. Sofríe la cebolla 5 minutos y luego el resto otros 5.",
+   "Echa el vino tinto y deja evaporar el alcohol 3 minutos a fuego vivo.",
+   "Vuelve a meter la carne con el tomate frito, el concentrado, la pastilla de caldo y el laurel, y lleva a ebullición.",
+   "Baja a fuego medio y guisa alrededor de 1 hora, hasta que la carne esté tierna."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "ternera-guisar",
+    "quantity": "500 g",
+    "note": "falda"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "pimiento-italiano",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "apio",
+    "quantity": "1 rama"
+   },
+   {
+    "ingredient_id": "tomate-frito",
+    "quantity": "100 ml"
+   },
+   {
+    "ingredient_id": "tomate-concentrado",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "vino-tinto",
+    "quantity": "1 vaso"
+   },
+   {
+    "ingredient_id": "caldo-carne",
+    "quantity": "1 pastilla"
+   },
+   {
+    "ingredient_id": "laurel",
+    "quantity": "1 hoja"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "merluza-en-salsa-verde",
+  "title_es": "Merluza en salsa verde",
+  "summary": "Rodajas de merluza con almejas en una salsa de ajo, perejil y vino: un clásico vasco ligero y elegante.",
+  "minutes": 30,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Merluza_%28salsa_verde%29.jpg/960px-Merluza_%28salsa_verde%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Tamorlan · CC BY-SA 3.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/como-hacer-merluza-en-salsa-verde-receta",
+  "steps": [
+   "Rehoga el ajo picado en una cazuela baja con aceite sin que se queme, y añade la cebolla rallada; pocha a fuego suave.",
+   "Incorpora la harina, remueve un minuto y riega con el vino; deja que se evapore el alcohol.",
+   "Añade el caldo de pescado y abundante perejil picado, y cuece unos minutos para que espese.",
+   "Coloca las rodajas de merluza saladas y las almejas, y cocina moviendo la cazuela unos 5-6 minutos, hasta que se abran las almejas.",
+   "Decora con los espárragos y sirve enseguida."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "merluza",
+    "quantity": "4 rodajas"
+   },
+   {
+    "ingredient_id": "almeja",
+    "quantity": "12"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "125 g"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "vino-blanco",
+    "quantity": "100 ml"
+   },
+   {
+    "ingredient_id": "caldo-pescado",
+    "quantity": "200 ml"
+   },
+   {
+    "ingredient_id": "harina-trigo",
+    "quantity": "10 g"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "1 manojo"
+   },
+   {
+    "ingredient_id": "esparrago-blanco",
+    "quantity": "4",
+    "optional": true
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "3 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "merluza-al-horno-con-patatas",
+  "title_es": "Merluza al horno con patatas",
+  "summary": "Merluza jugosa sobre patatas, cebolleta y pimiento, con un refrito de ajo por encima. Receta de Arguiñano.",
+  "minutes": 40,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Filetes_de_merluza_argentina_al_horno.jpg/960px-Filetes_de_merluza_argentina_al_horno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Horacio Cambeiro · CC BY-SA 3.0 · Wikimedia Commons",
+  "source_name": "Hogarmanía",
+  "source_url": "https://www.hogarmania.com/cocina/recetas/pescados-mariscos/merluza-horno-16435.html",
+  "steps": [
+   "Corta las patatas en rodajas de medio centímetro y fríelas en aceite con la cebolleta y los pimientos en juliana, con sal, 10-15 minutos.",
+   "Escurre y reparte la mezcla en 4 montones sobre la bandeja del horno.",
+   "Corta la merluza en 4 trozos, sazónalos y pon uno sobre cada montón. Riega con un poco de aceite y el vino.",
+   "Hornea a 220 ºC unos 12-15 minutos, según el grosor.",
+   "Dora el ajo laminado en aceite, añade perejil picado y vierte el refrito sobre el pescado."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "merluza",
+    "quantity": "1 kg",
+    "note": "cola, en 4 trozos"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "3"
+   },
+   {
+    "ingredient_id": "cebolleta",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "pimiento-verde",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "vino-blanco",
+    "quantity": "50 ml",
+    "note": "o txakoli"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "para freír"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "bacalao-a-la-vizcaina",
+  "title_es": "Bacalao a la vizcaína",
+  "summary": "Bacalao con la salsa vasca de pimiento choricero y cebolla: intensa, rojiza y muy poco tomate.",
+  "minutes": 60,
+  "difficulty": "elaborada",
+  "meal": "comida",
+  "tags": [
+   "sano"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Bacalao_Vizcaina_%28Marug%C3%A1n%29.jpg/960px-Bacalao_Vizcaina_%28Marug%C3%A1n%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Tamorlan · CC BY-SA 3.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-tradicionales/bacalao-a-vizcaina-receta-tradicional-euskadi-mucho-pimiento-choricero-poco-tomate",
+  "steps": [
+   "Remoja los pimientos choriceros una hora, escáldalos tres veces (un minuto cada vez, cambiando el agua) y saca su carne.",
+   "Rehoga la cebolla troceada en aceite; cuando esté transparente añade el ajo picado y el pan desmigado y dóralo.",
+   "Incorpora la carne de choricero y el tomate frito, añade un poco de agua y sal, y cuece la salsa unos 20 minutos.",
+   "Seca el bacalao desalado, enharínalo ligeramente y márcalo un minuto por cada lado en una sartén.",
+   "Tritura y cuela la salsa, ponla en una cazuela con el bacalao y cuece unos minutos moviendo la cazuela."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "bacalao-salado",
+    "quantity": "400 g",
+    "note": "desalado"
+   },
+   {
+    "ingredient_id": "pimiento-choricero-clasicasa",
+    "quantity": "5"
+   },
+   {
+    "ingredient_id": "cebolla-morada",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "3 dientes"
+   },
+   {
+    "ingredient_id": "pan",
+    "quantity": "1 rebanada",
+    "note": "de hogaza"
+   },
+   {
+    "ingredient_id": "tomate-frito",
+    "quantity": "30 g"
+   },
+   {
+    "ingredient_id": "harina-trigo",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "30 ml"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "salmon-al-horno-con-verduras",
+  "title_es": "Salmón al horno con verduras",
+  "summary": "Salmón asado sobre una cama de patata, pimiento, cebolleta y tomate. Media hora y a la mesa.",
+  "minutes": 30,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina"
+  ],
+  "servings": 5,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Salmon_al_horno.jpg/960px-Salmon_al_horno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "LordT · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/salmon-al-horno-la-receta-mas-facil-del-mundo",
+  "steps": [
+   "Corta las patatas en rodajas de medio centímetro, el pimiento y la cebolleta en juliana y el tomate en rodajas finas.",
+   "Reparte las verduras en la bandeja del horno, sazona y riega con aceite, un poco de agua y un chorrito de vino.",
+   "Hornea las verduras a 200 ºC hasta que la patata empiece a estar tierna.",
+   "Coloca encima el salmón salpimentado y hornea unos 12-15 minutos más, hasta que esté en su punto."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "salmon",
+    "quantity": "1 kg"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "pimiento-italiano",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "cebolleta",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "tomate",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "vino-blanco",
+    "quantity": "1 chorrito"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "sepia-a-la-plancha",
+  "title_es": "Sepia a la plancha",
+  "summary": "Sepia dorada a la plancha con aceite de ajo y perejil: tierna, rápida y llena de proteína.",
+  "minutes": 16,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina",
+   "rapida"
+  ],
+  "servings": 3,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Sepia_a_la_plancha%2C_sepia_troceada%2C_gastronom%C3%ADa_del_Grao_de_Castell%C3%B3n.jpg/960px-Sepia_a_la_plancha%2C_sepia_troceada%2C_gastronom%C3%ADa_del_Grao_de_Castell%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Juan Emilio Prades Bel · CC BY 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/sepia-a-plancha-alioli-receta-mitica-tapa-espanola",
+  "steps": [
+   "Pide la sepia limpia y sin piel. Separa los tentáculos y las aletas para dejar el cuerpo entero.",
+   "Mezcla aceite con el ajo y el perejil muy picados y reserva.",
+   "Pinta la sepia con un poco de aceite y dórala en una sartén o plancha muy caliente, con un papel de horno y peso encima para que se marque bien.",
+   "Dale la vuelta, termina de dorar, córtala en tiras y sírvela regada con el aceite de ajo y perejil."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "sepia",
+    "quantity": "1 grande"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "3 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "mejillones-al-vapor",
+  "title_es": "Mejillones al vapor",
+  "summary": "Mejillones abiertos al vapor con limón y un toque de pimentón: en 15 minutos y casi sin grasa.",
+  "minutes": 15,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "rapida"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mejillones_al_vapor%2C_Grao_de_Castell%C3%B3n.jpg/960px-Mejillones_al_vapor%2C_Grao_de_Castell%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Juan Emilio Prades Bel · CC BY 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/mejillones-al-vapor-pimenton-receta",
+  "steps": [
+   "Limpia bien los mejillones y ponlos en una cacerola.",
+   "Riégalos con el zumo del limón, espolvorea el pimentón y añade el chorrito de aceite.",
+   "Tapa y cocina a fuego fuerte, moviendo la olla, hasta que se abran (unos minutos). Desecha los que no se abran.",
+   "Sirve enseguida con su jugo."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "mejillon",
+    "quantity": "24"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pimenton",
+    "quantity": "1 cdta",
+    "note": "de la Vera"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "1 cdta"
+   }
+  ]
+ },
+ {
+  "id": "gambas-al-ajillo",
+  "title_es": "Gambas al ajillo",
+  "summary": "Gambas peladas en aceite chisporroteante con ajo y guindilla. El aperitivo de siempre en 10 minutos.",
+  "minutes": 10,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "rapida"
+  ],
+  "servings": 3,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cazuela_de_gambas_al_ajillo.jpg/960px-Cazuela_de_gambas_al_ajillo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Juan Emilio Prades Bel · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-aperitivos/mejor-receta-gambas-al-ajillo",
+  "steps": [
+   "Pela las gambas (guarda cabezas y cáscaras para un caldo) y quítales el hilo negro.",
+   "Calienta el aceite en una cazuela de barro con el ajo fileteado y la cayena, hasta que el ajo se dore sin quemarse.",
+   "Echa las gambas con un poco de sal y cocínalas solo un minuto o dos, hasta que cambien de color.",
+   "Sirve enseguida, burbujeando."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "gamba",
+    "quantity": "15 colas"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "cayena",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "50 ml"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "atun-encebollado",
+  "title_es": "Atún encebollado",
+  "summary": "Atún fresco en dados con mucha cebolla pochada, pimentón y jerez: el clásico gaditano en 25 minutos.",
+  "minutes": 25,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/12-atun-encebollado1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "image_credit": "Soledadsanjose · CC BY-SA 3.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/receta-atun-encebollado-a-andaluza",
+  "steps": [
+   "Corta la cebolla en juliana y póchala a fuego medio-bajo con dos cucharadas de aceite y sal unos 10 minutos.",
+   "Cuando empiece a coger color, añade el ajo laminado, el laurel y el orégano, luego el pimentón, y riega con el jerez.",
+   "Deja reducir unos 5 minutos.",
+   "Corta el atún en dados de unos 2 cm, salpimiéntalo y márcalo brevemente en la sartén.",
+   "Junta el atún con la cebolla y cocina un par de minutos más, sin que se seque."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "atun",
+    "quantity": "400 g",
+    "note": "fresco"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "3"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "vino-jerez",
+    "quantity": "1 chorro",
+    "note": "oloroso"
+   },
+   {
+    "ingredient_id": "pimenton",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "laurel",
+    "quantity": "1 hoja"
+   },
+   {
+    "ingredient_id": "oregano",
+    "quantity": "1 pizca"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "arroz-con-pollo-y-verduras",
+  "title_es": "Arroz con pollo y verduras",
+  "summary": "Arroz meloso con pechuga de pollo, pimientos y guisantes: plato completo, fácil y con buena proteína.",
+  "minutes": 55,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Arroz-con-Pollo.jpg/960px-Arroz-con-Pollo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Kobako · CC BY-SA 2.5 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-arroces/arroz-pollo-facil",
+  "steps": [
+   "Pica fino la cebolleta y el ajo, los pimientos en daditos y el pollo en tacos. Calienta el caldo.",
+   "Sofríe la cebolleta con sal, añade el ajo y después los pimientos, 6-8 minutos.",
+   "Añade el pollo salpimentado y saltéalo a fuego más fuerte hasta que coja color.",
+   "Echa el tomate y el vino y deja evaporar; incorpora el arroz y nacaralo un par de minutos.",
+   "Vierte el caldo caliente con el azafrán y el tomillo, y cuece unos 18 minutos, añadiendo los guisantes al final. Reposa y sirve con limón."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "arroz",
+    "quantity": "180 g",
+    "note": "redondo"
+   },
+   {
+    "ingredient_id": "pechuga-pollo",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "cebolleta",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pimiento-rojo",
+    "quantity": "1/2"
+   },
+   {
+    "ingredient_id": "pimiento-verde",
+    "quantity": "1/2"
+   },
+   {
+    "ingredient_id": "guisante",
+    "quantity": "1 puñado"
+   },
+   {
+    "ingredient_id": "tomate-concentrado",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "vino-blanco",
+    "quantity": "120 ml"
+   },
+   {
+    "ingredient_id": "caldo-pollo",
+    "quantity": "750 ml"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1/2"
+   },
+   {
+    "ingredient_id": "azafran",
+    "quantity": "unas hebras"
+   },
+   {
+    "ingredient_id": "tomillo",
+    "quantity": "1 pizca"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "paella-de-verduras",
+  "title_es": "Paella de verduras",
+  "summary": "Paella de huerta con alcachofa, judía plana y garrofón: todo el sabor de la paella, sin carne.",
+  "minutes": 45,
+  "difficulty": "elaborada",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Paella_de_verdura.jpg/960px-Paella_de_verdura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Jose castillo · CC BY-SA 2.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-arroces/paella-de-verduras-receta",
+  "steps": [
+   "Si el garrofón es seco, déjalo en remojo la noche anterior, hiérvelo fuerte 10 minutos y cuécelo a fuego suave hasta que esté tierno. Si es de bote, basta con escurrirlo.",
+   "Dora el ajo picado en aceite en la paella, añade el tomate rallado y el pimiento troceado y haz un sofrito.",
+   "Incorpora las verduras troceadas (menos las alcachofas), el garrofón escurrido y las judías, y rehógalas.",
+   "Añade el agua (o caldo), el azafrán y la sal, y cuando hierva echa el arroz repartido y las alcachofas en cuartos.",
+   "Cuece unos 18 minutos sin remover, con unas ramitas de romero al final, y deja reposar antes de servir."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "arroz",
+    "quantity": "4 vasitos",
+    "note": "bomba"
+   },
+   {
+    "ingredient_id": "agua",
+    "quantity": "10 vasitos",
+    "note": "u 8 de caldo"
+   },
+   {
+    "ingredient_id": "alcachofa",
+    "quantity": "12"
+   },
+   {
+    "ingredient_id": "judia-verde",
+    "quantity": "30",
+    "note": "planas"
+   },
+   {
+    "ingredient_id": "judion",
+    "quantity": "30",
+    "note": "garrofón ya cocido o de bote"
+   },
+   {
+    "ingredient_id": "tomate",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "pimiento-italiano",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "verduras-variadas",
+    "quantity": "al gusto",
+    "note": "coliflor, brócoli, calabacín…"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente"
+   },
+   {
+    "ingredient_id": "azafran",
+    "quantity": "unas hebras"
+   },
+   {
+    "ingredient_id": "romero",
+    "quantity": "unas ramitas"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "4 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "escalivada",
+  "title_es": "Escalivada",
+  "summary": "Berenjena, pimiento, cebolla y tomate asados lentamente y aliñados con buen aceite. Catalana y sencilla.",
+  "minutes": 105,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Escalivada%2C_verduras_asadas.jpg/960px-Escalivada%2C_verduras_asadas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Juan Emilio Prades Bel · CC BY 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/receta-de-escalivada",
+  "steps": [
+   "Lava y seca las verduras; quita la capa exterior a las cebollas y a la cabeza de ajos y pincha la berenjena.",
+   "Colócalas en una bandeja (menos los tomates), riégalas con aceite y ásalas a 170 ºC una hora.",
+   "Dales la vuelta, añade los tomates y asa 30 minutos más, hasta que todo esté tierno.",
+   "Deja templar, pela el pimiento y la berenjena, quita pepitas y corta todo en tiras.",
+   "Aliña con aceite de oliva y sal gruesa y sirve templada o fría."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "berenjena",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pimiento-rojo",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "tomate",
+    "quantity": "3"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 cabeza"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "4 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto",
+    "note": "gruesa"
+   }
+  ]
+ },
+ {
+  "id": "marmitako",
+  "title_es": "Marmitako de bonito",
+  "summary": "El guiso marinero vasco de patata y bonito con pimiento choricero: reconfortante y muy proteico.",
+  "minutes": 50,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina",
+   "para-dejar-hecho"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Marmitako.JPG/960px-Marmitako.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Núria Pueyo · CC BY-SA 2.5 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/receta-de-marmitako-de-bonito-cocinado-a-fuego-lento",
+  "steps": [
+   "Saltea en una cazuela ancha con aceite la cebolla en juliana, el pimiento en tiras y el ajo picado. Baja el fuego, añade la zanahoria picada y pocha.",
+   "Incorpora la carne de pimiento choricero, la guindilla, el pimentón y el tomate frito.",
+   "Riega con el vino y deja evaporar el alcohol.",
+   "Añade las patatas cascadas en trozos, rehoga y cubre con el caldo de pescado y el laurel. Cuece hasta que la patata esté tierna (unos 20 minutos).",
+   "Apaga el fuego, añade el bonito en dados salado y deja que se haga con el calor residual unos minutos."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "bonito",
+    "quantity": "1 kg",
+    "note": "fresco"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "5"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pimiento-italiano",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "pimiento-choricero-clasicasa",
+    "quantity": "1 cda",
+    "note": "carne"
+   },
+   {
+    "ingredient_id": "guindilla-seca",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "caldo-pescado",
+    "quantity": "1 l"
+   },
+   {
+    "ingredient_id": "vino-blanco",
+    "quantity": "200 ml"
+   },
+   {
+    "ingredient_id": "pimenton",
+    "quantity": "15 g"
+   },
+   {
+    "ingredient_id": "tomate-frito",
+    "quantity": "30 g"
+   },
+   {
+    "ingredient_id": "laurel",
+    "quantity": "1 hoja"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "3 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "pulpo-a-la-gallega",
+  "title_es": "Pulpo a la gallega",
+  "summary": "Pulpo cocido sobre cachelos con pimentón, sal gruesa y aceite: el pulpo á feira de toda la vida.",
+  "minutes": 45,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pulpo_a_la_gallega_con_cachelos.jpg/960px-Pulpo_a_la_gallega_con_cachelos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "image_credit": "Juan Emilio Prades Bel · CC BY 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/receta-de-pulpo-a-la-gallega-o-pulpo-a-feira",
+  "steps": [
+   "Si el pulpo es fresco, congélalo antes; descongélalo la víspera en la nevera dentro de un recipiente grande.",
+   "Calienta agua sin sal en una olla alta y, justo antes de hervir, asusta el pulpo metiéndolo y sacándolo tres veces.",
+   "Cuécelo unos 30-40 minutos (según tamaño) hasta que esté tierno y déjalo reposar en el agua unos minutos.",
+   "Cuece las patatas con piel en el agua del pulpo, pélalas y córtalas en rodajas (cachelos).",
+   "Corta el pulpo con tijera sobre las patatas y aliña con sal gruesa, pimentón y aceite de oliva."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "pulpo",
+    "quantity": "2 kg"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "1 kg"
+   },
+   {
+    "ingredient_id": "pimenton",
+    "quantity": "al gusto",
+    "note": "de la Vera, dulce o picante"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto",
+    "note": "gruesa"
+   }
+  ]
+ }
 ]

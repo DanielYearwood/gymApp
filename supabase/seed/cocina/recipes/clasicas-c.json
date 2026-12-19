@@ -1,2229 +1,2228 @@
 [
-  {
-    "id": "bizcocho-de-avena-y-platano",
-    "title_es": "Bizcocho de avena y plátano",
-    "summary": "Bizcocho jugoso sin azúcar: el dulzor lo pone el plátano maduro y lleva nueces por dentro.",
-    "minutes": 65,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 6,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Banana_bread_loaf_on_a_plate.jpg/960px-Banana_bread_loaf_on_a_plate.jpg",
-    "image_credit": "Orangetopic · CC BY 2.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/bizcocho-azucar-avena-platano-receta-para-desayunar-algo-dulce-remordimientos",
-    "steps": [
-      "Enciende el horno a 180 °C con calor arriba y abajo.",
-      "Tritura con la batidora los plátanos troceados junto con la bebida de almendra, los huevos y el aceite hasta que no queden grumos.",
-      "Incorpora la harina de avena y la levadura y mézclalas con una espátula; después añade las nueces troceadas.",
-      "Engrasa un molde alargado, vierte la masa y hornea unos 60 minutos, hasta que un palillo salga limpio.",
-      "Deja templar antes de desmoldar. Guardado en un recipiente cerrado aguanta tierno unos tres días."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "platano",
-        "quantity": "3",
-        "note": "maduros"
-      },
-      {
-        "ingredient_id": "bebida-almendra",
-        "quantity": "200 ml"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "80 ml"
-      },
-      {
-        "ingredient_id": "harina-avena",
-        "quantity": "250 g"
-      },
-      {
-        "ingredient_id": "levadura-quimica",
-        "quantity": "16 g"
-      },
-      {
-        "ingredient_id": "nuez",
-        "quantity": "30 g"
-      },
-      {
-        "ingredient_id": "margarina",
-        "quantity": "10 g",
-        "note": "para engrasar el molde"
-      }
-    ]
-  },
-  {
-    "id": "brownie-sin-azucar",
-    "title_es": "Brownie sin azúcar y sin gluten",
-    "summary": "Brownie intenso de chocolate negro y trigo sarraceno, endulzado con edulcorante en vez de azúcar.",
-    "minutes": 35,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 12,
-    "protein_g": null,
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Almond_Flour_Coconut_Oil_Keto_Brownies_%2836081996214%29.jpg",
-    "image_credit": "Stephen Pearson from London, UK · CC BY 2.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/darkie-brownie-jugoso-e-intenso-para-chocolateros-receta-azucar-gluten-para-amantes-cacao",
-    "steps": [
-      "Precalienta el horno a 180 °C sin ventilador y forra un molde cuadrado de unos 20 cm.",
-      "Funde al baño maría el chocolate troceado con la mantequilla, removiendo con suavidad, y deja que se temple.",
-      "En otro bol bate los huevos con el edulcorante y la vainilla; añade el chocolate fundido y mezcla.",
-      "Tamiza encima la harina de trigo sarraceno con el cacao y la sal y mezcla hasta que no queden grumos secos.",
-      "Vierte en el molde, reparte la almendra laminada por encima y hornea 15-20 minutos: el centro debe quedar algo jugoso.",
-      "Deja enfriar del todo antes de cortar en porciones."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "chocolate-negro",
-        "quantity": "300 g"
-      },
-      {
-        "ingredient_id": "mantequilla",
-        "quantity": "100 g",
-        "note": "sin sal"
-      },
-      {
-        "ingredient_id": "edulcorante",
-        "quantity": "150 g",
-        "note": "eritritol"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "3",
-        "note": "unos 180 g"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "1 pizca"
-      },
-      {
-        "ingredient_id": "cacao-polvo",
-        "quantity": "20 g"
-      },
-      {
-        "ingredient_id": "harina-trigo-sarraceno",
-        "quantity": "80 g"
-      },
-      {
-        "ingredient_id": "almendra",
-        "quantity": "al gusto",
-        "note": "laminada",
-        "optional": true
-      }
-    ]
-  },
-  {
-    "id": "mousse-de-chocolate-y-aguacate",
-    "title_es": "Mousse de chocolate y aguacate",
-    "summary": "Mousse cremosa de chocolate negro con base de aguacate: nadie adivina el ingrediente secreto.",
-    "minutes": 15,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Avocado_chocolate_mousse_%2848839488586%29.jpg/960px-Avocado_chocolate_mousse_%2848839488586%29.jpg",
-    "image_credit": "Ella Olsson from Stockholm, Sweden · CC BY 2.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/videos-recetas/mousse-cremosa-de-chocolate-y-aguacate-receta-de-postre-para-sorprender-lista-en-15-minutos",
-    "steps": [
-      "Trocea el chocolate y fúndelo en el microondas a golpes de 30 segundos, removiendo entre cada uno. Deja que se temple.",
-      "Saca la pulpa de los aguacates y tritúrala en un robot o vaso de batidora con el cacao, la bebida de almendra y la vainilla hasta que quede fina.",
-      "Añade el chocolate fundido y vuelve a triturar.",
-      "Prueba y endulza con un poco de miel si hace falta, triturando de nuevo.",
-      "Reparte en vasitos y deja en la nevera varias horas (ideal 6-8) para que coja cuerpo antes de servir."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "chocolate-negro",
-        "quantity": "125 g"
-      },
-      {
-        "ingredient_id": "aguacate",
-        "quantity": "2",
-        "note": "maduros"
-      },
-      {
-        "ingredient_id": "cacao-polvo",
-        "quantity": "20 g"
-      },
-      {
-        "ingredient_id": "bebida-almendra",
-        "quantity": "125 ml"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "unas gotas"
-      },
-      {
-        "ingredient_id": "miel",
-        "quantity": "al gusto",
-        "optional": true
-      }
-    ]
-  },
-  {
-    "id": "natillas-de-chocolate-con-tofu",
-    "title_es": "Natillas de chocolate con tofu",
-    "summary": "Natillas veganas sin azúcar añadido: tofu sedoso, plátano y chocolate negro triturados.",
-    "minutes": 15,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Chocolate_mousse_using_silken_tofu_and_soymilk_flickr_user_crystl.jpg/960px-Chocolate_mousse_using_silken_tofu_and_soymilk_flickr_user_crystl.jpg",
-    "image_credit": "Crystl · CC BY 2.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/como-hacer-natillas-chocolate-veganas-bajas-hidratos-receta-postre-facil-azucar-anadido",
-    "steps": [
-      "Funde el chocolate troceado al baño maría o en el microondas a intervalos cortos y resérvalo.",
-      "Tritura el tofu con el cacao tamizado, la sal y la vainilla.",
-      "Añade el plátano en trozos y tritura otra vez.",
-      "Incorpora el chocolate fundido y ve añadiendo la bebida de soja hasta lograr la textura que te guste (al enfriar espesa).",
-      "Reparte en cuencos y deja en la nevera al menos dos horas."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "chocolate-negro",
-        "quantity": "120 g"
-      },
-      {
-        "ingredient_id": "tofu",
-        "quantity": "250 g",
-        "note": "sedoso o blando"
-      },
-      {
-        "ingredient_id": "cacao-polvo",
-        "quantity": "5 g"
-      },
-      {
-        "ingredient_id": "platano",
-        "quantity": "1",
-        "note": "unos 140 g"
-      },
-      {
-        "ingredient_id": "bebida-soja",
-        "quantity": "50 ml"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "1/2 cdta"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "1 pizca"
-      }
-    ]
-  },
-  {
-    "id": "tarta-de-queso-ligera",
-    "title_es": "Tarta de queso ligera",
-    "summary": "Tarta de queso al horno con queso fresco batido y yogur: cremosa y mucho más ligera que la clásica.",
-    "minutes": 60,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 8,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Past%C3%ADs_de_formatge_2.jpg/960px-Past%C3%ADs_de_formatge_2.jpg",
-    "image_credit": "Manel Zaera · CC BY-SA 2.0 · Wikimedia Commons",
-    "source_name": "Trendencias",
-    "source_url": "https://www.trendencias.com/gourmet/tarta-queso-ligera-tarta-que-pesa-todas",
-    "steps": [
-      "Precalienta el horno a 180 °C y forra la base de un molde desmontable de unos 22 cm; engrasa los bordes.",
-      "Bate los huevos y las claras con el azúcar (o edulcorante) hasta que espumen.",
-      "Añade la sal, la vainilla, la ralladura de limón, el queso fresco batido y los yogures escurridos y bate un poco más.",
-      "Incorpora la maicena y mezcla con suavidad hasta que no haya grumos.",
-      "Vierte en el molde y hornea 40-55 minutos; si se dora demasiado, tápala con papel de aluminio. Debe quedar casi cuajada en el centro.",
-      "Deja enfriar, desmolda y sírvela fría con un poco de mermelada si quieres."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "huevo",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "clara-huevo",
-        "quantity": "3"
-      },
-      {
-        "ingredient_id": "azucar",
-        "quantity": "40 g",
-        "note": "o edulcorante"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "1 pizca"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "limon",
-        "quantity": "1",
-        "note": "solo la ralladura"
-      },
-      {
-        "ingredient_id": "queso-fresco-batido",
-        "quantity": "500 g",
-        "note": "desnatado"
-      },
-      {
-        "ingredient_id": "yogur-natural",
-        "quantity": "500 g"
-      },
-      {
-        "ingredient_id": "maicena",
-        "quantity": "60 g"
-      },
-      {
-        "ingredient_id": "mermelada",
-        "quantity": "al gusto",
-        "note": "de fresa",
-        "optional": true
-      }
-    ]
-  },
-  {
-    "id": "helado-de-platano",
-    "title_es": "Helado de plátano (nice cream)",
-    "summary": "Plátano maduro congelado y triturado con un poco de crema de cacahuete: cremoso como un helado y sin azúcar.",
-    "minutes": 10,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida"
-    ],
-    "servings": 2,
-    "protein_g": null,
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Homemade_raw_vegan_banana_ice_cream_%287440234274%29.jpg",
-    "image_credit": "Lablascovegmenu from London · CC BY 2.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/helado-cremoso-de-platano-con-tan-solo-dos-ingredientes-receta",
-    "steps": [
-      "Usa plátanos bien maduros (con manchas): cuanto más maduros, más dulce queda.",
-      "Pélalos, córtalos en rodajas y congélalos en una bolsa o táper al menos dos horas.",
-      "Tritura las rodajas congeladas en una batidora potente o procesador a golpes cortos, rascando las paredes, hasta que empiecen a estar cremosas.",
-      "Añade la crema de cacahuete y tritura un poco más hasta integrarla. Sirve al momento."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "platano",
-        "quantity": "2",
-        "note": "maduros, congelados"
-      },
-      {
-        "ingredient_id": "crema-cacahuete",
-        "quantity": "20 ml",
-        "note": "100 % cacahuete"
-      }
-    ]
-  },
-  {
-    "id": "compota-de-manzana",
-    "title_es": "Compota de manzana sin azúcar",
-    "summary": "Manzana cocida a fuego lento con canela, limón y jengibre. Vale de postre o para acompañar.",
-    "minutes": 25,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 2,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Apple-sauce-544676.jpg/960px-Apple-sauce-544676.jpg",
-    "image_credit": "Taken · CC0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-vegetarianas/compota-manzana-azucar-receta-nutritiva-calorias",
-    "steps": [
-      "Pela las manzanas, quítales el corazón y córtalas en trozos.",
-      "Ponlas en un cazo con el zumo y la ralladura del limón, un chorrito de agua, la canela y el jengibre.",
-      "Tapa y cocina a fuego bajo unos 20 minutos, hasta que la fruta esté muy tierna.",
-      "Si la quieres más fina, aplástala con un tenedor. Sírvela templada o fría."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "manzana",
-        "quantity": "4"
-      },
-      {
-        "ingredient_id": "limon",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "canela",
-        "quantity": "1 cda"
-      },
-      {
-        "ingredient_id": "jengibre-molido",
-        "quantity": "1/2 cdta"
-      },
-      {
-        "ingredient_id": "agua",
-        "quantity": "1 chorrito"
-      }
-    ]
-  },
-  {
-    "id": "galletas-de-avena-y-platano",
-    "title_es": "Galletas de avena y plátano",
-    "summary": "Galletas veganas sin azúcar: plátano chafado, avena y canela, con pipas por encima.",
-    "minutes": 35,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 6,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/091223_galletas_de_avena.JPG/960px-091223_galletas_de_avena.JPG",
-    "image_credit": "Luisfi · CC BY 3.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/galletas-avena-platano-receta-vegana-expres-dos-ingredientes",
-    "steps": [
-      "Precalienta el horno a 180 °C.",
-      "Chafa los plátanos con un tenedor hasta hacer un puré.",
-      "Añade la avena, el lino molido y la canela y mezcla bien.",
-      "Con dos cucharas forma montoncitos redondos sobre una bandeja con papel y pega unas pipas de calabaza encima.",
-      "Hornea 20 minutos, apaga y déjalas 5 minutos más dentro. Deja que se enfríen fuera."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "platano",
-        "quantity": "2",
-        "note": "maduros"
-      },
-      {
-        "ingredient_id": "copos-avena",
-        "quantity": "250 g"
-      },
-      {
-        "ingredient_id": "semilla-lino",
-        "quantity": "10 g",
-        "note": "molido"
-      },
-      {
-        "ingredient_id": "canela",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "semillas-variadas",
-        "quantity": "10 g",
-        "note": "pipas de calabaza"
-      }
-    ]
-  },
-  {
-    "id": "bolitas-energeticas-de-frutos-secos",
-    "title_es": "Bolitas energéticas de fruta seca y frutos secos",
-    "summary": "Bocados sin horno de dátiles, frutos secos, muesli y coco. Perfectos antes o después de entrenar.",
-    "minutes": 15,
-    "difficulty": "sencilla",
-    "meal": "snack",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida",
-      "para-dejar-hecho"
-    ],
-    "servings": 10,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Energy_Balls_%28Unsplash%29.jpg/960px-Energy_Balls_%28Unsplash%29.jpg",
-    "image_credit": "Toa Heftiba heftiba · CC0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetario/bolitas-energeticas-frutas-frutos-secos-canela-coco-receta-facil-rapida-horno",
-    "steps": [
-      "Si la fruta seca está muy dura, hidrátala 10 minutos en agua caliente y sécala.",
-      "Tritura los frutos secos en un robot sin pasarte (no queremos que suelten aceite) y resérvalos.",
-      "Tritura la fruta seca hasta formar una pasta pegajosa.",
-      "Vuelve a echar los frutos secos y añade el muesli, la sal, las semillas y la canela; tritura hasta que la masa se pueda moldear.",
-      "Forma bolitas con las manos y rebózalas en coco rallado. Guárdalas en la nevera en un recipiente cerrado."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "almendra",
-        "quantity": "100 g",
-        "note": "o frutos secos variados"
-      },
-      {
-        "ingredient_id": "datil",
-        "quantity": "175 g",
-        "note": "o mezcla de fruta seca: orejones, pasas, higos"
-      },
-      {
-        "ingredient_id": "cereales-desayuno",
-        "quantity": "75 g",
-        "note": "muesli"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "1 pizca"
-      },
-      {
-        "ingredient_id": "semillas-variadas",
-        "quantity": "1 cda"
-      },
-      {
-        "ingredient_id": "canela",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "coco-rallado",
-        "quantity": "para rebozar"
-      }
-    ]
-  },
-  {
-    "id": "trufas-de-datiles-y-cacao",
-    "title_es": "Trufas de dátiles y cacao",
-    "summary": "Trufas veganas sin azúcar añadido hechas con dátiles, almendra y cacao puro.",
-    "minutes": 25,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 8,
-    "protein_g": null,
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/ChocolateTruffles.jpg",
-    "image_credit": "Monica Halberg · Public domain · Wikimedia Commons",
-    "source_name": "Vitónica",
-    "source_url": "https://www.vitonica.com/recetas-saludables/trufas-de-chocolate-veganas-receta-saludable-para-san-valentin",
-    "steps": [
-      "Trocea los dátiles sin hueso y ponlos en una picadora.",
-      "Añade la almendra, el café, la sal, la vainilla y el cacao y tritura hasta tener una masa homogénea.",
-      "Agrega un chorrito de agua o zumo de naranja y tritura de nuevo hasta que la masa sea húmeda y maleable.",
-      "Coge porciones pequeñas, forma bolitas y rebózalas en cacao, coco o frutos secos picados.",
-      "Puedes tomarlas ya o dejarlas endurecer en la nevera."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "datil",
-        "quantity": "160 g",
-        "note": "sin hueso"
-      },
-      {
-        "ingredient_id": "almendra",
-        "quantity": "80 g",
-        "note": "cruda laminada"
-      },
-      {
-        "ingredient_id": "cafe",
-        "quantity": "1/2 cdta",
-        "note": "soluble descafeinado"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "1 pizca"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "unas gotas"
-      },
-      {
-        "ingredient_id": "cacao-polvo",
-        "quantity": "20 g",
-        "note": "y un poco más para rebozar"
-      },
-      {
-        "ingredient_id": "zumo-naranja",
-        "quantity": "1 chorrito",
-        "note": "o agua"
-      },
-      {
-        "ingredient_id": "coco-rallado",
-        "quantity": "para rebozar",
-        "optional": true
-      },
-      {
-        "ingredient_id": "pistacho",
-        "quantity": "para rebozar",
-        "note": "picados",
-        "optional": true
-      }
-    ]
-  },
-  {
-    "id": "pudin-de-chia-chocolate-y-yogur",
-    "title_es": "Pudin de chía, chocolate y yogur",
-    "summary": "Capas de chía al cacao y yogur griego con fruta: postre o desayuno que se deja preparado.",
-    "minutes": 15,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie"
-    ],
-    "servings": 1,
-    "protein_g": null,
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Chia_Pudding.PNG",
-    "image_credit": "Sarahchoe · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/como-preparar-semillas-de-chia-receta-de-pudding-de-chia-y-chocolate-con-yogur",
-    "steps": [
-      "Mezcla las semillas de chía con el cacao en un cuenco.",
-      "Añade la leche y bate con unas varillas hasta que no queden grumos; endulza si quieres.",
-      "Espera 10 minutos, remueve otra vez, tapa y deja en la nevera al menos 1 hora (o toda la noche).",
-      "Bate el yogur escurrido hasta dejarlo cremoso.",
-      "Monta en un vaso: mitad de la chía, el yogur y el resto de la chía. Corona con fruta."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "chia",
-        "quantity": "20 g"
-      },
-      {
-        "ingredient_id": "cacao-polvo",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "leche",
-        "quantity": "125 ml",
-        "note": "o bebida vegetal"
-      },
-      {
-        "ingredient_id": "edulcorante",
-        "quantity": "al gusto",
-        "optional": true
-      },
-      {
-        "ingredient_id": "yogur-griego",
-        "quantity": "45 g"
-      },
-      {
-        "ingredient_id": "frutos-rojos-congelados",
-        "quantity": "al gusto",
-        "note": "o fruta fresca"
-      }
-    ]
-  },
-  {
-    "id": "pastel-de-chocolate-proteico-al-microondas",
-    "title_es": "Pastel de chocolate proteico al microondas",
-    "summary": "Pastel de plátano, cacao y proteína en polvo hecho en 10 minutos de microondas, con cobertura de chocolate negro.",
-    "minutes": 30,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 8,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Chocolate_Cake_Flourless_%281%29.jpg/960px-Chocolate_Cake_Flourless_%281%29.jpg",
-    "image_credit": "CdnStar · Public domain · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/pastel-chocolate-proteico-microondas-receta-gluten-azucar-anadido",
-    "steps": [
-      "Tritura los plátanos troceados con el yogur escurrido; añade los huevos y la vainilla y tritura un poco más.",
-      "Incorpora el cacao tamizado, la levadura, la proteína en polvo y la almendra molida y tritura hasta tener una masa sin grumos.",
-      "Pásala a un molde apto para microondas de 18-20 cm y cuece a máxima potencia unos 10 minutos; comprueba con un palillo que el centro está cuajado.",
-      "Deja templar, desmolda y enfría sobre una rejilla.",
-      "Funde el chocolate con el aceite de coco, cubre el pastel y deja que se asiente."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "platano",
-        "quantity": "400 g",
-        "note": "pelado"
-      },
-      {
-        "ingredient_id": "yogur-natural",
-        "quantity": "100 g",
-        "note": "o queso fresco batido"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "3"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "proteina-whey",
-        "quantity": "60 g"
-      },
-      {
-        "ingredient_id": "almendra-molida",
-        "quantity": "20 g"
-      },
-      {
-        "ingredient_id": "levadura-quimica",
-        "quantity": "4 g"
-      },
-      {
-        "ingredient_id": "cacao-polvo",
-        "quantity": "30 g"
-      },
-      {
-        "ingredient_id": "chocolate-negro",
-        "quantity": "80 g"
-      },
-      {
-        "ingredient_id": "aceite-coco",
-        "quantity": "10 ml"
-      }
-    ]
-  },
-  {
-    "id": "sorbete-de-mango-y-platano",
-    "title_es": "Sorbete de mango y plátano",
-    "summary": "Fruta congelada triturada con un chorrito de leche y chocolate negro picado por encima.",
-    "minutes": 10,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida"
-    ],
-    "servings": 2,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mango_sorbet.jpg/960px-Mango_sorbet.jpg",
-    "image_credit": "stu_spivack · CC BY-SA 2.0 · Wikimedia Commons",
-    "source_name": "Vitónica",
-    "source_url": "https://www.vitonica.com/recetas-saludables/sorbete-de-mango-y-banana-receta-salubdable",
-    "steps": [
-      "Pela el mango y los plátanos, córtalos en trozos de unos 2 cm y congélalos extendidos en una bandeja.",
-      "Pon la fruta congelada en una batidora potente con la leche.",
-      "Tritura hasta obtener una crema homogénea.",
-      "Sirve en copas con el chocolate negro picado por encima."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "mango",
-        "quantity": "1",
-        "note": "mediano"
-      },
-      {
-        "ingredient_id": "platano",
-        "quantity": "2",
-        "note": "pequeños"
-      },
-      {
-        "ingredient_id": "leche",
-        "quantity": "2 cdas",
-        "note": "semidesnatada"
-      },
-      {
-        "ingredient_id": "chocolate-negro",
-        "quantity": "1/2 tableta pequeña",
-        "note": "picado"
-      }
-    ]
-  },
-  {
-    "id": "minicrumbles-de-manzana-y-frutos-rojos",
-    "title_es": "Minicrumbles de manzana y frambuesa",
-    "summary": "Crumble individual de manzana y frambuesas con cobertura de avena y almendra, sin azúcar ni mantequilla.",
-    "minutes": 50,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie"
-    ],
-    "servings": 6,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Apple_and_raspberry_crumble_%286858357082%29.jpg/960px-Apple_and_raspberry_crumble_%286858357082%29.jpg",
-    "image_credit": "James Petts from London, England · CC BY-SA 2.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/minicrumbles-frutos-rojos-receta-azucar-mantequilla-miriam-garcia",
-    "steps": [
-      "Prepara la cobertura mezclando en un bol los copos de avena, la almendra laminada, 125 g de harina integral, el edulcorante, la canela, la levadura, la sal y el aceite hasta que quede una masa desmigada.",
-      "Pela las manzanas y córtalas en dados pequeños. Mézclalas con el zumo de limón, 30 g de harina integral, un poco de edulcorante y la vainilla.",
-      "Añade las frambuesas con cuidado y reparte la fruta en 6 ramequines hasta 3/4 de su altura.",
-      "Cubre con la cobertura, presionando ligeramente.",
-      "Hornea a 180 °C unos 35 minutos, hasta que la fruta esté hecha y la superficie dorada."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "manzana",
-        "quantity": "6"
-      },
-      {
-        "ingredient_id": "frambuesa",
-        "quantity": "200 g"
-      },
-      {
-        "ingredient_id": "limon",
-        "quantity": "25 ml",
-        "note": "zumo"
-      },
-      {
-        "ingredient_id": "harina-integral",
-        "quantity": "155 g",
-        "note": "30 g para la fruta y 125 g para la cobertura"
-      },
-      {
-        "ingredient_id": "edulcorante",
-        "quantity": "al gusto",
-        "note": "estevia"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "unas gotas"
-      },
-      {
-        "ingredient_id": "copos-avena",
-        "quantity": "175 g"
-      },
-      {
-        "ingredient_id": "almendra",
-        "quantity": "30 g",
-        "note": "laminada"
-      },
-      {
-        "ingredient_id": "canela",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "levadura-quimica",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "1 pizca"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "100 g"
-      }
-    ]
-  },
-  {
-    "id": "bizcocho-de-zanahoria-y-frutos-secos",
-    "title_es": "Bizcocho de zanahoria y frutos secos sin azúcar",
-    "summary": "Bizcocho tipo carrot cake sin harina: zanahoria rallada, avellana y almendra molidas y especias.",
-    "minutes": 50,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 8,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/0112_Karottenkuchen%2C_ciasto_marchwiowe.JPG/960px-0112_Karottenkuchen%2C_ciasto_marchwiowe.JPG",
-    "image_credit": "Silar · CC BY-SA 3.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/bizcocho-sin-azucar-de-zanahoria-avellana-y-almendra-receta-fitness-saludable",
-    "steps": [
-      "Precalienta el horno a 180 °C y prepara un molde rectangular de unos 20 cm.",
-      "Ralla las zanahorias (240 g) y mézclalas con el zumo de medio limón.",
-      "Bate los huevos enteros con la vainilla; si estás empezando con este tipo de bizcochos, añade algo de edulcorante.",
-      "Incorpora la avellana y la almendra molidas, la canela, el jengibre, el bicarbonato y la sal; luego la zanahoria.",
-      "Monta las dos claras a punto de nieve e intégralas con movimientos envolventes.",
-      "Pasa al molde y hornea unos 35-40 minutos, hasta que un palillo salga limpio."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "zanahoria",
-        "quantity": "240 g"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "clara-huevo",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "limon",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "avellana",
-        "quantity": "80 g",
-        "note": "molida"
-      },
-      {
-        "ingredient_id": "almendra-molida",
-        "quantity": "70 g"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "canela",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "jengibre-molido",
-        "quantity": "1/2 cdta"
-      },
-      {
-        "ingredient_id": "bicarbonato",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "1 pizca"
-      },
-      {
-        "ingredient_id": "edulcorante",
-        "quantity": "al gusto",
-        "optional": true
-      }
-    ]
-  },
-  {
-    "id": "flan-proteico-de-vainilla",
-    "title_es": "Flan proteico de vainilla",
-    "summary": "Flan al horno con claras y proteína whey de vainilla: mucha proteína y muy pocas calorías.",
-    "minutes": 50,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 6,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Flan_Potes_3.jpg/960px-Flan_Potes_3.jpg",
-    "image_credit": "Larra Jungle Princess from Kuala Lumpur, Malaysia · CC BY 2.0 · Wikimedia Commons",
-    "source_name": "Vitónica",
-    "source_url": "https://www.vitonica.com/recetas-saludables/flan-fitness-de-huevo-y-vainilla",
-    "steps": [
-      "Precalienta el horno a 200 °C.",
-      "Bate todos los ingredientes juntos hasta tener una mezcla homogénea.",
-      "Reparte en flaneras individuales (o una grande).",
-      "Colócalas en una bandeja con agua hasta media altura y hornea al baño maría unos 40 minutos, hasta que al pinchar salgan cuajados.",
-      "Deja enfriar y refrigera unas 3 horas antes de tomar."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "proteina-whey",
-        "quantity": "2 cacitos",
-        "note": "sabor vainilla"
-      },
-      {
-        "ingredient_id": "leche-desnatada",
-        "quantity": "250 ml",
-        "note": "o bebida de soja"
-      },
-      {
-        "ingredient_id": "clara-huevo",
-        "quantity": "10"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "edulcorante",
-        "quantity": "al gusto",
-        "note": "estevia"
-      }
-    ]
-  },
-  {
-    "id": "helado-de-cerezas-y-yogur",
-    "title_es": "Helado de cerezas y yogur",
-    "summary": "Dos ingredientes congelados y un procesador: helado cremoso de cereza listo al momento.",
-    "minutes": 10,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida"
-    ],
-    "servings": 3,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Gelato_alle_ciliegie.jpg/960px-Gelato_alle_ciliegie.jpg",
-    "image_credit": "DinaBenedettoFerrandina · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/helado-de-cerezas-y-yogur-receta-facil-y-ligera-solo-con-dos-ingredientes",
-    "steps": [
-      "Lava y deshuesa las cerezas y congélalas.",
-      "Congela también el yogur.",
-      "Tritura ambos congelados en un procesador de alimentos hasta que quede un helado cremoso.",
-      "Sirve enseguida."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "cereza",
-        "quantity": "500 g"
-      },
-      {
-        "ingredient_id": "yogur-natural",
-        "quantity": "1 (125 g)"
-      }
-    ]
-  },
-  {
-    "id": "mousse-de-fresas-y-queso-fresco",
-    "title_es": "Mousse de fresas y queso fresco",
-    "summary": "Fresas trituradas con queso fresco batido y cuajadas con agar-agar. Ligera y con proteína.",
-    "minutes": 140,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie"
-    ],
-    "servings": 6,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Strawberry_Mousse.jpg/960px-Strawberry_Mousse.jpg",
-    "image_credit": "Arkashis Das · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/mousse-fresas-queso-fresco-postre-facil-rapido-saludable-que-gusta-a-todo-mundo",
-    "steps": [
-      "Lava las fresas, quítales el rabito y trocéalas.",
-      "Tritúralas hasta tener un puré fino.",
-      "Añade el queso fresco batido escurrido y la vainilla y tritura un poco más.",
-      "Mezcla con el agar-agar y calienta en un cazo a fuego suave justo hasta que hierva, removiendo.",
-      "Reparte en vasitos, deja templar y refrigera al menos dos horas."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "fresa",
-        "quantity": "500 g"
-      },
-      {
-        "ingredient_id": "queso-fresco-batido",
-        "quantity": "500 g",
-        "note": "desnatado"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "gelatina",
-        "quantity": "2 g",
-        "note": "agar-agar"
-      }
-    ]
-  },
-  {
-    "id": "bizcocho-de-calabaza",
-    "title_es": "Bizcocho de calabaza sin azúcar",
-    "summary": "Bizcocho tierno de calabaza asada, naranja, almendra y especias de otoño.",
-    "minutes": 85,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 8,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bizcocho_de_Calabaza_con_Harina_Integral_y_Azucar_Moreno.jpg/960px-Bizcocho_de_Calabaza_con_Harina_Integral_y_Azucar_Moreno.jpg",
-    "image_credit": "Javier Lastras · CC BY 2.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/videos-recetas/bizcocho-calabaza-azucar-capricho-saludable-para-disfrutar-remordimientos-receta-video-incluido",
-    "steps": [
-      "Pela la calabaza, córtala en dados y ásala a 200 °C unos 10-15 minutos, hasta que esté tierna.",
-      "Tritúrala y separa 300 g de puré.",
-      "Mezcla el puré con el zumo y la ralladura de media naranja, el aceite, el edulcorante y los huevos.",
-      "Añade la almendra molida, la harina, la canela, el jengibre, la levadura y una pizca de sal.",
-      "Vierte en un molde y hornea a 180 °C unos 40-50 minutos, hasta que un palillo salga casi limpio."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "calabaza",
-        "quantity": "300 g",
-        "note": "en puré (asada)"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "3"
-      },
-      {
-        "ingredient_id": "naranja",
-        "quantity": "1/2"
-      },
-      {
-        "ingredient_id": "almendra-molida",
-        "quantity": "75 g"
-      },
-      {
-        "ingredient_id": "harina-trigo",
-        "quantity": "150 g"
-      },
-      {
-        "ingredient_id": "canela",
-        "quantity": "1/2 cdta"
-      },
-      {
-        "ingredient_id": "jengibre-molido",
-        "quantity": "1/2 cdta"
-      },
-      {
-        "ingredient_id": "levadura-quimica",
-        "quantity": "15 g"
-      },
-      {
-        "ingredient_id": "aceite-girasol",
-        "quantity": "50 ml"
-      },
-      {
-        "ingredient_id": "edulcorante",
-        "quantity": "50 g",
-        "note": "eritritol"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "1 pizca"
-      }
-    ]
-  },
-  {
-    "id": "cookies-de-avena-y-chocolate-negro",
-    "title_es": "Cookies de avena, almendra y chocolate negro",
-    "summary": "Cookies con harina de almendra y avena, aceite de coco, miel y trozos de chocolate negro.",
-    "minutes": 25,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 10,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Oatmeal_chocolate_chip_cookies%2C_December_2009.jpg/960px-Oatmeal_chocolate_chip_cookies%2C_December_2009.jpg",
-    "image_credit": "jenny cu · CC BY 2.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/las-cookies-de-chocolate-mas-saludables-del-mundo",
-    "steps": [
-      "Mezcla en un bol la almendra molida, la harina de avena, el bicarbonato y la sal.",
-      "Funde el aceite de coco (solo que se derrita) y mézclalo con la miel y la vainilla.",
-      "Une ambas mezclas y añade el chocolate picado en trocitos.",
-      "Deja la masa una hora en la nevera para que se pueda manejar.",
-      "Forma bolitas, aplánalas sobre una bandeja con papel y hornea a 180 °C unos 10 minutos. Deja que se enfríen en la bandeja."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "almendra-molida",
-        "quantity": "75 g",
-        "note": "harina de almendra"
-      },
-      {
-        "ingredient_id": "harina-avena",
-        "quantity": "50 g"
-      },
-      {
-        "ingredient_id": "bicarbonato",
-        "quantity": "1/2 cdta"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "1 pizca"
-      },
-      {
-        "ingredient_id": "aceite-coco",
-        "quantity": "60 g"
-      },
-      {
-        "ingredient_id": "miel",
-        "quantity": "60 g"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "chocolate-negro",
-        "quantity": "90 g"
-      }
-    ]
-  },
-  {
-    "id": "polos-de-platano-y-chocolate",
-    "title_es": "Polos de plátano y chocolate",
-    "summary": "Medio plátano congelado bañado en crema de cacahuete y chocolate negro con crocanti.",
-    "minutes": 5,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida"
-    ],
-    "servings": 6,
-    "protein_g": null,
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/FrozenBanana.JPG",
-    "image_credit": "Aliceofhearts · Public domain · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/polos-platano-chocolate-cinco-minutos-receta-ideal-para-refrescarse-forma-saludable",
-    "steps": [
-      "Pela los plátanos, córtalos por la mitad y clava un palito en cada trozo. Congélalos en una bandeja.",
-      "Báñalos en crema de cacahuete (ayúdate de una cuchara) y vuelve a congelarlos sobre papel de horno.",
-      "Funde el chocolate en un vaso alto y estrecho.",
-      "Moja cada polo en el chocolate, escurre y reboza enseguida en crocanti. Tómalos al momento o guárdalos congelados."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "platano",
-        "quantity": "3"
-      },
-      {
-        "ingredient_id": "crema-cacahuete",
-        "quantity": "al gusto",
-        "note": "100 % cacahuete"
-      },
-      {
-        "ingredient_id": "chocolate-negro",
-        "quantity": "150 g"
-      },
-      {
-        "ingredient_id": "crocanti",
-        "quantity": "25 g",
-        "note": "o almendra picada"
-      }
-    ]
-  },
-  {
-    "id": "sorbete-de-pina",
-    "title_es": "Sorbete de piña",
-    "summary": "Piña congelada triturada con agua de coco y un toque de limón: sin azúcar y sin heladera.",
-    "minutes": 15,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida"
-    ],
-    "servings": 2,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Pineapple_sorbet_%285983416865%29.jpg/960px-Pineapple_sorbet_%285983416865%29.jpg",
-    "image_credit": "jules · CC BY 2.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/sorbete-pina-coco-receta-helado-saludable-heladera-super-refrescante-dos-ingredientes",
-    "steps": [
-      "Pela la piña, córtala en dados pequeños (unos 700 g) y congélala en una bolsa al menos dos horas, mejor de un día para otro.",
-      "Si los dados se han pegado en bloque, pásalos un momento bajo el grifo para separarlos.",
-      "Tritúralos en una batidora potente, removiendo si se atascan las cuchillas.",
-      "Añade el agua de coco poco a poco hasta tener textura de sorbete y termina con ralladura de limón y unas hojas de albahaca."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "pina",
-        "quantity": "700 g",
-        "note": "pelada"
-      },
-      {
-        "ingredient_id": "agua-coco-clasicasc",
-        "quantity": "150 ml"
-      },
-      {
-        "ingredient_id": "limon",
-        "quantity": "1",
-        "note": "ralladura"
-      },
-      {
-        "ingredient_id": "albahaca",
-        "quantity": "2 hojas",
-        "optional": true
-      },
-      {
-        "ingredient_id": "curcuma",
-        "quantity": "1 pizca",
-        "optional": true
-      }
-    ]
-  },
-  {
-    "id": "helado-de-mango-y-platano",
-    "title_es": "Helado de mango y plátano",
-    "summary": "Helado cremoso de fruta congelada y queso crema, sin heladera ni azúcar añadido.",
-    "minutes": 30,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Mango_gelato_%289368461646%29.jpg/960px-Mango_gelato_%289368461646%29.jpg",
-    "image_credit": "Ruth Hartnup from Vancouver, Canada · CC BY 2.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/postre-saludable-definitivo-horno-para-vencer-a-ola-calor-helado-facil-mango-platano-heladera-azucar-anadido",
-    "steps": [
-      "Trocea el plátano y el mango y congélalos.",
-      "Ponlos en un procesador con un chorrito de leche y el limón y tritura en tandas cortas, rascando las paredes.",
-      "Añade el queso crema y sigue triturando hasta tener una crema todavía algo granulosa.",
-      "Incorpora la vainilla y da unos golpes más hasta que quede cremoso. Sirve al momento o congela un rato."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "platano",
-        "quantity": "160 g",
-        "note": "congelado"
-      },
-      {
-        "ingredient_id": "mango",
-        "quantity": "240 g",
-        "note": "congelado"
-      },
-      {
-        "ingredient_id": "leche",
-        "quantity": "15 ml"
-      },
-      {
-        "ingredient_id": "limon",
-        "quantity": "1 chorrito",
-        "note": "zumo"
-      },
-      {
-        "ingredient_id": "vainilla",
-        "quantity": "1 pizca",
-        "note": "en polvo",
-        "optional": true
-      },
-      {
-        "ingredient_id": "queso-crema",
-        "quantity": "100 g"
-      }
-    ]
-  },
-  {
-    "id": "macedonia-con-crema-de-yogur",
-    "title_es": "Macedonia con crema de yogur y menta",
-    "summary": "Fruta de temporada sobre una crema de yogur griego infusionada con menta, con nueces.",
-    "minutes": 20,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Joghurt_mit_frischen_Fr%C3%BCchten_August_2012.JPG/960px-Joghurt_mit_frischen_Fr%C3%BCchten_August_2012.JPG",
-    "image_credit": "4028mdk09 · CC BY-SA 3.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/macedonia-frutas-verano-crema-yogur-receta-facil-rapida-como-saludable-refrescante",
-    "steps": [
-      "Calienta la leche con las hojas de menta; cuando hierva, apaga, tapa y deja infusionar 15 minutos.",
-      "Retira la menta, mezcla la leche con el yogur y enfría en la nevera.",
-      "Justo antes de servir, lava y trocea la fruta quitando los huesos.",
-      "Pon una base de crema de yogur en cada plato, la fruta encima y unas nueces. Decora con menta."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "leche",
-        "quantity": "125 ml"
-      },
-      {
-        "ingredient_id": "hierbabuena",
-        "quantity": "12 hojas",
-        "note": "menta fresca"
-      },
-      {
-        "ingredient_id": "yogur-griego",
-        "quantity": "175 g"
-      },
-      {
-        "ingredient_id": "albaricoque",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "melocoton",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "ciruela-pasa",
-        "quantity": "2",
-        "note": "o ciruelas frescas",
-        "optional": true
-      },
-      {
-        "ingredient_id": "melon",
-        "quantity": "100 g"
-      },
-      {
-        "ingredient_id": "nuez",
-        "quantity": "6"
-      }
-    ]
-  },
-  {
-    "id": "tarta-de-yogur-y-queso-con-amapola",
-    "title_es": "Tarta de yogur y queso fresco con amapola",
-    "summary": "Tarta horneada de yogur griego y queso fresco desnatado con limón y semillas de amapola.",
-    "minutes": 70,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 8,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Poppyseed-Cheesecake_%284492958314%29.jpg/960px-Poppyseed-Cheesecake_%284492958314%29.jpg",
-    "image_credit": "Katrin Gilger · CC BY-SA 2.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/tarta-yogur-griego-queso-fresco-desnatado-semillas-amapola-receta-ligera-para-darse-capricho",
-    "steps": [
-      "Precalienta el horno a 170 °C y forra un molde desmontable de unos 20 cm con papel de hornear.",
-      "Mezcla con varillas el yogur escurrido, el queso fresco batido y el edulcorante.",
-      "Añade los huevos, la vainilla, la ralladura de limón y la sal y bate hasta integrar.",
-      "Incorpora la maicena sin dejar grumos y, al final, las semillas de amapola.",
-      "Vierte en el molde, da unos golpecitos para quitar burbujas y hornea unos 50-60 minutos hasta que esté cuajada.",
-      "Deja enfriar del todo y refrigera antes de cortar."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "yogur-griego",
-        "quantity": "300 g"
-      },
-      {
-        "ingredient_id": "queso-fresco-batido",
-        "quantity": "500 g",
-        "note": "desnatado"
-      },
-      {
-        "ingredient_id": "edulcorante",
-        "quantity": "100 g",
-        "note": "eritritol"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "4"
-      },
-      {
-        "ingredient_id": "maicena",
-        "quantity": "40 g"
-      },
-      {
-        "ingredient_id": "limon",
-        "quantity": "1",
-        "note": "ralladura"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "semilla-amapola",
-        "quantity": "20 g"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "1 pizca"
-      }
-    ]
-  },
-  {
-    "id": "bocaditos-helados-de-yogur-y-arandanos",
-    "title_es": "Bocaditos helados de yogur y arándanos",
-    "summary": "Placa congelada de yogur griego, arándanos y crema de cacahuete cortada en trocitos.",
-    "minutes": 10,
-    "difficulty": "sencilla",
-    "meal": "snack",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida"
-    ],
-    "servings": 1,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Yogurt_Bark.jpg/960px-Yogurt_Bark.jpg",
-    "image_credit": "Oatmealover · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/recetas-vegetarianas/bocaditos-helados-yogur-arandanos-snack-dulce-refrescante-para-picotear-rico-antioxidantes-proteinas",
-    "steps": [
-      "Mezcla el yogur con la mermelada baja en azúcar.",
-      "Añade los arándanos y la crema de cacahuete y remueve.",
-      "Extiende en un recipiente forrado con papel de horno y reparte más arándanos por encima.",
-      "Congela al menos 2 horas y corta en trozos para comer."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "yogur-griego",
-        "quantity": "125 g"
-      },
-      {
-        "ingredient_id": "arandano",
-        "quantity": "80 g"
-      },
-      {
-        "ingredient_id": "crema-cacahuete",
-        "quantity": "30 g"
-      },
-      {
-        "ingredient_id": "mermelada",
-        "quantity": "20 g",
-        "note": "de fresa, baja en azúcar"
-      }
-    ]
-  },
-  {
-    "id": "tarta-de-queso-en-vaso-al-microondas",
-    "title_es": "Tarta de queso en vaso al microondas",
-    "summary": "Tarta de queso individual con base de anacardos y dátiles, hecha en minutos en el microondas.",
-    "minutes": 10,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida"
-    ],
-    "servings": 3,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Cheesecake_in_a_jar.jpg/960px-Cheesecake_in_a_jar.jpg",
-    "image_credit": "Ritika j · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/videos-recetas/receta-tarta-queso-azucar-facil-rapida-lista-10-minutos-microondas-video-incluido",
-    "steps": [
-      "Tritura los anacardos con los dátiles y el aceite hasta formar una masa; repártela en el fondo de 3 vasos aptos para microondas y presiona.",
-      "Remueve el mascarpone, añade la leche y mezcla con varillas; incorpora la vainilla, el edulcorante y el huevo y bate.",
-      "Añade la harina de avena y mezcla hasta que no haya grumos.",
-      "Reparte el relleno en los vasos y cuécelos en el microondas a 600 W un minuto, y luego a golpes de 30 segundos vigilando que no rebosen, hasta que cuajen.",
-      "Deja enfriar y corona con frutos rojos chafados con chía."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "anacardo",
-        "quantity": "50 g"
-      },
-      {
-        "ingredient_id": "datil",
-        "quantity": "30 g"
-      },
-      {
-        "ingredient_id": "aceite-oliva",
-        "quantity": "10 ml"
-      },
-      {
-        "ingredient_id": "mascarpone",
-        "quantity": "225 g"
-      },
-      {
-        "ingredient_id": "leche",
-        "quantity": "75 ml"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "edulcorante",
-        "quantity": "al gusto",
-        "note": "gotas de estevia"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "harina-avena",
-        "quantity": "20 g"
-      },
-      {
-        "ingredient_id": "frutos-rojos-congelados",
-        "quantity": "70 g"
-      },
-      {
-        "ingredient_id": "chia",
-        "quantity": "10 g"
-      }
-    ]
-  },
-  {
-    "id": "manzanas-asadas-rellenas",
-    "title_es": "Manzanas asadas rellenas de dátiles y almendra",
-    "summary": "Manzanas al horno rellenas de dátiles, pasas, almendra y canela. Dulces sin azúcar añadido.",
-    "minutes": 45,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie"
-    ],
-    "servings": 2,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bratapfel_1.jpg/960px-Bratapfel_1.jpg",
-    "image_credit": "Geolina163 · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/receta-de-manzanas-asadas",
-    "steps": [
-      "Precalienta el horno a 175 °C.",
-      "Lava las manzanas y vacíales el corazón sin atravesar la base.",
-      "Pica los dátiles con las pasas y la almendra; añade las especias, un chorrito de vino dulce o zumo y, si quieres, algo de miel.",
-      "Rellena las manzanas y hazles un corte superficial alrededor de la piel para que no revienten.",
-      "Ponlas en una fuente con un poco de agua en el fondo y hornea 40-50 minutos, hasta que estén tiernas."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "manzana",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "datil",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "uva-pasa",
-        "quantity": "10"
-      },
-      {
-        "ingredient_id": "almendra",
-        "quantity": "30 g",
-        "note": "laminada"
-      },
-      {
-        "ingredient_id": "canela",
-        "quantity": "al gusto"
-      },
-      {
-        "ingredient_id": "semilla-hinojo",
-        "quantity": "1 pizca",
-        "note": "anís en grano",
-        "optional": true
-      },
-      {
-        "ingredient_id": "vino-jerez",
-        "quantity": "1 chorrito",
-        "note": "vino dulce, o zumo",
-        "optional": true
-      },
-      {
-        "ingredient_id": "miel",
-        "quantity": "al gusto",
-        "optional": true
-      }
-    ]
-  },
-  {
-    "id": "arroz-con-leche-sin-azucar",
-    "title_es": "Arroz con leche sin azúcar",
-    "summary": "El arroz con leche de siempre con leche desnatada, limón y canela, endulzado con estevia.",
-    "minutes": 90,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Postre_tradicional_de_arroz_con_leche%2C_municipio_de_Barrax_%28Albacete%2C_Espa%C3%B1a%29.jpg/960px-Postre_tradicional_de_arroz_con_leche%2C_municipio_de_Barrax_%28Albacete%2C_Espa%C3%B1a%29.jpg",
-    "image_credit": "Juan Emilio Prades Bel · CC BY 4.0 · Wikimedia Commons",
-    "source_name": "OKDiario",
-    "source_url": "https://okdiario.com/recetas/arroz-leche-sin-azucar-2762430",
-    "steps": [
-      "Si tienes tiempo, deja el arroz en remojo unas horas; después lávalo y escúrrelo.",
-      "Calienta 800 ml de leche con la piel de limón y la rama de canela a fuego lento unos 15 minutos y retira ambas.",
-      "Añade el arroz poco a poco removiendo con una cuchara de madera.",
-      "Cuece a fuego lento, removiendo de vez en cuando, hasta que el arroz esté meloso; añade el resto de leche si se queda seco.",
-      "Endulza con la estevia al final, deja reposar 10 minutos y sirve con canela en polvo."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "arroz",
-        "quantity": "120 g"
-      },
-      {
-        "ingredient_id": "leche-desnatada",
-        "quantity": "1 l"
-      },
-      {
-        "ingredient_id": "limon",
-        "quantity": "1",
-        "note": "solo la piel"
-      },
-      {
-        "ingredient_id": "canela",
-        "quantity": "1 rama y un poco en polvo"
-      },
-      {
-        "ingredient_id": "edulcorante",
-        "quantity": "1 cda",
-        "note": "estevia"
-      }
-    ]
-  },
-  {
-    "id": "flan-de-huevo-al-microondas",
-    "title_es": "Flan de huevo al microondas",
-    "summary": "Flan sin azúcar con huevo, leche y vainilla, hecho en dos minutos en el microondas.",
-    "minutes": 3,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida"
-    ],
-    "servings": 2,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flan_Potes_4.jpg/960px-Flan_Potes_4.jpg",
-    "image_credit": "Larra Jungle Princess from Kuala Lumpur, Malaysia · CC BY 2.0 · Wikimedia Commons",
-    "source_name": "Vitónica",
-    "source_url": "https://www.vitonica.com/recetas-saludables/flan-azucar-microondas-solo-tres-ingredientes-receta-saludable-postre-para-preparar-dos-minutos",
-    "steps": [
-      "Bate el huevo con la leche hasta que quede homogéneo.",
-      "Aromatiza con vainilla o ralladura de cítricos y, si quieres, un poco de edulcorante.",
-      "Vierte la mitad en un recipiente individual apto para microondas ligeramente engrasado.",
-      "Cocina unos 2 minutos a máxima potencia y repite con el resto. Deja enfriar antes de desmoldar."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "huevo",
-        "quantity": "1",
-        "note": "M o L"
-      },
-      {
-        "ingredient_id": "leche",
-        "quantity": "120 ml",
-        "note": "o bebida vegetal sin azúcar"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "unas gotas"
-      },
-      {
-        "ingredient_id": "edulcorante",
-        "quantity": "al gusto",
-        "optional": true
-      }
-    ]
-  },
-  {
-    "id": "muffins-de-avena-y-crema-de-cacahuete",
-    "title_es": "Muffins de avena y crema de cacahuete",
-    "summary": "Muffins sin azúcar con avena, compota de manzana, crema de cacahuete, semillas y pistachos.",
-    "minutes": 40,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 12,
-    "protein_g": null,
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/CookbookRaisinOatmealMuffins.jpg",
-    "image_credit": "AlbertCahalan · Public domain · Wikimedia Commons",
-    "source_name": "Vitónica",
-    "source_url": "https://www.vitonica.com/recetas-saludables/muffins-fitness-avena-mantequilla-cacahuete-semillas-frutos-secos-receta-saludable",
-    "steps": [
-      "Precalienta el horno a 180 °C y engrasa bien una bandeja de 12 muffins (o usa silicona).",
-      "Bate los huevos con la leche, la compota de manzana, la crema de cacahuete y la vainilla.",
-      "Añade la avena, la sal, la levadura y la canela y mezcla.",
-      "Incorpora la chía, las semillas, los pistachos picados y las pasas.",
-      "Reparte en los moldes y hornea unos 25 minutos, hasta que estén dorados."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "huevo",
-        "quantity": "2",
-        "note": "L"
-      },
-      {
-        "ingredient_id": "leche",
-        "quantity": "350 ml",
-        "note": "o bebida vegetal"
-      },
-      {
-        "ingredient_id": "manzana",
-        "quantity": "125 ml",
-        "note": "en compota o puré sin azúcar"
-      },
-      {
-        "ingredient_id": "crema-cacahuete",
-        "quantity": "100 g"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "copos-avena",
-        "quantity": "280 g",
-        "note": "finos"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "1 pizca"
-      },
-      {
-        "ingredient_id": "levadura-quimica",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "canela",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "chia",
-        "quantity": "20 g"
-      },
-      {
-        "ingredient_id": "semillas-variadas",
-        "quantity": "30 g"
-      },
-      {
-        "ingredient_id": "pistacho",
-        "quantity": "30 g"
-      },
-      {
-        "ingredient_id": "uva-pasa",
-        "quantity": "30 g"
-      }
-    ]
-  },
-  {
-    "id": "pastel-de-manzana-avena-y-almendra",
-    "title_es": "Pastel de manzana, avena y almendra",
-    "summary": "Pastel muy jugoso de manzana rallada, con poca harina de avena y almendra, sin azúcar añadido.",
-    "minutes": 55,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 6,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Apple_cake.JPG/960px-Apple_cake.JPG",
-    "image_credit": "Quasipodo · CC BY-SA 3.0 · Wikimedia Commons",
-    "source_name": "Vitónica",
-    "source_url": "https://www.vitonica.com/recetas-saludables/pastel-fitness-manzana-avena-almendra-receta-saludable-azucar",
-    "steps": [
-      "Precalienta el horno a 180 °C y forra con papel un molde desmontable de 18-20 cm.",
-      "Pela y ralla las manzanas (unos 400 g) y mézclalas con un poco de zumo de limón.",
-      "Añade los huevos, la leche, la harina de avena, la almendra molida, la ralladura de limón, la canela y la levadura y bate hasta que quede homogéneo.",
-      "Vierte en el molde y cubre con almendras y canela.",
-      "Hornea 40-45 minutos y deja enfriar del todo: gana con unas horas de reposo."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "manzana",
-        "quantity": "4",
-        "note": "grandes"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "2",
-        "note": "L"
-      },
-      {
-        "ingredient_id": "leche",
-        "quantity": "120 ml",
-        "note": "o bebida vegetal"
-      },
-      {
-        "ingredient_id": "harina-avena",
-        "quantity": "30 g"
-      },
-      {
-        "ingredient_id": "almendra-molida",
-        "quantity": "30 g"
-      },
-      {
-        "ingredient_id": "limon",
-        "quantity": "1",
-        "note": "ralladura y un poco de zumo"
-      },
-      {
-        "ingredient_id": "canela",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "levadura-quimica",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "almendra",
-        "quantity": "al gusto",
-        "note": "para cubrir"
-      }
-    ]
-  },
-  {
-    "id": "helado-de-chocolate-y-platano",
-    "title_es": "Helado de chocolate y plátano",
-    "summary": "Nice cream de chocolate: plátano congelado y cacao puro, nada más.",
-    "minutes": 15,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida"
-    ],
-    "servings": 3,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Chocolate_Banana_Ice_Cream_Recipe_By_Sonia_Goyal.jpg/960px-Chocolate_Banana_Ice_Cream_Recipe_By_Sonia_Goyal.jpg",
-    "image_credit": "Sonia Goyal Jaipur · CC BY-SA 2.0 · Wikimedia Commons",
-    "source_name": "Vitónica",
-    "source_url": "https://www.vitonica.com/recetas-saludables/helado-chocolate-cremoso-azucar-receta-saludable-vegana-solo-dos-ingredientes",
-    "steps": [
-      "Pela y trocea los plátanos maduros y congélalos al menos 2 horas.",
-      "Tritúralos en un procesador potente con el cacao y la vainilla, rascando las paredes, hasta que quede cremoso.",
-      "Añade trocitos de chocolate negro si quieres.",
-      "Sírvelo al momento o tras una hora en el congelador para poder hacer bolas."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "platano",
-        "quantity": "400 g",
-        "note": "pelado y congelado"
-      },
-      {
-        "ingredient_id": "cacao-polvo",
-        "quantity": "40 g"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "1/2 cdta",
-        "optional": true
-      },
-      {
-        "ingredient_id": "chocolate-negro",
-        "quantity": "al gusto",
-        "optional": true
-      }
-    ]
-  },
-  {
-    "id": "polos-de-mango-platano-y-frambuesa",
-    "title_es": "Polos de mango, plátano y frambuesa",
-    "summary": "Polos 100 % fruta con un fondo ácido de frambuesa y crema de mango y plátano.",
-    "minutes": 15,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Fruit_ice_lollies_%288588758339%29.jpg/960px-Fruit_ice_lollies_%288588758339%29.jpg",
-    "image_credit": "Lablascovegmenu from London · CC BY 2.0 · Wikimedia Commons",
-    "source_name": "Vitónica",
-    "source_url": "https://www.vitonica.com/recetas-saludables/polos-mango-platano-frambuesa-receta-saludable-azucar-para-refrescarte-ola-calor",
-    "steps": [
-      "Pela el mango, córtalo en dados y tritúralo hasta tener un puré fino.",
-      "Añade el plátano troceado y tritura un poco más.",
-      "Chafa las frambuesas con un poco de zumo de naranja hasta formar una salsa espesa.",
-      "Pon las frambuesas en el fondo de los moldes y rellena con el puré de mango y plátano.",
-      "Pon los palitos y congela al menos dos horas."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "mango",
-        "quantity": "1",
-        "note": "grande y maduro"
-      },
-      {
-        "ingredient_id": "platano",
-        "quantity": "1",
-        "note": "maduro"
-      },
-      {
-        "ingredient_id": "frambuesa",
-        "quantity": "80 g"
-      },
-      {
-        "ingredient_id": "zumo-naranja",
-        "quantity": "1 chorrito"
-      }
-    ]
-  },
-  {
-    "id": "pastel-de-chocolate-y-platano",
-    "title_es": "Pastel de chocolate y plátano sin gluten",
-    "summary": "Pastel de plátano, cacao y frutos secos molidos con alforfón. Sin azúcar añadido.",
-    "minutes": 50,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "para-dejar-hecho"
-    ],
-    "servings": 6,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flourless_chocolate_cake.jpg/960px-Flourless_chocolate_cake.jpg",
-    "image_credit": "Paul Goyette · CC BY-SA 2.0 · Wikimedia Commons",
-    "source_name": "Vitónica",
-    "source_url": "https://www.vitonica.com/recetas-saludables/pastel-chocolate-platano-gluten-azucar-anadido-receta-desayuno-merienda-postre-saludable",
-    "steps": [
-      "Precalienta el horno a 180 °C y engrasa o forra un molde redondo de unos 20 cm.",
-      "Chafa los plátanos y mézclalos con los huevos, la leche y la vainilla hasta que no haya grumos.",
-      "Añade la avellana y la almendra molidas, la harina de trigo sarraceno, la canela, la levadura y el cacao y mezcla bien.",
-      "Pasa al molde y reparte chocolate negro picado por encima.",
-      "Hornea 30-35 minutos, hasta que un palillo salga limpio."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "platano",
-        "quantity": "250 g",
-        "note": "muy maduro, pelado"
-      },
-      {
-        "ingredient_id": "huevo",
-        "quantity": "2"
-      },
-      {
-        "ingredient_id": "leche",
-        "quantity": "20 g"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "avellana",
-        "quantity": "75 g",
-        "note": "molida"
-      },
-      {
-        "ingredient_id": "almendra-molida",
-        "quantity": "75 g"
-      },
-      {
-        "ingredient_id": "harina-trigo-sarraceno",
-        "quantity": "50 g"
-      },
-      {
-        "ingredient_id": "canela",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "levadura-quimica",
-        "quantity": "15 g"
-      },
-      {
-        "ingredient_id": "cacao-polvo",
-        "quantity": "30 g"
-      },
-      {
-        "ingredient_id": "chocolate-negro",
-        "quantity": "al gusto",
-        "optional": true
-      }
-    ]
-  },
-  {
-    "id": "helado-de-pina-y-coco",
-    "title_es": "Helado de piña y coco",
-    "summary": "Piña natural triturada con leche de coco y congelada: dos ingredientes y sabor tropical.",
-    "minutes": 15,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Pina_Colada_ice-cream.jpg/960px-Pina_Colada_ice-cream.jpg",
-    "image_credit": "Reema Jalihal · CC BY-SA 4.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/helado-cremoso-de-pina-y-coco-receta",
-    "steps": [
-      "Pela la piña y córtala en trozos pequeños (usa piña fresca, no en lata).",
-      "Tritúrala con la leche de coco unos minutos hasta tener un puré liso.",
-      "Pásalo a un recipiente y congela al menos 3 horas, removiendo con un tenedor cada 15 minutos para que no se formen cristales.",
-      "Si tienes heladera, basta con verter la mezcla y seguir sus instrucciones."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "pina",
-        "quantity": "1",
-        "note": "natural"
-      },
-      {
-        "ingredient_id": "leche-coco",
-        "quantity": "400 ml"
-      }
-    ]
-  },
-  {
-    "id": "crema-de-chocolate-aguacate-y-platano",
-    "title_es": "Crema de chocolate, aguacate y plátano",
-    "summary": "Crema de cacao endulzada con dátiles y plátano, con naranja y avellanas por encima.",
-    "minutes": 10,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida"
-    ],
-    "servings": 4,
-    "protein_g": null,
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Raw_Chocolate_Avocado_Pudding_%284475438434%29.jpg",
-    "image_credit": "Jennifer from Vancouver, Canada · CC BY 2.0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/crema-de-chocolate-aguacate-y-platano-con-datiles-receta-de-postre-para-permitirse-un-capricho",
-    "steps": [
-      "Saca la pulpa del aguacate (unos 200 g) y funde el chocolate.",
-      "Tritura el aguacate con los dátiles picados, el cacao, una pizca de sal, la vainilla y la ralladura y un poco de zumo de naranja.",
-      "Añade el plátano troceado y el chocolate fundido y tritura de nuevo.",
-      "Ve añadiendo la bebida de almendra hasta la textura que quieras y endulza con miel si hace falta.",
-      "Sirve en cuencos con grosellas o frutos rojos y avellanas picadas."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "aguacate",
-        "quantity": "200 g",
-        "note": "pulpa"
-      },
-      {
-        "ingredient_id": "datil",
-        "quantity": "40 g",
-        "note": "medjool"
-      },
-      {
-        "ingredient_id": "cacao-polvo",
-        "quantity": "25 g"
-      },
-      {
-        "ingredient_id": "platano",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "chocolate-negro",
-        "quantity": "50 g"
-      },
-      {
-        "ingredient_id": "naranja",
-        "quantity": "1"
-      },
-      {
-        "ingredient_id": "extracto-vainilla",
-        "quantity": "1 cdta"
-      },
-      {
-        "ingredient_id": "bebida-almendra",
-        "quantity": "150 ml"
-      },
-      {
-        "ingredient_id": "sal",
-        "quantity": "1 pizca"
-      },
-      {
-        "ingredient_id": "miel",
-        "quantity": "al gusto",
-        "optional": true
-      },
-      {
-        "ingredient_id": "grosella",
-        "quantity": "al gusto",
-        "optional": true
-      },
-      {
-        "ingredient_id": "avellana",
-        "quantity": "al gusto",
-        "optional": true
-      }
-    ]
-  },
-  {
-    "id": "carpaccio-de-pina",
-    "title_es": "Carpaccio de piña con lima y coco",
-    "summary": "Láminas finísimas de piña con limón, un toque picante de chile y coco rallado. Listo en 5 minutos.",
-    "minutes": 5,
-    "difficulty": "sencilla",
-    "meal": "postre",
-    "tags": [
-      "sano",
-      "veggie",
-      "rapida"
-    ],
-    "servings": 2,
-    "protein_g": null,
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ananas_Carpaccio.jpg/960px-Ananas_Carpaccio.jpg",
-    "image_credit": "Vojtěch Herrmann · CC0 · Wikimedia Commons",
-    "source_name": "Directo al Paladar",
-    "source_url": "https://www.directoalpaladar.com/postres/carpaccio-pina-postre-que-combina-sabor-dulce-acido-picante",
-    "steps": [
-      "Quita la base y la corona de la piña, pélala y córtala en rodajas muy finas (con mandolina si tienes); divide cada rodaja en cuatro.",
-      "Coloca las láminas en un plato formando una corona, solapándolas un poco.",
-      "Riega con el zumo de limón por todas partes y espolvorea una pizca de azúcar.",
-      "Deja reposar un par de minutos para que se forme un almíbar ligero con el propio jugo.",
-      "Termina con un poco de Tajín o chile en polvo y coco rallado por encima."
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "pina",
-        "quantity": "1",
-        "note": "natural"
-      },
-      {
-        "ingredient_id": "limon",
-        "quantity": "1",
-        "note": "zumo"
-      },
-      {
-        "ingredient_id": "azucar",
-        "quantity": "1 cdta",
-        "note": "opcional, se puede omitir",
-        "optional": true
-      },
-      {
-        "ingredient_id": "chile-polvo",
-        "quantity": "1 pizca",
-        "note": "Tajín o chile en polvo"
-      },
-      {
-        "ingredient_id": "coco-rallado",
-        "quantity": "al gusto"
-      }
-    ]
-  }
+ {
+  "id": "bizcocho-de-avena-y-platano",
+  "title_es": "Bizcocho de avena y plátano",
+  "summary": "Bizcocho jugoso sin azúcar: el dulzor lo pone el plátano maduro y lleva nueces por dentro.",
+  "minutes": 65,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Banana_bread_loaf_on_a_plate.jpg/960px-Banana_bread_loaf_on_a_plate.jpg",
+  "image_credit": "Orangetopic · CC BY 2.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/bizcocho-azucar-avena-platano-receta-para-desayunar-algo-dulce-remordimientos",
+  "steps": [
+   "Enciende el horno a 180 °C con calor arriba y abajo.",
+   "Tritura con la batidora los plátanos troceados junto con la bebida de almendra, los huevos y el aceite hasta que no queden grumos.",
+   "Incorpora la harina de avena y la levadura y mézclalas con una espátula; después añade las nueces troceadas.",
+   "Engrasa un molde alargado, vierte la masa y hornea unos 60 minutos, hasta que un palillo salga limpio.",
+   "Deja templar antes de desmoldar. Guardado en un recipiente cerrado aguanta tierno unos tres días."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "platano",
+    "quantity": "3",
+    "note": "maduros"
+   },
+   {
+    "ingredient_id": "bebida-almendra",
+    "quantity": "200 ml"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "80 ml"
+   },
+   {
+    "ingredient_id": "harina-avena",
+    "quantity": "250 g"
+   },
+   {
+    "ingredient_id": "levadura-quimica",
+    "quantity": "16 g"
+   },
+   {
+    "ingredient_id": "nuez",
+    "quantity": "30 g"
+   },
+   {
+    "ingredient_id": "margarina",
+    "quantity": "10 g",
+    "note": "para engrasar el molde"
+   }
+  ]
+ },
+ {
+  "id": "brownie-sin-azucar",
+  "title_es": "Brownie sin azúcar y sin gluten",
+  "summary": "Brownie intenso de chocolate negro y trigo sarraceno, endulzado con edulcorante en vez de azúcar.",
+  "minutes": 35,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 12,
+  "protein_g": null,
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Almond_Flour_Coconut_Oil_Keto_Brownies_%2836081996214%29.jpg",
+  "image_credit": "Stephen Pearson from London, UK · CC BY 2.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/darkie-brownie-jugoso-e-intenso-para-chocolateros-receta-azucar-gluten-para-amantes-cacao",
+  "steps": [
+   "Precalienta el horno a 180 °C sin ventilador y forra un molde cuadrado de unos 20 cm.",
+   "Funde al baño maría el chocolate troceado con la mantequilla, removiendo con suavidad, y deja que se temple.",
+   "En otro bol bate los huevos con el edulcorante y la vainilla; añade el chocolate fundido y mezcla.",
+   "Tamiza encima la harina de trigo sarraceno con el cacao y la sal y mezcla hasta que no queden grumos secos.",
+   "Vierte en el molde, reparte la almendra laminada por encima y hornea 15-20 minutos: el centro debe quedar algo jugoso.",
+   "Deja enfriar del todo antes de cortar en porciones."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "chocolate-negro",
+    "quantity": "300 g"
+   },
+   {
+    "ingredient_id": "mantequilla",
+    "quantity": "100 g",
+    "note": "sin sal"
+   },
+   {
+    "ingredient_id": "edulcorante",
+    "quantity": "150 g",
+    "note": "eritritol"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "3",
+    "note": "unos 180 g"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 pizca"
+   },
+   {
+    "ingredient_id": "cacao-polvo",
+    "quantity": "20 g"
+   },
+   {
+    "ingredient_id": "harina-trigo-sarraceno",
+    "quantity": "80 g"
+   },
+   {
+    "ingredient_id": "almendra",
+    "quantity": "al gusto",
+    "note": "laminada",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "mousse-de-chocolate-y-aguacate",
+  "title_es": "Mousse de chocolate y aguacate",
+  "summary": "Mousse cremosa de chocolate negro con base de aguacate: nadie adivina el ingrediente secreto.",
+  "minutes": 15,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Avocado_chocolate_mousse_%2848839488586%29.jpg/960px-Avocado_chocolate_mousse_%2848839488586%29.jpg",
+  "image_credit": "Ella Olsson from Stockholm, Sweden · CC BY 2.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/videos-recetas/mousse-cremosa-de-chocolate-y-aguacate-receta-de-postre-para-sorprender-lista-en-15-minutos",
+  "steps": [
+   "Trocea el chocolate y fúndelo en el microondas a golpes de 30 segundos, removiendo entre cada uno. Deja que se temple.",
+   "Saca la pulpa de los aguacates y tritúrala en un robot o vaso de batidora con el cacao, la bebida de almendra y la vainilla hasta que quede fina.",
+   "Añade el chocolate fundido y vuelve a triturar.",
+   "Prueba y endulza con un poco de miel si hace falta, triturando de nuevo.",
+   "Reparte en vasitos y deja en la nevera varias horas (ideal 6-8) para que coja cuerpo antes de servir."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "chocolate-negro",
+    "quantity": "125 g"
+   },
+   {
+    "ingredient_id": "aguacate",
+    "quantity": "2",
+    "note": "maduros"
+   },
+   {
+    "ingredient_id": "cacao-polvo",
+    "quantity": "20 g"
+   },
+   {
+    "ingredient_id": "bebida-almendra",
+    "quantity": "125 ml"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "unas gotas"
+   },
+   {
+    "ingredient_id": "miel",
+    "quantity": "al gusto",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "natillas-de-chocolate-con-tofu",
+  "title_es": "Natillas de chocolate con tofu",
+  "summary": "Natillas veganas sin azúcar añadido: tofu sedoso, plátano y chocolate negro triturados.",
+  "minutes": 15,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Chocolate_mousse_using_silken_tofu_and_soymilk_flickr_user_crystl.jpg/960px-Chocolate_mousse_using_silken_tofu_and_soymilk_flickr_user_crystl.jpg",
+  "image_credit": "Crystl · CC BY 2.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/como-hacer-natillas-chocolate-veganas-bajas-hidratos-receta-postre-facil-azucar-anadido",
+  "steps": [
+   "Funde el chocolate troceado al baño maría o en el microondas a intervalos cortos y resérvalo.",
+   "Tritura el tofu con el cacao tamizado, la sal y la vainilla.",
+   "Añade el plátano en trozos y tritura otra vez.",
+   "Incorpora el chocolate fundido y ve añadiendo la bebida de soja hasta lograr la textura que te guste (al enfriar espesa).",
+   "Reparte en cuencos y deja en la nevera al menos dos horas."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "chocolate-negro",
+    "quantity": "120 g"
+   },
+   {
+    "ingredient_id": "tofu",
+    "quantity": "250 g",
+    "note": "sedoso o blando"
+   },
+   {
+    "ingredient_id": "cacao-polvo",
+    "quantity": "5 g"
+   },
+   {
+    "ingredient_id": "platano",
+    "quantity": "1",
+    "note": "unos 140 g"
+   },
+   {
+    "ingredient_id": "bebida-soja",
+    "quantity": "50 ml"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "1/2 cdta"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 pizca"
+   }
+  ]
+ },
+ {
+  "id": "tarta-de-queso-ligera",
+  "title_es": "Tarta de queso ligera",
+  "summary": "Tarta de queso al horno con queso fresco batido y yogur: cremosa y mucho más ligera que la clásica.",
+  "minutes": 60,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 8,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Past%C3%ADs_de_formatge_2.jpg/960px-Past%C3%ADs_de_formatge_2.jpg",
+  "image_credit": "Manel Zaera · CC BY-SA 2.0 · Wikimedia Commons",
+  "source_name": "Trendencias",
+  "source_url": "https://www.trendencias.com/gourmet/tarta-queso-ligera-tarta-que-pesa-todas",
+  "steps": [
+   "Precalienta el horno a 180 °C y forra la base de un molde desmontable de unos 22 cm; engrasa los bordes.",
+   "Bate los huevos y las claras con el azúcar (o edulcorante) hasta que espumen.",
+   "Añade la sal, la vainilla, la ralladura de limón, el queso fresco batido y los yogures escurridos y bate un poco más.",
+   "Incorpora la maicena y mezcla con suavidad hasta que no haya grumos.",
+   "Vierte en el molde y hornea 40-55 minutos; si se dora demasiado, tápala con papel de aluminio. Debe quedar casi cuajada en el centro.",
+   "Deja enfriar, desmolda y sírvela fría con un poco de mermelada si quieres."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "huevo",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "clara-huevo",
+    "quantity": "3"
+   },
+   {
+    "ingredient_id": "azucar",
+    "quantity": "40 g",
+    "note": "o edulcorante"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 pizca"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1",
+    "note": "solo la ralladura"
+   },
+   {
+    "ingredient_id": "queso-fresco-batido",
+    "quantity": "500 g",
+    "note": "desnatado"
+   },
+   {
+    "ingredient_id": "yogur-natural",
+    "quantity": "500 g"
+   },
+   {
+    "ingredient_id": "maicena",
+    "quantity": "60 g"
+   },
+   {
+    "ingredient_id": "mermelada",
+    "quantity": "al gusto",
+    "note": "de fresa",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "helado-de-platano",
+  "title_es": "Helado de plátano (nice cream)",
+  "summary": "Plátano maduro congelado y triturado con un poco de crema de cacahuete: cremoso como un helado y sin azúcar.",
+  "minutes": 10,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Homemade_raw_vegan_banana_ice_cream_%287440234274%29.jpg",
+  "image_credit": "Lablascovegmenu from London · CC BY 2.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/helado-cremoso-de-platano-con-tan-solo-dos-ingredientes-receta",
+  "steps": [
+   "Usa plátanos bien maduros (con manchas): cuanto más maduros, más dulce queda.",
+   "Pélalos, córtalos en rodajas y congélalos en una bolsa o táper al menos dos horas.",
+   "Tritura las rodajas congeladas en una batidora potente o procesador a golpes cortos, rascando las paredes, hasta que empiecen a estar cremosas.",
+   "Añade la crema de cacahuete y tritura un poco más hasta integrarla. Sirve al momento."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "platano",
+    "quantity": "2",
+    "note": "maduros, congelados"
+   },
+   {
+    "ingredient_id": "crema-cacahuete",
+    "quantity": "20 ml",
+    "note": "100 % cacahuete"
+   }
+  ]
+ },
+ {
+  "id": "compota-de-manzana",
+  "title_es": "Compota de manzana sin azúcar",
+  "summary": "Manzana cocida a fuego lento con canela, limón y jengibre. Vale de postre o para acompañar.",
+  "minutes": 25,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Apple-sauce-544676.jpg/960px-Apple-sauce-544676.jpg",
+  "image_credit": "Taken · CC0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-vegetarianas/compota-manzana-azucar-receta-nutritiva-calorias",
+  "steps": [
+   "Pela las manzanas, quítales el corazón y córtalas en trozos.",
+   "Ponlas en un cazo con el zumo y la ralladura del limón, un chorrito de agua, la canela y el jengibre.",
+   "Tapa y cocina a fuego bajo unos 20 minutos, hasta que la fruta esté muy tierna.",
+   "Si la quieres más fina, aplástala con un tenedor. Sírvela templada o fría."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "manzana",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "canela",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "jengibre-molido",
+    "quantity": "1/2 cdta"
+   },
+   {
+    "ingredient_id": "agua",
+    "quantity": "1 chorrito"
+   }
+  ]
+ },
+ {
+  "id": "galletas-de-avena-y-platano",
+  "title_es": "Galletas de avena y plátano",
+  "summary": "Galletas veganas sin azúcar: plátano chafado, avena y canela, con pipas por encima.",
+  "minutes": 35,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/091223_galletas_de_avena.JPG/960px-091223_galletas_de_avena.JPG",
+  "image_credit": "Luisfi · CC BY 3.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/galletas-avena-platano-receta-vegana-expres-dos-ingredientes",
+  "steps": [
+   "Precalienta el horno a 180 °C.",
+   "Chafa los plátanos con un tenedor hasta hacer un puré.",
+   "Añade la avena, el lino molido y la canela y mezcla bien.",
+   "Con dos cucharas forma montoncitos redondos sobre una bandeja con papel y pega unas pipas de calabaza encima.",
+   "Hornea 20 minutos, apaga y déjalas 5 minutos más dentro. Deja que se enfríen fuera."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "platano",
+    "quantity": "2",
+    "note": "maduros"
+   },
+   {
+    "ingredient_id": "copos-avena",
+    "quantity": "250 g"
+   },
+   {
+    "ingredient_id": "semilla-lino",
+    "quantity": "10 g",
+    "note": "molido"
+   },
+   {
+    "ingredient_id": "canela",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "semillas-variadas",
+    "quantity": "10 g",
+    "note": "pipas de calabaza"
+   }
+  ]
+ },
+ {
+  "id": "bolitas-energeticas-de-frutos-secos",
+  "title_es": "Bolitas energéticas de fruta seca y frutos secos",
+  "summary": "Bocados sin horno de dátiles, frutos secos, muesli y coco. Perfectos antes o después de entrenar.",
+  "minutes": 15,
+  "difficulty": "sencilla",
+  "meal": "snack",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida",
+   "para-dejar-hecho"
+  ],
+  "servings": 10,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Energy_Balls_%28Unsplash%29.jpg/960px-Energy_Balls_%28Unsplash%29.jpg",
+  "image_credit": "Toa Heftiba heftiba · CC0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetario/bolitas-energeticas-frutas-frutos-secos-canela-coco-receta-facil-rapida-horno",
+  "steps": [
+   "Si la fruta seca está muy dura, hidrátala 10 minutos en agua caliente y sécala.",
+   "Tritura los frutos secos en un robot sin pasarte (no queremos que suelten aceite) y resérvalos.",
+   "Tritura la fruta seca hasta formar una pasta pegajosa.",
+   "Vuelve a echar los frutos secos y añade el muesli, la sal, las semillas y la canela; tritura hasta que la masa se pueda moldear.",
+   "Forma bolitas con las manos y rebózalas en coco rallado. Guárdalas en la nevera en un recipiente cerrado."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "almendra",
+    "quantity": "100 g",
+    "note": "o frutos secos variados"
+   },
+   {
+    "ingredient_id": "datil",
+    "quantity": "175 g",
+    "note": "o mezcla de fruta seca: orejones, pasas, higos"
+   },
+   {
+    "ingredient_id": "cereales-desayuno",
+    "quantity": "75 g",
+    "note": "muesli"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 pizca"
+   },
+   {
+    "ingredient_id": "semillas-variadas",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "canela",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "coco-rallado",
+    "quantity": "para rebozar"
+   }
+  ]
+ },
+ {
+  "id": "trufas-de-datiles-y-cacao",
+  "title_es": "Trufas de dátiles y cacao",
+  "summary": "Trufas veganas sin azúcar añadido hechas con dátiles, almendra y cacao puro.",
+  "minutes": 25,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 8,
+  "protein_g": null,
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/ChocolateTruffles.jpg",
+  "image_credit": "Monica Halberg · Public domain · Wikimedia Commons",
+  "source_name": "Vitónica",
+  "source_url": "https://www.vitonica.com/recetas-saludables/trufas-de-chocolate-veganas-receta-saludable-para-san-valentin",
+  "steps": [
+   "Trocea los dátiles sin hueso y ponlos en una picadora.",
+   "Añade la almendra, el café, la sal, la vainilla y el cacao y tritura hasta tener una masa homogénea.",
+   "Agrega un chorrito de agua o zumo de naranja y tritura de nuevo hasta que la masa sea húmeda y maleable.",
+   "Coge porciones pequeñas, forma bolitas y rebózalas en cacao, coco o frutos secos picados.",
+   "Puedes tomarlas ya o dejarlas endurecer en la nevera."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "datil",
+    "quantity": "160 g",
+    "note": "sin hueso"
+   },
+   {
+    "ingredient_id": "almendra",
+    "quantity": "80 g",
+    "note": "cruda laminada"
+   },
+   {
+    "ingredient_id": "cafe",
+    "quantity": "1/2 cdta",
+    "note": "soluble descafeinado"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 pizca"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "unas gotas"
+   },
+   {
+    "ingredient_id": "cacao-polvo",
+    "quantity": "20 g",
+    "note": "y un poco más para rebozar"
+   },
+   {
+    "ingredient_id": "zumo-naranja",
+    "quantity": "1 chorrito",
+    "note": "o agua"
+   },
+   {
+    "ingredient_id": "coco-rallado",
+    "quantity": "para rebozar",
+    "optional": true
+   },
+   {
+    "ingredient_id": "pistacho",
+    "quantity": "para rebozar",
+    "note": "picados",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "pudin-de-chia-chocolate-y-yogur",
+  "title_es": "Pudin de chía, chocolate y yogur",
+  "summary": "Capas de chía al cacao y yogur griego con fruta: postre o desayuno que se deja preparado.",
+  "minutes": 15,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie"
+  ],
+  "servings": 1,
+  "protein_g": null,
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Chia_Pudding.PNG",
+  "image_credit": "Sarahchoe · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/como-preparar-semillas-de-chia-receta-de-pudding-de-chia-y-chocolate-con-yogur",
+  "steps": [
+   "Mezcla las semillas de chía con el cacao en un cuenco.",
+   "Añade la leche y bate con unas varillas hasta que no queden grumos; endulza si quieres.",
+   "Espera 10 minutos, remueve otra vez, tapa y deja en la nevera al menos 1 hora (o toda la noche).",
+   "Bate el yogur escurrido hasta dejarlo cremoso.",
+   "Monta en un vaso: mitad de la chía, el yogur y el resto de la chía. Corona con fruta."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "chia",
+    "quantity": "20 g"
+   },
+   {
+    "ingredient_id": "cacao-polvo",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "leche",
+    "quantity": "125 ml",
+    "note": "o bebida vegetal"
+   },
+   {
+    "ingredient_id": "edulcorante",
+    "quantity": "al gusto",
+    "optional": true
+   },
+   {
+    "ingredient_id": "yogur-griego",
+    "quantity": "45 g"
+   },
+   {
+    "ingredient_id": "frutos-rojos-congelados",
+    "quantity": "al gusto",
+    "note": "o fruta fresca"
+   }
+  ]
+ },
+ {
+  "id": "pastel-de-chocolate-proteico-al-microondas",
+  "title_es": "Pastel de chocolate proteico al microondas",
+  "summary": "Pastel de plátano, cacao y proteína en polvo hecho en 10 minutos de microondas, con cobertura de chocolate negro.",
+  "minutes": 30,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 8,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Chocolate_Cake_Flourless_%281%29.jpg/960px-Chocolate_Cake_Flourless_%281%29.jpg",
+  "image_credit": "CdnStar · Public domain · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/pastel-chocolate-proteico-microondas-receta-gluten-azucar-anadido",
+  "steps": [
+   "Tritura los plátanos troceados con el yogur escurrido; añade los huevos y la vainilla y tritura un poco más.",
+   "Incorpora el cacao tamizado, la levadura, la proteína en polvo y la almendra molida y tritura hasta tener una masa sin grumos.",
+   "Pásala a un molde apto para microondas de 18-20 cm y cuece a máxima potencia unos 10 minutos; comprueba con un palillo que el centro está cuajado.",
+   "Deja templar, desmolda y enfría sobre una rejilla.",
+   "Funde el chocolate con el aceite de coco, cubre el pastel y deja que se asiente."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "platano",
+    "quantity": "400 g",
+    "note": "pelado"
+   },
+   {
+    "ingredient_id": "yogur-natural",
+    "quantity": "100 g",
+    "note": "o queso fresco batido"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "3"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "proteina-whey",
+    "quantity": "60 g"
+   },
+   {
+    "ingredient_id": "almendra-molida",
+    "quantity": "20 g"
+   },
+   {
+    "ingredient_id": "levadura-quimica",
+    "quantity": "4 g"
+   },
+   {
+    "ingredient_id": "cacao-polvo",
+    "quantity": "30 g"
+   },
+   {
+    "ingredient_id": "chocolate-negro",
+    "quantity": "80 g"
+   },
+   {
+    "ingredient_id": "aceite-coco",
+    "quantity": "10 ml"
+   }
+  ]
+ },
+ {
+  "id": "sorbete-de-mango-y-platano",
+  "title_es": "Sorbete de mango y plátano",
+  "summary": "Fruta congelada triturada con un chorrito de leche y chocolate negro picado por encima.",
+  "minutes": 10,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mango_sorbet.jpg/960px-Mango_sorbet.jpg",
+  "image_credit": "stu_spivack · CC BY-SA 2.0 · Wikimedia Commons",
+  "source_name": "Vitónica",
+  "source_url": "https://www.vitonica.com/recetas-saludables/sorbete-de-mango-y-banana-receta-salubdable",
+  "steps": [
+   "Pela el mango y los plátanos, córtalos en trozos de unos 2 cm y congélalos extendidos en una bandeja.",
+   "Pon la fruta congelada en una batidora potente con la leche.",
+   "Tritura hasta obtener una crema homogénea.",
+   "Sirve en copas con el chocolate negro picado por encima."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "mango",
+    "quantity": "1",
+    "note": "mediano"
+   },
+   {
+    "ingredient_id": "platano",
+    "quantity": "2",
+    "note": "pequeños"
+   },
+   {
+    "ingredient_id": "leche",
+    "quantity": "2 cdas",
+    "note": "semidesnatada"
+   },
+   {
+    "ingredient_id": "chocolate-negro",
+    "quantity": "1/2 tableta pequeña",
+    "note": "picado"
+   }
+  ]
+ },
+ {
+  "id": "minicrumbles-de-manzana-y-frutos-rojos",
+  "title_es": "Minicrumbles de manzana y frambuesa",
+  "summary": "Crumble individual de manzana y frambuesas con cobertura de avena y almendra, sin azúcar ni mantequilla.",
+  "minutes": 50,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Apple_and_raspberry_crumble_%286858357082%29.jpg/960px-Apple_and_raspberry_crumble_%286858357082%29.jpg",
+  "image_credit": "James Petts from London, England · CC BY-SA 2.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/minicrumbles-frutos-rojos-receta-azucar-mantequilla-miriam-garcia",
+  "steps": [
+   "Prepara la cobertura mezclando en un bol los copos de avena, la almendra laminada, 125 g de harina integral, el edulcorante, la canela, la levadura, la sal y el aceite hasta que quede una masa desmigada.",
+   "Pela las manzanas y córtalas en dados pequeños. Mézclalas con el zumo de limón, 30 g de harina integral, un poco de edulcorante y la vainilla.",
+   "Añade las frambuesas con cuidado y reparte la fruta en 6 ramequines hasta 3/4 de su altura.",
+   "Cubre con la cobertura, presionando ligeramente.",
+   "Hornea a 180 °C unos 35 minutos, hasta que la fruta esté hecha y la superficie dorada."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "manzana",
+    "quantity": "6"
+   },
+   {
+    "ingredient_id": "frambuesa",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "25 ml",
+    "note": "zumo"
+   },
+   {
+    "ingredient_id": "harina-integral",
+    "quantity": "155 g",
+    "note": "30 g para la fruta y 125 g para la cobertura"
+   },
+   {
+    "ingredient_id": "edulcorante",
+    "quantity": "al gusto",
+    "note": "estevia"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "unas gotas"
+   },
+   {
+    "ingredient_id": "copos-avena",
+    "quantity": "175 g"
+   },
+   {
+    "ingredient_id": "almendra",
+    "quantity": "30 g",
+    "note": "laminada"
+   },
+   {
+    "ingredient_id": "canela",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "levadura-quimica",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 pizca"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "100 g"
+   }
+  ]
+ },
+ {
+  "id": "bizcocho-de-zanahoria-y-frutos-secos",
+  "title_es": "Bizcocho de zanahoria y frutos secos sin azúcar",
+  "summary": "Bizcocho tipo carrot cake sin harina: zanahoria rallada, avellana y almendra molidas y especias.",
+  "minutes": 50,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 8,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/0112_Karottenkuchen%2C_ciasto_marchwiowe.JPG/960px-0112_Karottenkuchen%2C_ciasto_marchwiowe.JPG",
+  "image_credit": "Silar · CC BY-SA 3.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/bizcocho-sin-azucar-de-zanahoria-avellana-y-almendra-receta-fitness-saludable",
+  "steps": [
+   "Precalienta el horno a 180 °C y prepara un molde rectangular de unos 20 cm.",
+   "Ralla las zanahorias (240 g) y mézclalas con el zumo de medio limón.",
+   "Bate los huevos enteros con la vainilla; si estás empezando con este tipo de bizcochos, añade algo de edulcorante.",
+   "Incorpora la avellana y la almendra molidas, la canela, el jengibre, el bicarbonato y la sal; luego la zanahoria.",
+   "Monta las dos claras a punto de nieve e intégralas con movimientos envolventes.",
+   "Pasa al molde y hornea unos 35-40 minutos, hasta que un palillo salga limpio."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "240 g"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "clara-huevo",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "avellana",
+    "quantity": "80 g",
+    "note": "molida"
+   },
+   {
+    "ingredient_id": "almendra-molida",
+    "quantity": "70 g"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "canela",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "jengibre-molido",
+    "quantity": "1/2 cdta"
+   },
+   {
+    "ingredient_id": "bicarbonato",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 pizca"
+   },
+   {
+    "ingredient_id": "edulcorante",
+    "quantity": "al gusto",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "flan-proteico-de-vainilla",
+  "title_es": "Flan proteico de vainilla",
+  "summary": "Flan al horno con claras y proteína whey de vainilla: mucha proteína y muy pocas calorías.",
+  "minutes": 50,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Flan_Potes_3.jpg/960px-Flan_Potes_3.jpg",
+  "image_credit": "Larra Jungle Princess from Kuala Lumpur, Malaysia · CC BY 2.0 · Wikimedia Commons",
+  "source_name": "Vitónica",
+  "source_url": "https://www.vitonica.com/recetas-saludables/flan-fitness-de-huevo-y-vainilla",
+  "steps": [
+   "Precalienta el horno a 200 °C.",
+   "Bate todos los ingredientes juntos hasta tener una mezcla homogénea.",
+   "Reparte en flaneras individuales (o una grande).",
+   "Colócalas en una bandeja con agua hasta media altura y hornea al baño maría unos 40 minutos, hasta que al pinchar salgan cuajados.",
+   "Deja enfriar y refrigera unas 3 horas antes de tomar."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "proteina-whey",
+    "quantity": "2 cacitos",
+    "note": "sabor vainilla"
+   },
+   {
+    "ingredient_id": "leche-desnatada",
+    "quantity": "250 ml",
+    "note": "o bebida de soja"
+   },
+   {
+    "ingredient_id": "clara-huevo",
+    "quantity": "10"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "edulcorante",
+    "quantity": "al gusto",
+    "note": "estevia"
+   }
+  ]
+ },
+ {
+  "id": "helado-de-cerezas-y-yogur",
+  "title_es": "Helado de cerezas y yogur",
+  "summary": "Dos ingredientes congelados y un procesador: helado cremoso de cereza listo al momento.",
+  "minutes": 10,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 3,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Gelato_alle_ciliegie.jpg/960px-Gelato_alle_ciliegie.jpg",
+  "image_credit": "DinaBenedettoFerrandina · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/helado-de-cerezas-y-yogur-receta-facil-y-ligera-solo-con-dos-ingredientes",
+  "steps": [
+   "Lava y deshuesa las cerezas y congélalas.",
+   "Congela también el yogur.",
+   "Tritura ambos congelados en un procesador de alimentos hasta que quede un helado cremoso.",
+   "Sirve enseguida."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "cereza",
+    "quantity": "500 g"
+   },
+   {
+    "ingredient_id": "yogur-natural",
+    "quantity": "1 (125 g)"
+   }
+  ]
+ },
+ {
+  "id": "mousse-de-fresas-y-queso-fresco",
+  "title_es": "Mousse de fresas y queso fresco",
+  "summary": "Fresas trituradas con queso fresco batido y cuajadas con agar-agar. Ligera y con proteína.",
+  "minutes": 140,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Strawberry_Mousse.jpg/960px-Strawberry_Mousse.jpg",
+  "image_credit": "Arkashis Das · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/mousse-fresas-queso-fresco-postre-facil-rapido-saludable-que-gusta-a-todo-mundo",
+  "steps": [
+   "Lava las fresas, quítales el rabito y trocéalas.",
+   "Tritúralas hasta tener un puré fino.",
+   "Añade el queso fresco batido escurrido y la vainilla y tritura un poco más.",
+   "Mezcla con el agar-agar y calienta en un cazo a fuego suave justo hasta que hierva, removiendo.",
+   "Reparte en vasitos, deja templar y refrigera al menos dos horas."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "fresa",
+    "quantity": "500 g"
+   },
+   {
+    "ingredient_id": "queso-fresco-batido",
+    "quantity": "500 g",
+    "note": "desnatado"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "agar-agar",
+    "quantity": "2 g"
+   }
+  ]
+ },
+ {
+  "id": "bizcocho-de-calabaza",
+  "title_es": "Bizcocho de calabaza sin azúcar",
+  "summary": "Bizcocho tierno de calabaza asada, naranja, almendra y especias de otoño.",
+  "minutes": 85,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 8,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bizcocho_de_Calabaza_con_Harina_Integral_y_Azucar_Moreno.jpg/960px-Bizcocho_de_Calabaza_con_Harina_Integral_y_Azucar_Moreno.jpg",
+  "image_credit": "Javier Lastras · CC BY 2.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/videos-recetas/bizcocho-calabaza-azucar-capricho-saludable-para-disfrutar-remordimientos-receta-video-incluido",
+  "steps": [
+   "Pela la calabaza, córtala en dados y ásala a 200 °C unos 10-15 minutos, hasta que esté tierna.",
+   "Tritúrala y separa 300 g de puré.",
+   "Mezcla el puré con el zumo y la ralladura de media naranja, el aceite, el edulcorante y los huevos.",
+   "Añade la almendra molida, la harina, la canela, el jengibre, la levadura y una pizca de sal.",
+   "Vierte en un molde y hornea a 180 °C unos 40-50 minutos, hasta que un palillo salga casi limpio."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "calabaza",
+    "quantity": "300 g",
+    "note": "en puré (asada)"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "3"
+   },
+   {
+    "ingredient_id": "naranja",
+    "quantity": "1/2"
+   },
+   {
+    "ingredient_id": "almendra-molida",
+    "quantity": "75 g"
+   },
+   {
+    "ingredient_id": "harina-trigo",
+    "quantity": "150 g"
+   },
+   {
+    "ingredient_id": "canela",
+    "quantity": "1/2 cdta"
+   },
+   {
+    "ingredient_id": "jengibre-molido",
+    "quantity": "1/2 cdta"
+   },
+   {
+    "ingredient_id": "levadura-quimica",
+    "quantity": "15 g"
+   },
+   {
+    "ingredient_id": "aceite-girasol",
+    "quantity": "50 ml"
+   },
+   {
+    "ingredient_id": "edulcorante",
+    "quantity": "50 g",
+    "note": "eritritol"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 pizca"
+   }
+  ]
+ },
+ {
+  "id": "cookies-de-avena-y-chocolate-negro",
+  "title_es": "Cookies de avena, almendra y chocolate negro",
+  "summary": "Cookies con harina de almendra y avena, aceite de coco, miel y trozos de chocolate negro.",
+  "minutes": 25,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 10,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Oatmeal_chocolate_chip_cookies%2C_December_2009.jpg/960px-Oatmeal_chocolate_chip_cookies%2C_December_2009.jpg",
+  "image_credit": "jenny cu · CC BY 2.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/las-cookies-de-chocolate-mas-saludables-del-mundo",
+  "steps": [
+   "Mezcla en un bol la almendra molida, la harina de avena, el bicarbonato y la sal.",
+   "Funde el aceite de coco (solo que se derrita) y mézclalo con la miel y la vainilla.",
+   "Une ambas mezclas y añade el chocolate picado en trocitos.",
+   "Deja la masa una hora en la nevera para que se pueda manejar.",
+   "Forma bolitas, aplánalas sobre una bandeja con papel y hornea a 180 °C unos 10 minutos. Deja que se enfríen en la bandeja."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "almendra-molida",
+    "quantity": "75 g",
+    "note": "harina de almendra"
+   },
+   {
+    "ingredient_id": "harina-avena",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "bicarbonato",
+    "quantity": "1/2 cdta"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 pizca"
+   },
+   {
+    "ingredient_id": "aceite-coco",
+    "quantity": "60 g"
+   },
+   {
+    "ingredient_id": "miel",
+    "quantity": "60 g"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "chocolate-negro",
+    "quantity": "90 g"
+   }
+  ]
+ },
+ {
+  "id": "polos-de-platano-y-chocolate",
+  "title_es": "Polos de plátano y chocolate",
+  "summary": "Medio plátano congelado bañado en crema de cacahuete y chocolate negro con crocanti.",
+  "minutes": 5,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/FrozenBanana.JPG",
+  "image_credit": "Aliceofhearts · Public domain · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/polos-platano-chocolate-cinco-minutos-receta-ideal-para-refrescarse-forma-saludable",
+  "steps": [
+   "Pela los plátanos, córtalos por la mitad y clava un palito en cada trozo. Congélalos en una bandeja.",
+   "Báñalos en crema de cacahuete (ayúdate de una cuchara) y vuelve a congelarlos sobre papel de horno.",
+   "Funde el chocolate en un vaso alto y estrecho.",
+   "Moja cada polo en el chocolate, escurre y reboza enseguida en crocanti. Tómalos al momento o guárdalos congelados."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "platano",
+    "quantity": "3"
+   },
+   {
+    "ingredient_id": "crema-cacahuete",
+    "quantity": "al gusto",
+    "note": "100 % cacahuete"
+   },
+   {
+    "ingredient_id": "chocolate-negro",
+    "quantity": "150 g"
+   },
+   {
+    "ingredient_id": "crocanti",
+    "quantity": "25 g",
+    "note": "o almendra picada"
+   }
+  ]
+ },
+ {
+  "id": "sorbete-de-pina",
+  "title_es": "Sorbete de piña",
+  "summary": "Piña congelada triturada con agua de coco y un toque de limón: sin azúcar y sin heladera.",
+  "minutes": 15,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Pineapple_sorbet_%285983416865%29.jpg/960px-Pineapple_sorbet_%285983416865%29.jpg",
+  "image_credit": "jules · CC BY 2.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/sorbete-pina-coco-receta-helado-saludable-heladera-super-refrescante-dos-ingredientes",
+  "steps": [
+   "Pela la piña, córtala en dados pequeños (unos 700 g) y congélala en una bolsa al menos dos horas, mejor de un día para otro.",
+   "Si los dados se han pegado en bloque, pásalos un momento bajo el grifo para separarlos.",
+   "Tritúralos en una batidora potente, removiendo si se atascan las cuchillas.",
+   "Añade el agua de coco poco a poco hasta tener textura de sorbete y termina con ralladura de limón y unas hojas de albahaca."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "pina",
+    "quantity": "700 g",
+    "note": "pelada"
+   },
+   {
+    "ingredient_id": "agua-coco-clasicasc",
+    "quantity": "150 ml"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1",
+    "note": "ralladura"
+   },
+   {
+    "ingredient_id": "albahaca",
+    "quantity": "2 hojas",
+    "optional": true
+   },
+   {
+    "ingredient_id": "curcuma",
+    "quantity": "1 pizca",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "helado-de-mango-y-platano",
+  "title_es": "Helado de mango y plátano",
+  "summary": "Helado cremoso de fruta congelada y queso crema, sin heladera ni azúcar añadido.",
+  "minutes": 30,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Mango_gelato_%289368461646%29.jpg/960px-Mango_gelato_%289368461646%29.jpg",
+  "image_credit": "Ruth Hartnup from Vancouver, Canada · CC BY 2.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/postre-saludable-definitivo-horno-para-vencer-a-ola-calor-helado-facil-mango-platano-heladera-azucar-anadido",
+  "steps": [
+   "Trocea el plátano y el mango y congélalos.",
+   "Ponlos en un procesador con un chorrito de leche y el limón y tritura en tandas cortas, rascando las paredes.",
+   "Añade el queso crema y sigue triturando hasta tener una crema todavía algo granulosa.",
+   "Incorpora la vainilla y da unos golpes más hasta que quede cremoso. Sirve al momento o congela un rato."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "platano",
+    "quantity": "160 g",
+    "note": "congelado"
+   },
+   {
+    "ingredient_id": "mango",
+    "quantity": "240 g",
+    "note": "congelado"
+   },
+   {
+    "ingredient_id": "leche",
+    "quantity": "15 ml"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1 chorrito",
+    "note": "zumo"
+   },
+   {
+    "ingredient_id": "vainilla",
+    "quantity": "1 pizca",
+    "note": "en polvo",
+    "optional": true
+   },
+   {
+    "ingredient_id": "queso-crema",
+    "quantity": "100 g"
+   }
+  ]
+ },
+ {
+  "id": "macedonia-con-crema-de-yogur",
+  "title_es": "Macedonia con crema de yogur y menta",
+  "summary": "Fruta de temporada sobre una crema de yogur griego infusionada con menta, con nueces.",
+  "minutes": 20,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Joghurt_mit_frischen_Fr%C3%BCchten_August_2012.JPG/960px-Joghurt_mit_frischen_Fr%C3%BCchten_August_2012.JPG",
+  "image_credit": "4028mdk09 · CC BY-SA 3.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/macedonia-frutas-verano-crema-yogur-receta-facil-rapida-como-saludable-refrescante",
+  "steps": [
+   "Calienta la leche con las hojas de menta; cuando hierva, apaga, tapa y deja infusionar 15 minutos.",
+   "Retira la menta, mezcla la leche con el yogur y enfría en la nevera.",
+   "Justo antes de servir, lava y trocea la fruta quitando los huesos.",
+   "Pon una base de crema de yogur en cada plato, la fruta encima y unas nueces. Decora con menta."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "leche",
+    "quantity": "125 ml"
+   },
+   {
+    "ingredient_id": "hierbabuena",
+    "quantity": "12 hojas",
+    "note": "menta fresca"
+   },
+   {
+    "ingredient_id": "yogur-griego",
+    "quantity": "175 g"
+   },
+   {
+    "ingredient_id": "albaricoque",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "melocoton",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "ciruela-pasa",
+    "quantity": "2",
+    "note": "o ciruelas frescas",
+    "optional": true
+   },
+   {
+    "ingredient_id": "melon",
+    "quantity": "100 g"
+   },
+   {
+    "ingredient_id": "nuez",
+    "quantity": "6"
+   }
+  ]
+ },
+ {
+  "id": "tarta-de-yogur-y-queso-con-amapola",
+  "title_es": "Tarta de yogur y queso fresco con amapola",
+  "summary": "Tarta horneada de yogur griego y queso fresco desnatado con limón y semillas de amapola.",
+  "minutes": 70,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 8,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Poppyseed-Cheesecake_%284492958314%29.jpg/960px-Poppyseed-Cheesecake_%284492958314%29.jpg",
+  "image_credit": "Katrin Gilger · CC BY-SA 2.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/tarta-yogur-griego-queso-fresco-desnatado-semillas-amapola-receta-ligera-para-darse-capricho",
+  "steps": [
+   "Precalienta el horno a 170 °C y forra un molde desmontable de unos 20 cm con papel de hornear.",
+   "Mezcla con varillas el yogur escurrido, el queso fresco batido y el edulcorante.",
+   "Añade los huevos, la vainilla, la ralladura de limón y la sal y bate hasta integrar.",
+   "Incorpora la maicena sin dejar grumos y, al final, las semillas de amapola.",
+   "Vierte en el molde, da unos golpecitos para quitar burbujas y hornea unos 50-60 minutos hasta que esté cuajada.",
+   "Deja enfriar del todo y refrigera antes de cortar."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "yogur-griego",
+    "quantity": "300 g"
+   },
+   {
+    "ingredient_id": "queso-fresco-batido",
+    "quantity": "500 g",
+    "note": "desnatado"
+   },
+   {
+    "ingredient_id": "edulcorante",
+    "quantity": "100 g",
+    "note": "eritritol"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "maicena",
+    "quantity": "40 g"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1",
+    "note": "ralladura"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "semilla-amapola",
+    "quantity": "20 g"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 pizca"
+   }
+  ]
+ },
+ {
+  "id": "bocaditos-helados-de-yogur-y-arandanos",
+  "title_es": "Bocaditos helados de yogur y arándanos",
+  "summary": "Placa congelada de yogur griego, arándanos y crema de cacahuete cortada en trocitos.",
+  "minutes": 10,
+  "difficulty": "sencilla",
+  "meal": "snack",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 1,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Yogurt_Bark.jpg/960px-Yogurt_Bark.jpg",
+  "image_credit": "Oatmealover · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/recetas-vegetarianas/bocaditos-helados-yogur-arandanos-snack-dulce-refrescante-para-picotear-rico-antioxidantes-proteinas",
+  "steps": [
+   "Mezcla el yogur con la mermelada baja en azúcar.",
+   "Añade los arándanos y la crema de cacahuete y remueve.",
+   "Extiende en un recipiente forrado con papel de horno y reparte más arándanos por encima.",
+   "Congela al menos 2 horas y corta en trozos para comer."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "yogur-griego",
+    "quantity": "125 g"
+   },
+   {
+    "ingredient_id": "arandano",
+    "quantity": "80 g"
+   },
+   {
+    "ingredient_id": "crema-cacahuete",
+    "quantity": "30 g"
+   },
+   {
+    "ingredient_id": "mermelada",
+    "quantity": "20 g",
+    "note": "de fresa, baja en azúcar"
+   }
+  ]
+ },
+ {
+  "id": "tarta-de-queso-en-vaso-al-microondas",
+  "title_es": "Tarta de queso en vaso al microondas",
+  "summary": "Tarta de queso individual con base de anacardos y dátiles, hecha en minutos en el microondas.",
+  "minutes": 10,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 3,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Cheesecake_in_a_jar.jpg/960px-Cheesecake_in_a_jar.jpg",
+  "image_credit": "Ritika j · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/videos-recetas/receta-tarta-queso-azucar-facil-rapida-lista-10-minutos-microondas-video-incluido",
+  "steps": [
+   "Tritura los anacardos con los dátiles y el aceite hasta formar una masa; repártela en el fondo de 3 vasos aptos para microondas y presiona.",
+   "Remueve el mascarpone, añade la leche y mezcla con varillas; incorpora la vainilla, el edulcorante y el huevo y bate.",
+   "Añade la harina de avena y mezcla hasta que no haya grumos.",
+   "Reparte el relleno en los vasos y cuécelos en el microondas a 600 W un minuto, y luego a golpes de 30 segundos vigilando que no rebosen, hasta que cuajen.",
+   "Deja enfriar y corona con frutos rojos chafados con chía."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "anacardo",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "datil",
+    "quantity": "30 g"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "10 ml"
+   },
+   {
+    "ingredient_id": "mascarpone",
+    "quantity": "225 g"
+   },
+   {
+    "ingredient_id": "leche",
+    "quantity": "75 ml"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "edulcorante",
+    "quantity": "al gusto",
+    "note": "gotas de estevia"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "harina-avena",
+    "quantity": "20 g"
+   },
+   {
+    "ingredient_id": "frutos-rojos-congelados",
+    "quantity": "70 g"
+   },
+   {
+    "ingredient_id": "chia",
+    "quantity": "10 g"
+   }
+  ]
+ },
+ {
+  "id": "manzanas-asadas-rellenas",
+  "title_es": "Manzanas asadas rellenas de dátiles y almendra",
+  "summary": "Manzanas al horno rellenas de dátiles, pasas, almendra y canela. Dulces sin azúcar añadido.",
+  "minutes": 45,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bratapfel_1.jpg/960px-Bratapfel_1.jpg",
+  "image_credit": "Geolina163 · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/receta-de-manzanas-asadas",
+  "steps": [
+   "Precalienta el horno a 175 °C.",
+   "Lava las manzanas y vacíales el corazón sin atravesar la base.",
+   "Pica los dátiles con las pasas y la almendra; añade las especias, un chorrito de vino dulce o zumo y, si quieres, algo de miel.",
+   "Rellena las manzanas y hazles un corte superficial alrededor de la piel para que no revienten.",
+   "Ponlas en una fuente con un poco de agua en el fondo y hornea 40-50 minutos, hasta que estén tiernas."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "manzana",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "datil",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "uva-pasa",
+    "quantity": "10"
+   },
+   {
+    "ingredient_id": "almendra",
+    "quantity": "30 g",
+    "note": "laminada"
+   },
+   {
+    "ingredient_id": "canela",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "semilla-hinojo",
+    "quantity": "1 pizca",
+    "note": "anís en grano",
+    "optional": true
+   },
+   {
+    "ingredient_id": "vino-jerez",
+    "quantity": "1 chorrito",
+    "note": "vino dulce, o zumo",
+    "optional": true
+   },
+   {
+    "ingredient_id": "miel",
+    "quantity": "al gusto",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "arroz-con-leche-sin-azucar",
+  "title_es": "Arroz con leche sin azúcar",
+  "summary": "El arroz con leche de siempre con leche desnatada, limón y canela, endulzado con estevia.",
+  "minutes": 90,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Postre_tradicional_de_arroz_con_leche%2C_municipio_de_Barrax_%28Albacete%2C_Espa%C3%B1a%29.jpg/960px-Postre_tradicional_de_arroz_con_leche%2C_municipio_de_Barrax_%28Albacete%2C_Espa%C3%B1a%29.jpg",
+  "image_credit": "Juan Emilio Prades Bel · CC BY 4.0 · Wikimedia Commons",
+  "source_name": "OKDiario",
+  "source_url": "https://okdiario.com/recetas/arroz-leche-sin-azucar-2762430",
+  "steps": [
+   "Si tienes tiempo, deja el arroz en remojo unas horas; después lávalo y escúrrelo.",
+   "Calienta 800 ml de leche con la piel de limón y la rama de canela a fuego lento unos 15 minutos y retira ambas.",
+   "Añade el arroz poco a poco removiendo con una cuchara de madera.",
+   "Cuece a fuego lento, removiendo de vez en cuando, hasta que el arroz esté meloso; añade el resto de leche si se queda seco.",
+   "Endulza con la estevia al final, deja reposar 10 minutos y sirve con canela en polvo."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "arroz",
+    "quantity": "120 g"
+   },
+   {
+    "ingredient_id": "leche-desnatada",
+    "quantity": "1 l"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1",
+    "note": "solo la piel"
+   },
+   {
+    "ingredient_id": "canela",
+    "quantity": "1 rama y un poco en polvo"
+   },
+   {
+    "ingredient_id": "edulcorante",
+    "quantity": "1 cda",
+    "note": "estevia"
+   }
+  ]
+ },
+ {
+  "id": "flan-de-huevo-al-microondas",
+  "title_es": "Flan de huevo al microondas",
+  "summary": "Flan sin azúcar con huevo, leche y vainilla, hecho en dos minutos en el microondas.",
+  "minutes": 3,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flan_Potes_4.jpg/960px-Flan_Potes_4.jpg",
+  "image_credit": "Larra Jungle Princess from Kuala Lumpur, Malaysia · CC BY 2.0 · Wikimedia Commons",
+  "source_name": "Vitónica",
+  "source_url": "https://www.vitonica.com/recetas-saludables/flan-azucar-microondas-solo-tres-ingredientes-receta-saludable-postre-para-preparar-dos-minutos",
+  "steps": [
+   "Bate el huevo con la leche hasta que quede homogéneo.",
+   "Aromatiza con vainilla o ralladura de cítricos y, si quieres, un poco de edulcorante.",
+   "Vierte la mitad en un recipiente individual apto para microondas ligeramente engrasado.",
+   "Cocina unos 2 minutos a máxima potencia y repite con el resto. Deja enfriar antes de desmoldar."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "huevo",
+    "quantity": "1",
+    "note": "M o L"
+   },
+   {
+    "ingredient_id": "leche",
+    "quantity": "120 ml",
+    "note": "o bebida vegetal sin azúcar"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "unas gotas"
+   },
+   {
+    "ingredient_id": "edulcorante",
+    "quantity": "al gusto",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "muffins-de-avena-y-crema-de-cacahuete",
+  "title_es": "Muffins de avena y crema de cacahuete",
+  "summary": "Muffins sin azúcar con avena, compota de manzana, crema de cacahuete, semillas y pistachos.",
+  "minutes": 40,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 12,
+  "protein_g": null,
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/CookbookRaisinOatmealMuffins.jpg",
+  "image_credit": "AlbertCahalan · Public domain · Wikimedia Commons",
+  "source_name": "Vitónica",
+  "source_url": "https://www.vitonica.com/recetas-saludables/muffins-fitness-avena-mantequilla-cacahuete-semillas-frutos-secos-receta-saludable",
+  "steps": [
+   "Precalienta el horno a 180 °C y engrasa bien una bandeja de 12 muffins (o usa silicona).",
+   "Bate los huevos con la leche, la compota de manzana, la crema de cacahuete y la vainilla.",
+   "Añade la avena, la sal, la levadura y la canela y mezcla.",
+   "Incorpora la chía, las semillas, los pistachos picados y las pasas.",
+   "Reparte en los moldes y hornea unos 25 minutos, hasta que estén dorados."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "huevo",
+    "quantity": "2",
+    "note": "L"
+   },
+   {
+    "ingredient_id": "leche",
+    "quantity": "350 ml",
+    "note": "o bebida vegetal"
+   },
+   {
+    "ingredient_id": "manzana",
+    "quantity": "125 ml",
+    "note": "en compota o puré sin azúcar"
+   },
+   {
+    "ingredient_id": "crema-cacahuete",
+    "quantity": "100 g"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "copos-avena",
+    "quantity": "280 g",
+    "note": "finos"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 pizca"
+   },
+   {
+    "ingredient_id": "levadura-quimica",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "canela",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "chia",
+    "quantity": "20 g"
+   },
+   {
+    "ingredient_id": "semillas-variadas",
+    "quantity": "30 g"
+   },
+   {
+    "ingredient_id": "pistacho",
+    "quantity": "30 g"
+   },
+   {
+    "ingredient_id": "uva-pasa",
+    "quantity": "30 g"
+   }
+  ]
+ },
+ {
+  "id": "pastel-de-manzana-avena-y-almendra",
+  "title_es": "Pastel de manzana, avena y almendra",
+  "summary": "Pastel muy jugoso de manzana rallada, con poca harina de avena y almendra, sin azúcar añadido.",
+  "minutes": 55,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Apple_cake.JPG/960px-Apple_cake.JPG",
+  "image_credit": "Quasipodo · CC BY-SA 3.0 · Wikimedia Commons",
+  "source_name": "Vitónica",
+  "source_url": "https://www.vitonica.com/recetas-saludables/pastel-fitness-manzana-avena-almendra-receta-saludable-azucar",
+  "steps": [
+   "Precalienta el horno a 180 °C y forra con papel un molde desmontable de 18-20 cm.",
+   "Pela y ralla las manzanas (unos 400 g) y mézclalas con un poco de zumo de limón.",
+   "Añade los huevos, la leche, la harina de avena, la almendra molida, la ralladura de limón, la canela y la levadura y bate hasta que quede homogéneo.",
+   "Vierte en el molde y cubre con almendras y canela.",
+   "Hornea 40-45 minutos y deja enfriar del todo: gana con unas horas de reposo."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "manzana",
+    "quantity": "4",
+    "note": "grandes"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "2",
+    "note": "L"
+   },
+   {
+    "ingredient_id": "leche",
+    "quantity": "120 ml",
+    "note": "o bebida vegetal"
+   },
+   {
+    "ingredient_id": "harina-avena",
+    "quantity": "30 g"
+   },
+   {
+    "ingredient_id": "almendra-molida",
+    "quantity": "30 g"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1",
+    "note": "ralladura y un poco de zumo"
+   },
+   {
+    "ingredient_id": "canela",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "levadura-quimica",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "almendra",
+    "quantity": "al gusto",
+    "note": "para cubrir"
+   }
+  ]
+ },
+ {
+  "id": "helado-de-chocolate-y-platano",
+  "title_es": "Helado de chocolate y plátano",
+  "summary": "Nice cream de chocolate: plátano congelado y cacao puro, nada más.",
+  "minutes": 15,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 3,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Chocolate_Banana_Ice_Cream_Recipe_By_Sonia_Goyal.jpg/960px-Chocolate_Banana_Ice_Cream_Recipe_By_Sonia_Goyal.jpg",
+  "image_credit": "Sonia Goyal Jaipur · CC BY-SA 2.0 · Wikimedia Commons",
+  "source_name": "Vitónica",
+  "source_url": "https://www.vitonica.com/recetas-saludables/helado-chocolate-cremoso-azucar-receta-saludable-vegana-solo-dos-ingredientes",
+  "steps": [
+   "Pela y trocea los plátanos maduros y congélalos al menos 2 horas.",
+   "Tritúralos en un procesador potente con el cacao y la vainilla, rascando las paredes, hasta que quede cremoso.",
+   "Añade trocitos de chocolate negro si quieres.",
+   "Sírvelo al momento o tras una hora en el congelador para poder hacer bolas."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "platano",
+    "quantity": "400 g",
+    "note": "pelado y congelado"
+   },
+   {
+    "ingredient_id": "cacao-polvo",
+    "quantity": "40 g"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "1/2 cdta",
+    "optional": true
+   },
+   {
+    "ingredient_id": "chocolate-negro",
+    "quantity": "al gusto",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "polos-de-mango-platano-y-frambuesa",
+  "title_es": "Polos de mango, plátano y frambuesa",
+  "summary": "Polos 100 % fruta con un fondo ácido de frambuesa y crema de mango y plátano.",
+  "minutes": 15,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Fruit_ice_lollies_%288588758339%29.jpg/960px-Fruit_ice_lollies_%288588758339%29.jpg",
+  "image_credit": "Lablascovegmenu from London · CC BY 2.0 · Wikimedia Commons",
+  "source_name": "Vitónica",
+  "source_url": "https://www.vitonica.com/recetas-saludables/polos-mango-platano-frambuesa-receta-saludable-azucar-para-refrescarte-ola-calor",
+  "steps": [
+   "Pela el mango, córtalo en dados y tritúralo hasta tener un puré fino.",
+   "Añade el plátano troceado y tritura un poco más.",
+   "Chafa las frambuesas con un poco de zumo de naranja hasta formar una salsa espesa.",
+   "Pon las frambuesas en el fondo de los moldes y rellena con el puré de mango y plátano.",
+   "Pon los palitos y congela al menos dos horas."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "mango",
+    "quantity": "1",
+    "note": "grande y maduro"
+   },
+   {
+    "ingredient_id": "platano",
+    "quantity": "1",
+    "note": "maduro"
+   },
+   {
+    "ingredient_id": "frambuesa",
+    "quantity": "80 g"
+   },
+   {
+    "ingredient_id": "zumo-naranja",
+    "quantity": "1 chorrito"
+   }
+  ]
+ },
+ {
+  "id": "pastel-de-chocolate-y-platano",
+  "title_es": "Pastel de chocolate y plátano sin gluten",
+  "summary": "Pastel de plátano, cacao y frutos secos molidos con alforfón. Sin azúcar añadido.",
+  "minutes": 50,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flourless_chocolate_cake.jpg/960px-Flourless_chocolate_cake.jpg",
+  "image_credit": "Paul Goyette · CC BY-SA 2.0 · Wikimedia Commons",
+  "source_name": "Vitónica",
+  "source_url": "https://www.vitonica.com/recetas-saludables/pastel-chocolate-platano-gluten-azucar-anadido-receta-desayuno-merienda-postre-saludable",
+  "steps": [
+   "Precalienta el horno a 180 °C y engrasa o forra un molde redondo de unos 20 cm.",
+   "Chafa los plátanos y mézclalos con los huevos, la leche y la vainilla hasta que no haya grumos.",
+   "Añade la avellana y la almendra molidas, la harina de trigo sarraceno, la canela, la levadura y el cacao y mezcla bien.",
+   "Pasa al molde y reparte chocolate negro picado por encima.",
+   "Hornea 30-35 minutos, hasta que un palillo salga limpio."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "platano",
+    "quantity": "250 g",
+    "note": "muy maduro, pelado"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "leche",
+    "quantity": "20 g"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "avellana",
+    "quantity": "75 g",
+    "note": "molida"
+   },
+   {
+    "ingredient_id": "almendra-molida",
+    "quantity": "75 g"
+   },
+   {
+    "ingredient_id": "harina-trigo-sarraceno",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "canela",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "levadura-quimica",
+    "quantity": "15 g"
+   },
+   {
+    "ingredient_id": "cacao-polvo",
+    "quantity": "30 g"
+   },
+   {
+    "ingredient_id": "chocolate-negro",
+    "quantity": "al gusto",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "helado-de-pina-y-coco",
+  "title_es": "Helado de piña y coco",
+  "summary": "Piña natural triturada con leche de coco y congelada: dos ingredientes y sabor tropical.",
+  "minutes": 15,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Pina_Colada_ice-cream.jpg/960px-Pina_Colada_ice-cream.jpg",
+  "image_credit": "Reema Jalihal · CC BY-SA 4.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/helado-cremoso-de-pina-y-coco-receta",
+  "steps": [
+   "Pela la piña y córtala en trozos pequeños (usa piña fresca, no en lata).",
+   "Tritúrala con la leche de coco unos minutos hasta tener un puré liso.",
+   "Pásalo a un recipiente y congela al menos 3 horas, removiendo con un tenedor cada 15 minutos para que no se formen cristales.",
+   "Si tienes heladera, basta con verter la mezcla y seguir sus instrucciones."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "pina",
+    "quantity": "1",
+    "note": "natural"
+   },
+   {
+    "ingredient_id": "leche-coco",
+    "quantity": "400 ml"
+   }
+  ]
+ },
+ {
+  "id": "crema-de-chocolate-aguacate-y-platano",
+  "title_es": "Crema de chocolate, aguacate y plátano",
+  "summary": "Crema de cacao endulzada con dátiles y plátano, con naranja y avellanas por encima.",
+  "minutes": 10,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Raw_Chocolate_Avocado_Pudding_%284475438434%29.jpg",
+  "image_credit": "Jennifer from Vancouver, Canada · CC BY 2.0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/crema-de-chocolate-aguacate-y-platano-con-datiles-receta-de-postre-para-permitirse-un-capricho",
+  "steps": [
+   "Saca la pulpa del aguacate (unos 200 g) y funde el chocolate.",
+   "Tritura el aguacate con los dátiles picados, el cacao, una pizca de sal, la vainilla y la ralladura y un poco de zumo de naranja.",
+   "Añade el plátano troceado y el chocolate fundido y tritura de nuevo.",
+   "Ve añadiendo la bebida de almendra hasta la textura que quieras y endulza con miel si hace falta.",
+   "Sirve en cuencos con grosellas o frutos rojos y avellanas picadas."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "aguacate",
+    "quantity": "200 g",
+    "note": "pulpa"
+   },
+   {
+    "ingredient_id": "datil",
+    "quantity": "40 g",
+    "note": "medjool"
+   },
+   {
+    "ingredient_id": "cacao-polvo",
+    "quantity": "25 g"
+   },
+   {
+    "ingredient_id": "platano",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "chocolate-negro",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "naranja",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "extracto-vainilla",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "bebida-almendra",
+    "quantity": "150 ml"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 pizca"
+   },
+   {
+    "ingredient_id": "miel",
+    "quantity": "al gusto",
+    "optional": true
+   },
+   {
+    "ingredient_id": "grosella",
+    "quantity": "al gusto",
+    "optional": true
+   },
+   {
+    "ingredient_id": "avellana",
+    "quantity": "al gusto",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "carpaccio-de-pina",
+  "title_es": "Carpaccio de piña con lima y coco",
+  "summary": "Láminas finísimas de piña con limón, un toque picante de chile y coco rallado. Listo en 5 minutos.",
+  "minutes": 5,
+  "difficulty": "sencilla",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ananas_Carpaccio.jpg/960px-Ananas_Carpaccio.jpg",
+  "image_credit": "Vojtěch Herrmann · CC0 · Wikimedia Commons",
+  "source_name": "Directo al Paladar",
+  "source_url": "https://www.directoalpaladar.com/postres/carpaccio-pina-postre-que-combina-sabor-dulce-acido-picante",
+  "steps": [
+   "Quita la base y la corona de la piña, pélala y córtala en rodajas muy finas (con mandolina si tienes); divide cada rodaja en cuatro.",
+   "Coloca las láminas en un plato formando una corona, solapándolas un poco.",
+   "Riega con el zumo de limón por todas partes y espolvorea una pizca de azúcar.",
+   "Deja reposar un par de minutos para que se forme un almíbar ligero con el propio jugo.",
+   "Termina con un poco de Tajín o chile en polvo y coco rallado por encima."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "pina",
+    "quantity": "1",
+    "note": "natural"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1",
+    "note": "zumo"
+   },
+   {
+    "ingredient_id": "azucar",
+    "quantity": "1 cdta",
+    "note": "opcional, se puede omitir",
+    "optional": true
+   },
+   {
+    "ingredient_id": "chile-polvo",
+    "quantity": "1 pizca",
+    "note": "Tajín o chile en polvo"
+   },
+   {
+    "ingredient_id": "coco-rallado",
+    "quantity": "al gusto"
+   }
+  ]
+ }
 ]

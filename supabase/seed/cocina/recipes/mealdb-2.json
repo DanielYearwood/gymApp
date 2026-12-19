@@ -1499,9 +1499,7 @@
   "minutes": 25,
   "difficulty": "sencilla",
   "meal": "comida",
-  "tags": [
-   "rapida"
-  ],
+  "tags": [],
   "servings": 2,
   "protein_g": null,
   "image_url": "https://www.themealdb.com/images/media/meals/1wj8w31763781990.jpg",
@@ -2327,7 +2325,7 @@
   "source_name": "TheMealDB",
   "source_url": "https://www.themealdb.com/meal/53152",
   "steps": [
-   "Escurre las alubias remojadas y cuécelas en 2 l de agua con 3 dientes de ajo enteros, el laurel y el tomillo unos 30 minutos o hasta que estén tiernas (con alubias de bote, sáltate este paso).",
+   "Escurre las alubias remojadas y cuécelas en 2 l de agua con 3 dientes de ajo enteros, el laurel y el tomillo unos 30 minutos o hasta que estén tiernas (con alubias de bote, sáltate este paso). Hiérvelas fuerte los primeros 10 minutos (las alubias secas lo necesitan para ser seguras) y luego baja el fuego.",
    "Dora el pan en dados con 2 cdas de aceite y el ajo restante; sácalo. Fríe el chorizo hasta que esté crujiente y resérvalo con el pan.",
    "Pocha la cebolla con otras 2 cdas de aceite 5 minutos, añade el pimentón, las alubias escurridas, el caldo y sal y cuece 5-10 minutos. Añade el perejil.",
    "Salpimienta la merluza y dórala con el aceite restante 3-5 minutos por el lado de la piel y otros 3-5 por el otro.",
@@ -2397,7 +2395,6 @@
   "difficulty": "sencilla",
   "meal": "comida",
   "tags": [
-   "sano",
    "rapida"
   ],
   "servings": 3,
@@ -3916,9 +3913,7 @@
   "minutes": 35,
   "difficulty": "sencilla",
   "meal": "comida",
-  "tags": [
-   "sano"
-  ],
+  "tags": [],
   "servings": 2,
   "protein_g": null,
   "image_url": "https://www.themealdb.com/images/media/meals/ji3mho1782499823.jpg",
