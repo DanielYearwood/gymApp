@@ -63,3 +63,10 @@ test("rankRecipes descarta las lejanas y ordena", () => {
   assert.deepEqual(out.map((x) => x.id), ["b", "a"]);
   assert.deepEqual(out[1].missing, ["limon"]);
 });
+
+test("un ingrediente repetido en la receta cuenta una vez", () => {
+  assert.deepEqual(scoreRecipe([r("patata"), r("huevo"), r("huevo")], new Set(["patata"]), staples), {
+    coverage: 0.5,
+    missing: ["huevo"],
+  });
+});

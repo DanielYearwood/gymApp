@@ -105,12 +105,16 @@ async function requireHousehold(): Promise<string> {
   return data.id;
 }
 
+/** Lo compartido se refresca solo: el otro puede estar cambiándolo desde su móvil. */
+const SHARED = { staleTime: 0, refetchOnWindowFocus: true, refetchInterval: 15_000 } as const;
+
 // ── Despensa ────────────────────────────────────────────────────────────────
 const PANTRY = ["cocina", "pantry"] as const;
 
 export function usePantry() {
   return useQuery({
     queryKey: PANTRY,
+    ...SHARED,
     queryFn: async (): Promise<string[]> => {
       const supabase = createClient();
       const { data, error } = await supabase.from("pantry_items").select("ingredient_id");
@@ -157,6 +161,7 @@ const SHOPPING = ["cocina", "shopping"] as const;
 export function useShopping() {
   return useQuery({
     queryKey: SHOPPING,
+    ...SHARED,
     queryFn: async (): Promise<ShoppingItem[]> => {
       const supabase = createClient();
       const { data, error } = await supabase
@@ -176,7 +181,12 @@ export type NewShoppingItem = {
   from_recipe_id?: string;
 };
 
-/** Añade a la lista. Lo que ya está pendiente (mismo ingrediente) no se duplica. */
+const lineKey = (ingredient: string, recipe?: string | null) => `${ingredient}|${recipe ?? ""}`;
+
+/**
+ * Añade a la lista y devuelve cuántas líneas son nuevas. El mismo ingrediente para la
+ * misma receta no se duplica; para otra receta sí entra, para no perder su cantidad.
+ */
 export function useAddShopping() {
   const qc = useQueryClient();
   return useMutation({
@@ -185,17 +195,21 @@ export function useAddShopping() {
       const supabase = createClient();
       const { data: open, error: e1 } = await supabase
         .from("shopping_items")
-        .select("ingredient_id")
+        .select("ingredient_id, from_recipe_id")
         .eq("done", false)
         .not("ingredient_id", "is", null);
       if (e1) throw e1;
-      const pending = new Set((open ?? []).map((r: { ingredient_id: string }) => r.ingredient_id));
-      const seen = new Set<string>();
+      const pending = new Set(
+        (open ?? []).map((r: { ingredient_id: string; from_recipe_id: string | null }) =>
+          lineKey(r.ingredient_id, r.from_recipe_id),
+        ),
+      );
       const rows = items
         .filter((i) => {
           if (!i.ingredient_id) return true;
-          if (pending.has(i.ingredient_id) || seen.has(i.ingredient_id)) return false;
-          seen.add(i.ingredient_id);
+          const key = lineKey(i.ingredient_id, i.from_recipe_id);
+          if (pending.has(key)) return false;
+          pending.add(key);
           return true;
         })
         .map((i) => ({
@@ -206,26 +220,41 @@ export function useAddShopping() {
           quantity: i.quantity ?? null,
           from_recipe_id: i.from_recipe_id ?? null,
         }));
-      for (const row of rows) {
-        const { error } = await supabase.from("shopping_items").insert(row);
-        // 23505: otro dispositivo lo añadió a la vez; ya está en la lista.
-        if (error && error.code !== "23505") throw error;
-      }
-      return rows.length;
+      const results = await Promise.all(rows.map((row) => supabase.from("shopping_items").insert(row)));
+      // 23505: otro dispositivo lo añadió a la vez; ya está en la lista.
+      const failed = results.find((r) => r.error && r.error.code !== "23505");
+      if (failed) throw failed.error;
+      return results.filter((r) => !r.error).length;
     },
-    onSuccess: () => qc.invalidateQueries({ queryKey: SHOPPING }),
+    onSettled: () => qc.invalidateQueries({ queryKey: SHOPPING }),
   });
 }
 
+/** Marca o desmarca líneas. Se ve al instante y se deshace si el servidor falla. */
 export function useToggleShopping() {
   const qc = useQueryClient();
   return useMutation({
-    mutationFn: async ({ id, done }: { id: string; done: boolean }) => {
+    mutationFn: async ({ ids, done }: { ids: string[]; done: boolean }) => {
       const supabase = createClient();
-      const { error } = await supabase.from("shopping_items").update({ done }).eq("id", id);
-      if (error && error.code !== "23505") throw error;
+      for (const id of ids) {
+        const { error } = await supabase.from("shopping_items").update({ done }).eq("id", id);
+        if (error?.code === "23505") {
+          // Al desmarcar, ya había otra línea pendiente igual: sobra esta.
+          const { error: e2 } = await supabase.from("shopping_items").delete().eq("id", id);
+          if (e2) throw e2;
+        } else if (error) throw error;
+      }
     },
-    onSuccess: () => qc.invalidateQueries({ queryKey: SHOPPING }),
+    onMutate: async ({ ids, done }) => {
+      await qc.cancelQueries({ queryKey: SHOPPING });
+      const previous = qc.getQueryData<ShoppingItem[]>(SHOPPING);
+      qc.setQueryData<ShoppingItem[]>(SHOPPING, (old) =>
+        old?.map((i) => (ids.includes(i.id) ? { ...i, done } : i)),
+      );
+      return { previous };
+    },
+    onError: (_e, _v, ctx) => qc.setQueryData(SHOPPING, ctx?.previous),
+    onSettled: () => qc.invalidateQueries({ queryKey: SHOPPING }),
   });
 }
 
@@ -297,17 +326,33 @@ export function useRecipePhotos() {
   });
 }
 
+/** Reduce la foto del móvil a 1600 px y JPEG (también convierte HEIC donde el navegador lo lee). */
+async function shrinkPhoto(file: File): Promise<Blob> {
+  try {
+    const bmp = await createImageBitmap(file);
+    const k = Math.min(1, 1600 / Math.max(bmp.width, bmp.height));
+    const canvas = document.createElement("canvas");
+    canvas.width = Math.round(bmp.width * k);
+    canvas.height = Math.round(bmp.height * k);
+    canvas.getContext("2d")!.drawImage(bmp, 0, 0, canvas.width, canvas.height);
+    const blob = await new Promise<Blob | null>((ok) => canvas.toBlob(ok, "image/jpeg", 0.85));
+    return blob ?? file;
+  } catch {
+    return file;
+  }
+}
+
 export function useUploadRecipePhoto() {
   const qc = useQueryClient();
   return useMutation({
     mutationFn: async ({ recipeId, file }: { recipeId: string; file: File }) => {
       const household_id = await requireHousehold();
       const supabase = createClient();
-      const ext = (file.name.split(".").pop() || "jpg").toLowerCase().replace(/[^a-z0-9]/g, "") || "jpg";
-      const path = `${household_id}/${recipeId}-${crypto.randomUUID()}.${ext}`;
+      const photo = await shrinkPhoto(file);
+      const path = `${household_id}/${recipeId}-${crypto.randomUUID()}.jpg`;
       const { error: up } = await supabase.storage
         .from("recipe-photos")
-        .upload(path, file, { contentType: file.type || "image/jpeg" });
+        .upload(path, photo, { contentType: photo.type || "image/jpeg" });
       if (up) throw up;
       const { error } = await supabase
         .from("recipe_photos")

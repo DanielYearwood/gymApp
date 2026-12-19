@@ -2,10 +2,10 @@
 
 import { useMemo, useState } from "react";
 import { PageIntro } from "@/components/PageIntro";
-import { CocinaTabs, RecipeCard } from "@/components/cocina/ui";
+import { CocinaTabs, ErrorNote, RecipeCard } from "@/components/cocina/ui";
 import { IngredientInput } from "@/components/cocina/IngredientInput";
 import { CATEGORY_LABEL, CATEGORY_ORDER } from "@/lib/cocina/labels";
-import { rankRecipes } from "@/lib/cocina/match";
+import { expandHave, rankRecipes } from "@/lib/cocina/match";
 import {
   useAddPantry,
   useAddShopping,
@@ -50,7 +50,7 @@ export default function DespensaPage() {
   }, [pantry.data, byId]);
 
   const ranked = useMemo(
-    () => (have.size ? rankRecipes(recipes.data ?? [], have, staples) : []),
+    () => (have.size ? rankRecipes(recipes.data ?? [], expandHave(have), staples) : []),
     [recipes.data, have, staples],
   );
 
@@ -79,6 +79,13 @@ export default function DespensaPage() {
         onPick={(ing) => addPantry.mutate([ing.id])}
         placeholder="¿Qué tenéis? Ej.: pollo, papa, yogur…"
       />
+
+      <ErrorNote error={addPantry.error ?? removePantry.error ?? addShopping.error}>
+        No se ha podido guardar. Inténtalo otra vez.
+      </ErrorNote>
+      <ErrorNote error={pantry.error ?? ingredients.error ?? recipes.error}>
+        No se ha podido cargar la despensa. Comprueba la conexión.
+      </ErrorNote>
 
       {grouped.length > 0 ? (
         <div className="flex flex-col gap-4">
@@ -123,7 +130,9 @@ export default function DespensaPage() {
           )}
           <div className="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3">
             {ranked.slice(0, SHOW).map((r) => {
-              const total = r.ingredients.filter((i) => !i.optional && !staples.has(i.ingredient_id)).length;
+              const total = new Set(
+                r.ingredients.filter((i) => !i.optional && !staples.has(i.ingredient_id)).map((i) => i.ingredient_id),
+              ).size;
               const got = total - r.missing.length;
               return (
                 <RecipeCard
@@ -142,16 +151,19 @@ export default function DespensaPage() {
                           </p>
                           <button
                             type="button"
-                            className="self-start border-b border-ink text-[12px] font-semibold uppercase tracking-[0.06em]"
+                            className="-my-1 inline-flex min-h-11 items-center self-start text-[12px] font-semibold uppercase tracking-[0.06em] underline underline-offset-4"
                             disabled={addShopping.isPending}
                             onClick={() =>
                               addShopping.mutate(
-                                r.missing.map((id) => ({
-                                  ingredient_id: id,
-                                  text: byId.get(id)?.name_es ?? id,
-                                  quantity: r.ingredients.find((i) => i.ingredient_id === id)?.quantity,
-                                  from_recipe_id: r.id,
-                                })),
+                                r.missing.map((id) => {
+                                  const i = r.ingredients.find((x) => x.ingredient_id === id);
+                                  return {
+                                    ingredient_id: id,
+                                    text: byId.get(id)?.name_es ?? id,
+                                    quantity: [i?.quantity, i?.note && `(${i.note})`].filter(Boolean).join(" "),
+                                    from_recipe_id: r.id,
+                                  };
+                                }),
                                 { onSuccess: () => setAddedFor(r.id) },
                               )
                             }

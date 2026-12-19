@@ -94,8 +94,10 @@ create table public.shopping_items (
   from_recipe_id text references public.recipes(id) on delete set null,
   created_at     timestamptz not null default now()
 );
+-- Una línea pendiente por ingrediente y receta: pulsar dos veces no duplica,
+-- y dos recetas con el mismo ingrediente conservan cada una su cantidad.
 create unique index shopping_items_open_ingredient_uq
-  on public.shopping_items (household_id, ingredient_id)
+  on public.shopping_items (household_id, ingredient_id, coalesce(from_recipe_id, ''))
   where done = false and ingredient_id is not null;
 
 create table public.recipe_favorites (

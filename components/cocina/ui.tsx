@@ -65,9 +65,21 @@ export function CocinaTabs() {
   );
 }
 
+/** Aviso cuando algo no se ha podido cargar o guardar. */
+export function ErrorNote({ error, children }: { error: unknown; children: React.ReactNode }) {
+  if (!error) return null;
+  const noHousehold = error instanceof Error && error.message === "Sin hogar asignado";
+  return (
+    <p role="alert" className="border-l-2 border-danger pl-3 text-[14px] text-danger">
+      {noHousehold ? "Tu usuario no está en ningún hogar todavía." : children}
+    </p>
+  );
+}
+
 /** Imagen con fondo neutro: si no carga, queda el bloque liso (sin icono roto). */
 export function RecipeImage({ src, alt, className = "" }: { src: string; alt: string; className?: string }) {
-  const [failed, setFailed] = useState(false);
+  const [failedSrc, setFailedSrc] = useState<string | null>(null);
+  const failed = failedSrc === src;
   return (
     <div className={`overflow-hidden bg-surface-3 ${className}`}>
       {!failed && (
@@ -76,7 +88,7 @@ export function RecipeImage({ src, alt, className = "" }: { src: string; alt: st
           src={src}
           alt={alt}
           loading="lazy"
-          onError={() => setFailed(true)}
+          onError={() => setFailedSrc(src)}
           className="h-full w-full object-cover"
         />
       )}
@@ -85,8 +97,8 @@ export function RecipeImage({ src, alt, className = "" }: { src: string; alt: st
 }
 
 export function formatMinutes(m: number) {
-  if (m < 90) return `${m} min`;
-  if (m < 24 * 60) return `${Math.round(m / 60)} h`;
+  if (m < 60) return `${m} min`;
+  if (m < 24 * 60) return `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ""}`;
   const d = Math.round(m / (24 * 60));
   return `${d} día${d === 1 ? "" : "s"}`;
 }

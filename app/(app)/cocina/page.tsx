@@ -3,8 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { PageIntro } from "@/components/PageIntro";
 import { Chip, CocinaTabs, RecipeCard } from "@/components/cocina/ui";
-import { searchIngredients } from "@/components/cocina/IngredientInput";
-import { normalize } from "@/lib/cocina/match";
+import { normalize, searchRecipeIngredientIds } from "@/lib/cocina/match";
 import { useFavorites, useIngredients, useRecipePhotos, useRecipes, type Recipe } from "@/lib/queries/cocina";
 
 const MEALS = [
@@ -60,7 +59,7 @@ export default function CocinaPage() {
     const favs = new Set(favorites.data ?? []);
     const nq = normalize(debounced);
     // Si el texto es un ingrediente (o su sinónimo), también busca recetas que lo lleven.
-    const ingIds = new Set(nq ? searchIngredients(ingredients.data ?? [], debounced, 5).map((i) => i.id) : []);
+    const ingIds = new Set(searchRecipeIngredientIds(ingredients.data ?? [], debounced));
     return list.filter((r) => {
       if (meal && r.meal !== meal) return false;
       if (difficulty && r.difficulty !== difficulty) return false;

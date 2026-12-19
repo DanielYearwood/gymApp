@@ -1,29 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { normalize, type Ingredient } from "@/lib/cocina/match";
-
-/** Busca ingredientes por nombre o sinónimo (sin importar tildes ni plurales). */
-export function searchIngredients(ings: Ingredient[], text: string, limit = 8): Ingredient[] {
-  const q = normalize(text);
-  if (!q) return [];
-  const scored: { ing: Ingredient; score: number }[] = [];
-  for (const ing of ings) {
-    let best = Infinity;
-    for (const name of [ing.name_es, ...ing.aliases]) {
-      const n = normalize(name);
-      if (n === q) best = Math.min(best, 0);
-      else if (n.startsWith(q)) best = Math.min(best, 1);
-      else if (n.split(" ").some((w) => w.startsWith(q))) best = Math.min(best, 2);
-      else if (n.includes(q)) best = Math.min(best, 3);
-    }
-    if (best < Infinity) scored.push({ ing, score: best });
-  }
-  return scored
-    .sort((a, b) => a.score - b.score || a.ing.name_es.length - b.ing.name_es.length)
-    .slice(0, limit)
-    .map((s) => s.ing);
-}
+import { searchIngredients, type Ingredient } from "@/lib/cocina/match";
 
 export function IngredientInput({
   ingredients,
@@ -37,10 +15,13 @@ export function IngredientInput({
   placeholder?: string;
 }) {
   const [text, setText] = useState("");
-  const options = useMemo(
-    () => searchIngredients(ingredients, text).filter((i) => !exclude?.has(i.id)),
-    [ingredients, text, exclude],
-  );
+  const { options, owned } = useMemo(() => {
+    const found = searchIngredients(ingredients, text, 30);
+    return {
+      options: found.filter((i) => !exclude?.has(i.id)).slice(0, 8),
+      owned: found.filter((i) => exclude?.has(i.id)).slice(0, 1),
+    };
+  }, [ingredients, text, exclude]);
 
   const pick = (ing: Ingredient) => {
     onPick(ing);
@@ -67,7 +48,13 @@ export function IngredientInput({
       {text && (
         <ul className="absolute inset-x-0 top-full z-20 mt-1 max-h-72 overflow-y-auto border border-ink bg-surface">
           {options.length === 0 && (
-            <li className="px-4 py-3 text-[14px] text-ink-mute">No lo encuentro en el catálogo.</li>
+            <li className="px-4 py-3 text-[14px] text-ink-mute">
+              {!ingredients.length
+                ? "Cargando ingredientes…"
+                : owned.length
+                  ? `${owned[0].name_es}: ya lo tenéis.`
+                  : "No lo encuentro en el catálogo."}
+            </li>
           )}
           {options.map((o) => (
             <li key={o.id}>
