@@ -1,0 +1,37 @@
+- 52979 Bitterballen (Dutch meatballs) — croquetas rebozadas y fritas en abundante aceite
+- 53135 Milanesa — filete empanado y frito
+- 52895 English Breakfast — desayuno frito y muy graso (salchichas, bacon, pan frito)
+- 53415 Torrijas — pan frito y azucarado
+- 52788 Christmas Pudding Flapjack — postre con mucho azúcar y mantequilla
+- 52856 Choc Chip Pecan Pie — tarta de masa con azúcar y chocolate
+- 52886 Spotted Dick — pudin de sebo y azúcar
+- 52897 Carrot Cake — bizcocho con mucho azúcar y cobertura de queso y mantequilla
+- 52910 Chinon Apple Tarts — tartaletas de hojaldre azucaradas
+- 52932 Pouding chomeur — pudin con sirope y mucho azúcar
+- 52990 Christmas cake — bizcocho de frutas muy calórico con mantequilla y azúcar
+- 53049 Apam balik — tortita dulce con azúcar, mantequilla y cacahuete
+- 53116 Cinnamon buns — bollería con mantequilla y azúcar
+- 53137 Dulce de Leche — es básicamente azúcar y leche reducida
+- 53216 Knafeh — postre de masa kataifi con mantequilla y almíbar
+- 53292 Piernik (Polish gingerbread) — bizcocho de miel y azúcar
+- 53321 Vanilla alfajores — galletas de mantequilla rellenas de dulce de leche
+- 53341 Flapper Pie — tarta de crema con base de galleta y merengue
+- 53380 Apple cake — bizcocho con mucha mantequilla y azúcar
+- 53393 Dutch doughnuts — buñuelos fritos y azucarados
+- 53420 Cambodian Waffles (Num Poum) — gofres dulces, no es un postre ligero
+- 53475 Brazilian chocolate truffles - brigadeiro — leche condensada, mantequilla y chocolate
+- 53524 Coconut Natilla Recipe — natilla con leche condensada y azúcar
+- 53568 Apple pie pops — masa de tarta frita/azucarada
+- 53579 Honey Cookies — galletas con azúcar y mantequilla
+- 53223 Mutabbaq — masa rellena frita
+- 53465 Frog Legs Recipe in Garlic Butter — ancas de rana, difíciles de encontrar en el súper
+- 53461 Macaroni Pie — gratinado de macarrones con casi 400 g de cheddar
+- 53294 Zapiekanki — media baguette gratinada con queso y embutido, poco saludable
+- 53418 Cambodian Stir-fried Morning Glory with Pork, Fermented Soybeans, and Garlic — espinaca de agua y soja fermentada imposibles de encontrar
+- 53060 Burek — empanada de masa filo con mucha grasa
+- 53436 Jajek — casi idéntica al cacık de este lote
+- 53516 Chilean Dobladitas — pan con una taza de mantequilla
+- 53558 Stuffed plantain cups — plátano macho frito dos veces en aceite abundante
+- 53526 Colombian Style Stuffed Potatoes — papas rellenas rebozadas y fritas
+- 53026 Tamiya — falafel frito en aceite abundante
+- 53506 Rice and Beans — casi idéntica al arroz con alubias jamaicano de este lote

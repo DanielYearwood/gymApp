@@ -1,0 +1,36 @@
+- 53013 Big Mac — hamburguesa tipo comida rápida con salsa de mayonesa, poco sana
+- 53319 Chivito sandwich — bocadillo muy pesado (brioche casero, bacon, jamón, queso y huevo)
+- 52967 Home-made Mandazi — masa frita
+- 53379 Dutch poffertjes (mini pancakes) — tortitas dulces con mucha mantequilla y azúcar
+- 52786 Rocky Road Fudge — dulce de chocolate y azúcar
+- 52862 Peach & Blueberry Grunt — postre con masa de mantequilla y mucho azúcar
+- 52893 Apple & Blackberry Crumble — crumble con mucha mantequilla y azúcar
+- 52905 Chocolate Souffle — postre de chocolate, azúcar y mantequilla
+- 52929 Timbits — bolitas de masa fritas
+- 52988 Classic Christmas pudding — pudin navideño muy calórico y con sebo
+- 53024 Rogaliki (Polish Croissant Cookies) — galletas de masa con mantequilla y azúcar
+- 53104 Lamingtons — bizcocho con cobertura de chocolate y coco
+- 53131 Fyrstekake – Norwegian Prince Cake — tarta de masa de mantequilla y almendra
+- 53170 Chocolate churros with chocolate & salted caramel sauce — churros fritos con salsas de chocolate y caramelo
+- 53285 Dziriat (Algerian Almond Tarts) — pastas de almendra con mucho azúcar y almíbar
+- 53338 Date squares — barritas con mucha mantequilla y azúcar
+- 53351 Jamaican Banana Fritters — buñuelos fritos
+- 53391 Traditional Dutch rice tart (rijstevlaai) — tarta de masa con arroz con leche, muy dulce
+- 53409 Shendetlie Honey and Nut Cake — bizcocho de miel con mucha mantequilla y almíbar
+- 53462 Cinnamon Roll Cookies — galletas con mucha mantequilla y azúcar
+- 53550 Strawberry tart — tarta de masa quebrada y crema pastelera
+- 53575 Apple Pie — tarta de hojaldre con mantequilla y azúcar
+- 53215 Shakshouka — casi duplicado de la chakchouka del lote
+- 53438 Bolita di Keshi — bolitas de queso fritas
+- 52829 Grilled Mac and Cheese Sandwich — sándwich frito de macarrones con queso
+- 53064 Fettuccine Alfredo — salsa a base de mantequilla y nata
+- 52948 Wontons — empanadillas fritas
+- 53032 Tonkatsu pork — filete empanado y frito
+- 53330 Cassava pizza — base de casabe, difícil de encontrar en España
+- 53233 Salt & pepper squid — calamar rebozado y frito
+- 53355 Jamaican Festival (Sweet Dumpling) — bolas de masa fritas
+- 53434 Koulenje — pan dulce con mucha mantequilla y azúcar
+- 53460 Bajan Sweet Bread — pan dulce con mucho azúcar y mantequilla
+- 52779 Cream Cheese Tart — tarta de queso crema con masa
+- 52906 Flamiche — tarta de masa con manteca, mantequilla y nata
+- 53222 Vegetarian Shakshuka — casi duplicado de la chakchouka del lote

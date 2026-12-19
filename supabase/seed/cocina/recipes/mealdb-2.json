@@ -1,0 +1,4046 @@
+[
+ {
+  "id": "estofado-irlandes-de-cordero-52781",
+  "title_es": "Estofado irlandés de cordero",
+  "summary": "Cordero guisado al horno con trigo en grano, raíces y hierbas: plato de cuchara contundente para dejar hecho.",
+  "minutes": 180,
+  "difficulty": "elaborada",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina",
+   "para-dejar-hecho"
+  ],
+  "servings": 8,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/sxxpst1468569714.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/52781",
+  "steps": [
+   "La noche antes pon el trigo en remojo. Escúrrelo y cuécelo en agua abundante 1 hora; reserva.",
+   "Precalienta el horno a 180 °C. Salpimienta el cordero en dados y dóralo por tandas en una cazuela con un poco de aceite, unos 4 minutos por tanda. Sácalo.",
+   "En la misma cazuela dora las chalotas y luego, por tandas, la zanahoria, el nabo, el apionabo y las patatas troceados. Reserva todo con la carne.",
+   "Vierte el vino con el azúcar, el tomillo y el orégano, salpimienta y deja hervir 3 minutos.",
+   "Devuelve carne, verduras y trigo a la cazuela, añade el caldo, tapa y hierve 5 minutos.",
+   "Hornea tapado 1 h 30 min. Si queda mucho caldo, reduce unos minutos destapado en el fuego."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "trigo-grano",
+    "quantity": "300 g"
+   },
+   {
+    "ingredient_id": "chuleta-cordero",
+    "quantity": "2 kg",
+    "note": "deshuesado y en dados de 3 cm"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "4 cdas"
+   },
+   {
+    "ingredient_id": "chalota",
+    "quantity": "24"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "4 grandes"
+   },
+   {
+    "ingredient_id": "nabo",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "apionabo",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "350 g",
+    "note": "pequeñas"
+   },
+   {
+    "ingredient_id": "vino-blanco",
+    "quantity": "150 ml"
+   },
+   {
+    "ingredient_id": "azucar",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "tomillo",
+    "quantity": "4 ramitas"
+   },
+   {
+    "ingredient_id": "oregano",
+    "quantity": "4 ramitas"
+   },
+   {
+    "ingredient_id": "caldo-pollo",
+    "quantity": "450 ml"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "bol-banh-mi-de-ternera-con-mayonesa-picante-52997",
+  "title_es": "Bol bánh mì de ternera con mayonesa picante",
+  "summary": "Arroz con carne picada salteada con soja, zanahoria, pepino encurtido rápido y mayonesa con sriracha.",
+  "minutes": 35,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/z0ageb1583189517.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/52997",
+  "steps": [
+   "Lava el arroz hasta que el agua salga clara y cuécelo tapado con 240 ml de agua y sal unos 15 minutos; deja reposar tapado.",
+   "Pica el ajo y la cebolla, ralla la zanahoria y corta el pepino en medias lunas finas.",
+   "Mezcla el pepino con el zumo de media lima, una pizca de azúcar y sal. Aparte, mezcla la mayonesa con un poco de ajo, unas gotas de lima y sriracha al gusto.",
+   "Sofríe la cebolla 4-5 minutos, añade la carne, el resto del ajo y una cucharadita de azúcar y cocina hasta que se dore. Riega con la soja.",
+   "Mezcla el arroz con la ralladura de lima y sirve en boles con la carne, la zanahoria, el pepino y la mayonesa picante por encima."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "arroz",
+    "quantity": "150 g"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "lima",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "3 dientes"
+   },
+   {
+    "ingredient_id": "pepino",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "85 g"
+   },
+   {
+    "ingredient_id": "carne-picada-ternera",
+    "quantity": "450 g"
+   },
+   {
+    "ingredient_id": "salsa-soja",
+    "quantity": "4 cdas"
+   },
+   {
+    "ingredient_id": "azucar",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "mayonesa",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "salsa-picante",
+    "quantity": "al gusto",
+    "note": "sriracha"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "fatteh-egipcio-de-ternera-53031",
+  "title_es": "Fatteh egipcio de ternera",
+  "summary": "Capas de pan de pita tostado, arroz con fideos y ternera tierna con salsa de tomate al ajo y vinagre; versión con mucha menos grasa que la original.",
+  "minutes": 150,
+  "difficulty": "elaborada",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/rlwcc51598734603.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53031",
+  "steps": [
+   "Dora la ternera en una olla con un poco de mantequilla, añade la cebolla en cuartos, la pastilla de caldo, sal, pimienta y agua hasta cubrir. Cuece tapado unas 2 horas hasta que esté tierna; reserva carne y caldo por separado.",
+   "Trocea el pan de pita, tuéstalo en la sartén con un poco de mantequilla y mézclalo después con 2 dientes de ajo machacados y el comino. Ponlo en el fondo de una fuente.",
+   "Tuesta los fideos en una olla con un poco de mantequilla hasta que estén dorados, añade el arroz, remueve, cubre con unos 540 ml de agua y sal y cuece tapado hasta que esté hecho.",
+   "Para la salsa, sofríe el resto del ajo en aceite, añade el vinagre, el tomate rallado y el concentrado y deja espesar unos minutos.",
+   "Riega el pan con un poco de caldo, cubre con el arroz, luego la carne y termina con la salsa de tomate."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "ternera-guisar",
+    "quantity": "450 g"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "caldo-pollo",
+    "quantity": "1 pastilla"
+   },
+   {
+    "ingredient_id": "tomate",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "4 dientes"
+   },
+   {
+    "ingredient_id": "tomate-concentrado",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "arroz",
+    "quantity": "400 g"
+   },
+   {
+    "ingredient_id": "fideo",
+    "quantity": "30 g"
+   },
+   {
+    "ingredient_id": "mantequilla",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "pan-pita",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "comino",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "vinagre",
+    "quantity": "3 cdas"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "carbonada-criolla-53141",
+  "title_es": "Carbonada criolla",
+  "summary": "Guiso argentino de ternera con calabaza, patata y un toque dulce de orejones.",
+  "minutes": 120,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina",
+   "para-dejar-hecho"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/8b2msz1763074897.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53141",
+  "steps": [
+   "Dora la ternera en dados por tandas en una olla grande y sácala.",
+   "En la misma olla pocha la cebolla, añade la zanahoria, la patata y la calabaza troceadas y rehoga unos minutos.",
+   "Devuelve la carne, cubre con el caldo, salpimienta y cuece a fuego suave 1-2 horas hasta que la ternera esté tierna.",
+   "Añade los orejones en los últimos 15 minutos para que no se deshagan. Sirve caliente."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "ternera-guisar",
+    "quantity": "500 g"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "calabaza",
+    "quantity": "1 pequeña"
+   },
+   {
+    "ingredient_id": "orejon",
+    "quantity": "100 g"
+   },
+   {
+    "ingredient_id": "caldo-carne",
+    "quantity": "1,5 l"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "kefta-argelina-albondigas-en-salsa-de-tomate-53281",
+  "title_es": "Kefta argelina (albóndigas en salsa de tomate)",
+  "summary": "Albóndigas alargadas de ternera doradas en sartén y bañadas en una salsa rápida de tomate y ras el hanout.",
+  "minutes": 30,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina"
+  ],
+  "servings": 3,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/8rfd4q1764112993.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53281",
+  "steps": [
+   "Mezcla la carne con la mitad del ajo y una cucharada de cebolla picada y forma 12-14 albóndigas alargadas.",
+   "Dóralas por tandas en una sartén caliente unos 10 minutos, hasta que estén hechas por dentro. Resérvalas en una fuente.",
+   "En la misma grasa pocha el resto de la cebolla con sal y pimienta 5 minutos y añade el ajo restante 30 segundos.",
+   "Incorpora el tomate picado, el perejil, el ras el hanout y el agua y cocina 5 minutos hasta que el tomate se ablande.",
+   "Vierte la salsa sobre las albóndigas y sirve."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "carne-picada-ternera",
+    "quantity": "450 g"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "4 dientes"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1 pequeña"
+   },
+   {
+    "ingredient_id": "tomate",
+    "quantity": "3"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "1 cdta",
+    "note": "seco"
+   },
+   {
+    "ingredient_id": "ras-el-hanout",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "agua",
+    "quantity": "120 ml"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "brochetas-satay-de-ternera-a-la-soja-53443",
+  "title_es": "Brochetas satay de ternera a la soja",
+  "summary": "Dados de ternera marinados en soja, limón, cebolla y cilantro molido, a la plancha o a la barbacoa. Con mucho menos aceite que el original.",
+  "minutes": 40,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/dqxtlh1780153831.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53443",
+  "steps": [
+   "Tritura la cebolla, el ajo, el zumo de limón, el azúcar, la soja, la sal, el cilantro molido y un poco de aceite hasta tener una marinada fina.",
+   "Corta la ternera en dados, cúbrela con la marinada y déjala unas horas en la nevera (no toda la noche).",
+   "Ensarta la carne en brochetas y píntalas con una mezcla de un poco de aceite y soja.",
+   "Hazlas a la plancha o a la barbacoa, girándolas, hasta que estén doradas."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "2",
+    "note": "el zumo"
+   },
+   {
+    "ingredient_id": "azucar",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "salsa-soja",
+    "quantity": "150 ml"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "cilantro-molido",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "4 cdas"
+   },
+   {
+    "ingredient_id": "solomillo-ternera",
+    "quantity": "1 kg"
+   }
+  ]
+ },
+ {
+  "id": "musaka-de-patata-53489",
+  "title_es": "Musaka de patata",
+  "summary": "Patata y carne picada al horno con menta y tomate, gratinada con una bechamel con feta.",
+  "minutes": 90,
+  "difficulty": "elaborada",
+  "meal": "comida",
+  "tags": [
+   "para-dejar-hecho"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/08ez421782683409.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53489",
+  "steps": [
+   "Precalienta el horno a 180 °C. Pela y corta las patatas en dados y déjalas en agua.",
+   "Dora la carne en una sartén con el aceite 6-7 minutos; añade cebolla, ajo y zanahoria picados, sal, pimienta, la menta, la ajedrea, el tomate frito y el concentrado. Cocina 2-3 minutos.",
+   "Mezcla las patatas escurridas con la carne en una fuente engrasada y cubre con agua justo hasta el ras. Hornea 40-50 minutos hasta que la patata absorba el agua.",
+   "Mientras, haz la bechamel: tuesta la harina en la mantequilla 3 minutos, añade la leche poco a poco, sal y nuez moscada y cocina hasta espesar. Templa y mezcla con las yemas y el feta.",
+   "Cubre la musaka con la bechamel y gratina 15 minutos hasta que esté dorada."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "carne-picada-ternera",
+    "quantity": "450 g"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1 pequeña"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente"
+   },
+   {
+    "ingredient_id": "tomate-frito",
+    "quantity": "60 ml"
+   },
+   {
+    "ingredient_id": "tomate-concentrado",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "hierbas-provenzales",
+    "quantity": "1 cdta",
+    "note": "o ajedrea"
+   },
+   {
+    "ingredient_id": "hierbabuena",
+    "quantity": "½ cdta",
+    "note": "seca"
+   },
+   {
+    "ingredient_id": "agua",
+    "quantity": "500 ml"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "900 g"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "1 pequeña",
+    "optional": true
+   },
+   {
+    "ingredient_id": "leche",
+    "quantity": "500 ml"
+   },
+   {
+    "ingredient_id": "mantequilla",
+    "quantity": "60 g"
+   },
+   {
+    "ingredient_id": "harina-trigo",
+    "quantity": "60 g"
+   },
+   {
+    "ingredient_id": "yema-huevo",
+    "quantity": "3"
+   },
+   {
+    "ingredient_id": "queso-feta",
+    "quantity": "75 g"
+   },
+   {
+    "ingredient_id": "nuez-moscada",
+    "quantity": "¼ cdta"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "cuscus-de-pollo-con-harissa-y-orejones-52850",
+  "title_es": "Cuscús de pollo con harissa y orejones",
+  "summary": "Cuscús en una sola sartén con pollo, garbanzos, harissa y orejones, listo en un cuarto de hora.",
+  "minutes": 20,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina",
+   "rapida"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/qxytrx1511304021.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/52850",
+  "steps": [
+   "Pocha la cebolla en el aceite 1-2 minutos y añade el pollo en trozos; cocina 7-10 minutos hasta que esté hecho y la cebolla dorada.",
+   "Ralla el jengibre encima, añade la harissa y remueve 1 minuto.",
+   "Incorpora los orejones, los garbanzos escurridos y el cuscús, vierte el caldo caliente, remueve una vez y tapa.",
+   "Deja reposar 5 minutos fuera del fuego, suelta con un tenedor y sirve con cilantro."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pechuga-pollo",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "jengibre",
+    "quantity": "1 trocito"
+   },
+   {
+    "ingredient_id": "harissa",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "orejon",
+    "quantity": "10"
+   },
+   {
+    "ingredient_id": "garbanzo",
+    "quantity": "220 g",
+    "note": "cocidos"
+   },
+   {
+    "ingredient_id": "cuscus",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "caldo-pollo",
+    "quantity": "200 ml"
+   },
+   {
+    "ingredient_id": "cilantro",
+    "quantity": "1 puñado",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "pollo-guisado-jamaicano-con-leche-de-coco-52940",
+  "title_es": "Pollo guisado jamaicano con leche de coco",
+  "summary": "Pollo marinado con lima, tomillo y pimienta de Jamaica y guisado en una salsa de coco.",
+  "minutes": 90,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina",
+   "para-dejar-hecho"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/sypxpx1515365095.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/52940",
+  "steps": [
+   "Trocea el pollo, frótalo con el zumo de lima y escúrrelo.",
+   "Mézclalo con el tomate, la cebolla, el ajo, el pimiento, el tomillo, la pimienta de Jamaica y la soja y deja marinar al menos 1 hora.",
+   "Saca el pollo de la marinada (resérvala) y dóralo por tandas en el aceite bien caliente. Retira el exceso de grasa.",
+   "Vuelve a poner el pollo, añade la marinada y la zanahoria y cocina 10 minutos a fuego medio.",
+   "Disuelve la maicena en la leche de coco, incorpórala y cuece a fuego mínimo unos 20 minutos más, hasta que el pollo esté tierno."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "pollo",
+    "quantity": "1 entero",
+    "note": "troceado y sin piel"
+   },
+   {
+    "ingredient_id": "tomate",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "pimiento-rojo",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "lima",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "tomillo",
+    "quantity": "2 cdtas"
+   },
+   {
+    "ingredient_id": "pimienta-jamaica",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "salsa-soja",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "maicena",
+    "quantity": "2 cdtas"
+   },
+   {
+    "ingredient_id": "leche-coco",
+    "quantity": "480 ml"
+   },
+   {
+    "ingredient_id": "aceite-girasol",
+    "quantity": "1 cda"
+   }
+  ]
+ },
+ {
+  "id": "rosol-caldo-polaco-de-pollo-53020",
+  "title_es": "Rosół (caldo polaco de pollo)",
+  "summary": "Caldo limpio de pollo y verduras cocido a fuego lento, con la carne desmigada y zanahoria.",
+  "minutes": 180,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina",
+   "para-dejar-hecho"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/lx1kkj1593349302.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53020",
+  "steps": [
+   "Pon los muslos en una olla grande, cubre con agua y lleva a ebullición. Cuece a fuego suave 2-2 h 30 min, desespumando para que quede claro.",
+   "Durante la última hora añade la cebolla, la zanahoria, el puerro, el apio, el repollo, el clavo, la pimienta de Jamaica, el laurel, el perejil, el eneldo, la pimienta y la sal.",
+   "Cuela el caldo. Deshuesa el pollo en trozos grandes y corta las zanahorias en rodajas.",
+   "Devuelve el pollo y la zanahoria al caldo y sirve bien caliente (con fideos si quieres)."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "muslo-pollo",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "2 grandes"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "5"
+   },
+   {
+    "ingredient_id": "puerro",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "apio",
+    "quantity": "1 rama"
+   },
+   {
+    "ingredient_id": "repollo",
+    "quantity": "¼"
+   },
+   {
+    "ingredient_id": "clavo",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pimienta-jamaica",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "laurel",
+    "quantity": "2 hojas"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "4 ramitas"
+   },
+   {
+    "ingredient_id": "eneldo",
+    "quantity": "4 ramitas"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "agua",
+    "quantity": "3 l"
+   },
+   {
+    "ingredient_id": "fideo",
+    "quantity": "al gusto",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "arroz-con-pollo-y-chorizo-53161",
+  "title_es": "Arroz con pollo y chorizo",
+  "summary": "Arroz meloso en cazuela con pollo, chorizo, pimiento y vino blanco.",
+  "minutes": 75,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/fk80jp1763280767.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53161",
+  "steps": [
+   "Dora el pollo troceado en el aceite por tandas en una cazuela y resérvalo.",
+   "Baja el fuego y pocha la cebolla y el pimiento 10 minutos. Añade el ajo y el chorizo y cocina 2 minutos; incorpora el concentrado de tomate 1 minuto más.",
+   "Devuelve el pollo con el tomillo, el vino y el caldo, lleva a ebullición, tapa y cuece 30 minutos.",
+   "Añade el arroz, remueve, tapa y cocina a fuego bajo 15 minutos.",
+   "Deja reposar 10 minutos fuera del fuego, rectifica de sal y sirve con perejil."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "pollo",
+    "quantity": "1 entero",
+    "note": "troceado"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1 grande"
+   },
+   {
+    "ingredient_id": "pimiento-rojo",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "3 dientes"
+   },
+   {
+    "ingredient_id": "chorizo",
+    "quantity": "225 g"
+   },
+   {
+    "ingredient_id": "tomate-concentrado",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "tomillo",
+    "quantity": "1 cda",
+    "note": "fresco picado"
+   },
+   {
+    "ingredient_id": "vino-blanco",
+    "quantity": "150 ml"
+   },
+   {
+    "ingredient_id": "caldo-pollo",
+    "quantity": "800 ml"
+   },
+   {
+    "ingredient_id": "arroz",
+    "quantity": "400 g"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "2 cdas",
+    "optional": true
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "tortitas-de-pollo-thai-con-salsa-de-chile-dulce-53206",
+  "title_es": "Tortitas de pollo thai con salsa de chile dulce",
+  "summary": "Hamburguesitas de pechuga picada con jengibre, cilantro y guindilla, a la sartén en 10 minutos.",
+  "minutes": 20,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina",
+   "rapida"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/6s3i3p1763488540.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53206",
+  "steps": [
+   "Tritura en la picadora el pollo con el ajo, el jengibre, la cebolla, el cilantro y la guindilla verde, con sal y pimienta.",
+   "Con las manos forma 6 tortitas pequeñas.",
+   "Dóralas en una sartén con el aceite a fuego medio 6-8 minutos, dándoles la vuelta una vez.",
+   "Sirve con salsa de chile dulce, lima, cebolleta y guindilla roja picadas."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "pechuga-pollo",
+    "quantity": "2 grandes"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente"
+   },
+   {
+    "ingredient_id": "jengibre",
+    "quantity": "1 trocito"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "cilantro",
+    "quantity": "4 cdas"
+   },
+   {
+    "ingredient_id": "guindilla-fresca",
+    "quantity": "1 verde + 1 roja"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "salsa-chile-dulce",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "lima",
+    "quantity": "1",
+    "optional": true
+   },
+   {
+    "ingredient_id": "cebolleta",
+    "quantity": "1",
+    "optional": true
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "brochetas-de-pollo-ahumadas-53264",
+  "title_es": "Brochetas de pollo ahumadas",
+  "summary": "Muslo de pollo con pimentón, comino e hinojo a la plancha; ideal con alioli.",
+  "minutes": 25,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina"
+  ],
+  "servings": 3,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/3um6il1763794322.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53264",
+  "steps": [
+   "Si las brochetas son de madera, remójalas 10 minutos.",
+   "Corta el pollo en trozos de 3 cm y mézclalo con 1 cda de aceite, las semillas de hinojo, el comino, el pimentón, el ajo, el vinagre, sal y pimienta. Puede marinarse hasta un día antes.",
+   "Ensarta 2-3 trozos por brocheta.",
+   "Calienta una plancha con el resto del aceite y marca las brochetas 3-4 minutos por lado. Sirve con alioli si te apetece."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "muslo-pollo",
+    "quantity": "6",
+    "note": "deshuesados y sin piel"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "semilla-hinojo",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "comino",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "pimenton",
+    "quantity": "1 cdta",
+    "note": "dulce ahumado"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente"
+   },
+   {
+    "ingredient_id": "vinagre-tinto",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "alioli",
+    "quantity": "al gusto",
+    "optional": true
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "arroz-frito-con-pollo-53367",
+  "title_es": "Arroz frito con pollo",
+  "summary": "Arroz salteado al wok con pollo, huevo, guisantes y zanahoria; perfecto para aprovechar arroz del día anterior.",
+  "minutes": 30,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/wuyd2h1765655837.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53367",
+  "steps": [
+   "Usa arroz cocido del día anterior (o cuécelo y extiéndelo en una bandeja 1-2 horas para que se seque).",
+   "Corta el pollo en dados pequeños, sálalo y déjalo 10 minutos mientras picas las verduras.",
+   "En un wok bien caliente con 1 cda de aceite haz un revuelto rápido con los huevos y sácalo.",
+   "Saltea el pollo 4-5 minutos con otra cucharada de aceite y resérvalo.",
+   "Saltea la cebolla, el ajo, el jengibre y la zanahoria, añade los guisantes y luego el arroz; saltea hasta que esté caliente.",
+   "Devuelve el pollo y el huevo, añade la soja, el cinco especias y el aceite de sésamo, y termina con la cebolleta."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "muslo-pollo",
+    "quantity": "450 g",
+    "note": "deshuesado"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "aceite-girasol",
+    "quantity": "3 cdas"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "3"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "jengibre-molido",
+    "quantity": "2 cdtas"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "1 grande"
+   },
+   {
+    "ingredient_id": "guisante",
+    "quantity": "100 g"
+   },
+   {
+    "ingredient_id": "arroz-jazmin",
+    "quantity": "700 g",
+    "note": "ya cocido"
+   },
+   {
+    "ingredient_id": "cebolleta",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "cinco-especias",
+    "quantity": "½ cdta"
+   },
+   {
+    "ingredient_id": "salsa-soja",
+    "quantity": "2,5 cdas"
+   },
+   {
+    "ingredient_id": "aceite-sesamo",
+    "quantity": "1 cdta"
+   }
+  ]
+ },
+ {
+  "id": "num-pang-bocadillo-camboyano-de-pollo-53501",
+  "title_es": "Num pang (bocadillo camboyano de pollo)",
+  "summary": "Baguette con pollo glaseado con soja y miel, verduras encurtidas al momento y mayonesa picante.",
+  "minutes": 45,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/o93jur1782769321.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53501",
+  "steps": [
+   "Mezcla la soja con la miel y marina el pollo en tiras 20 minutos.",
+   "Mientras, encurte la zanahoria y el daikon en juliana con el vinagre de arroz y el azúcar.",
+   "Mezcla la mayonesa con la sriracha.",
+   "Dora el pollo en el aceite bien caliente 4-5 minutos por lado.",
+   "Tuesta las baguettes abiertas, úntalas con la mayonesa picante y rellena con las verduras escurridas, el pollo, el cilantro y el pepino."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "pan",
+    "quantity": "4 baguettes pequeñas"
+   },
+   {
+    "ingredient_id": "muslo-pollo",
+    "quantity": "450 g",
+    "note": "deshuesado, en tiras"
+   },
+   {
+    "ingredient_id": "salsa-soja",
+    "quantity": "60 ml"
+   },
+   {
+    "ingredient_id": "miel",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "aceite-girasol",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "daikon",
+    "quantity": "60 g",
+    "note": "o rábanos"
+   },
+   {
+    "ingredient_id": "vinagre-arroz",
+    "quantity": "60 ml"
+   },
+   {
+    "ingredient_id": "azucar",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "mayonesa",
+    "quantity": "4 cdas"
+   },
+   {
+    "ingredient_id": "salsa-picante",
+    "quantity": "1 cda",
+    "note": "sriracha"
+   },
+   {
+    "ingredient_id": "cilantro",
+    "quantity": "1 puñado"
+   },
+   {
+    "ingredient_id": "pepino",
+    "quantity": "¼"
+   }
+  ]
+ },
+ {
+  "id": "pudin-de-verano-con-frutos-rojos-52889",
+  "title_es": "Pudin de verano con frutos rojos",
+  "summary": "Postre británico de pan empapado en jugo de frutos rojos y relleno de fruta; aquí con menos azúcar que el original.",
+  "minutes": 40,
+  "difficulty": "elaborada",
+  "meal": "postre",
+  "tags": [
+   "sano",
+   "veggie"
+  ],
+  "servings": 8,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/rsqwus1511640214.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/52889",
+  "steps": [
+   "Lava la fruta y sécala, dejando las fresas aparte.",
+   "Disuelve el azúcar con 3 cdas de agua en un cazo, hierve 1 minuto, añade las moras, las grosellas y las frambuesas y cocina 3 minutos a fuego bajo. Cuela y guarda el jugo.",
+   "Forra un bol de 1,25 l con film. Quita la corteza al pan y córtalo en piezas que encajen.",
+   "Moja cada trozo de pan en el jugo y cubre con ellos el fondo y las paredes del bol.",
+   "Rellena con la fruta cocida y las fresas troceadas, tapa con más pan mojado y pon un peso encima. Deja en la nevera toda la noche y desmolda."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "fresa",
+    "quantity": "300 g"
+   },
+   {
+    "ingredient_id": "mora",
+    "quantity": "250 g"
+   },
+   {
+    "ingredient_id": "grosella",
+    "quantity": "100 g",
+    "note": "o más frambuesa"
+   },
+   {
+    "ingredient_id": "frambuesa",
+    "quantity": "500 g"
+   },
+   {
+    "ingredient_id": "azucar",
+    "quantity": "100 g"
+   },
+   {
+    "ingredient_id": "pan-molde",
+    "quantity": "7 rebanadas"
+   }
+  ]
+ },
+ {
+  "id": "plov-arroz-con-cordero-y-ciruelas-53083",
+  "title_es": "Plov (arroz con cordero y ciruelas pasas)",
+  "summary": "Arroz con cordero guisado, azafrán y el contraste dulce de pasas y ciruelas.",
+  "minutes": 100,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/kos9av1699014767.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53083",
+  "steps": [
+   "Remoja las pasas y las ciruelas en agua con el zumo de limón al menos 1 hora; escurre y trocea las ciruelas.",
+   "Pocha la cebolla en la mantequilla 5 minutos. Añade el cordero en dados, el picado y el ajo y dóralo 5 minutos.",
+   "Vierte 150 ml de caldo, lleva a ebullición, tapa y cuece a fuego suave 1 hora hasta que la carne esté tierna.",
+   "Añade el resto del caldo, el arroz lavado y el azafrán; tapa y cuece 15 minutos.",
+   "Incorpora pasas y ciruelas, salpimienta, calienta unos minutos y sirve con perejil."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "uva-pasa",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "ciruela-pasa",
+    "quantity": "120 g"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1 cda",
+    "note": "zumo"
+   },
+   {
+    "ingredient_id": "mantequilla",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "cordero",
+    "quantity": "450 g",
+    "note": "en dados"
+   },
+   {
+    "ingredient_id": "cordero-picado",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "caldo-verduras",
+    "quantity": "600 ml"
+   },
+   {
+    "ingredient_id": "arroz",
+    "quantity": "370 g"
+   },
+   {
+    "ingredient_id": "azafran",
+    "quantity": "1 pizca"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "al gusto",
+    "optional": true
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "kebab-adana-de-cordero-53262",
+  "title_es": "Kebab adana de cordero",
+  "summary": "Brochetas largas de cordero picado con pimiento y chile en copos, al grill o al horno.",
+  "minutes": 40,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/04axct1763793018.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53262",
+  "steps": [
+   "Pica muy fino los pimientos en la picadora y escúrrelos en un colador apretando para quitarles el jugo.",
+   "Mézclalos con la carne, la pasta de pimiento, el chile en copos, 1½ cdta de sal y 2 cdas de aceite; amasa 2-3 minutos hasta que quede pegajoso. Deja reposar en la nevera al menos 2 horas.",
+   "Calienta el grill o el horno a 220 °C. Divide la masa en 8-12 porciones y moldéalas alargadas sobre brochetas o directamente en una bandeja con papel, marcándolas con los dedos mojados.",
+   "Píntalas con el resto del aceite y cocínalas unos 10-12 minutos, girándolas, hasta que estén doradas."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "pimiento-rojo",
+    "quantity": "2 grandes",
+    "note": "tipo romano"
+   },
+   {
+    "ingredient_id": "cordero-picado",
+    "quantity": "800 g"
+   },
+   {
+    "ingredient_id": "gochujang",
+    "quantity": "3 cdas",
+    "note": "o pasta de pimiento turca"
+   },
+   {
+    "ingredient_id": "chile-copos",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "aceite-girasol",
+    "quantity": "3 cdas"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1½ cdta"
+   }
+  ]
+ },
+ {
+  "id": "arroz-al-horno-con-puerro-y-cordero-53410",
+  "title_es": "Arroz al horno con puerro y cordero",
+  "summary": "Receta albanesa: arroz con puerro y cordero picado que se termina en el horno hasta absorber el caldo.",
+  "minutes": 80,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina",
+   "para-dejar-hecho"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/sjfgbc1779647169.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53410",
+  "steps": [
+   "Precalienta el horno a 180 °C. Rehoga el puerro en rodajas con un chorrito de aceite hasta que empiece a dorarse.",
+   "Añade la cebolla y la carne picada y sofríe, removiendo, hasta que todo esté dorado.",
+   "Incorpora el arroz y remueve un par de minutos para que se impregne.",
+   "Vierte el caldo, salpimienta y deja hervir 2 minutos.",
+   "Pasa a una fuente y hornea en la parte baja hasta 1 hora, hasta que el arroz esté tierno y sin líquido. Deja reposar 10 minutos antes de servir."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "puerro",
+    "quantity": "500 g"
+   },
+   {
+    "ingredient_id": "cordero-picado",
+    "quantity": "400 g"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "arroz",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "caldo-carne",
+    "quantity": "1 l"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "1 chorrito"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "arroz-sirio-con-carne-y-pinones-53095",
+  "title_es": "Arroz sirio con carne y piñones",
+  "summary": "Arroz cocido en caldo con carne picada especiada con canela y pimienta de Jamaica y piñones tostados; con menos mantequilla que el original.",
+  "minutes": 40,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina",
+   "para-dejar-hecho"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/zg2b9l1760524940.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53095",
+  "steps": [
+   "Calienta 1 cda de mantequilla en una olla y dora la carne con la sal, la pimienta de Jamaica, la canela y la pimienta negra, desmenuzándola, 7-10 minutos.",
+   "Añade el caldo y el arroz, lleva a ebullición, baja el fuego, tapa y cuece unos 20 minutos hasta que absorba el líquido.",
+   "Mientras, tuesta los piñones en una sartén con el resto de la mantequilla 3-5 minutos.",
+   "Mezcla los piñones con el arroz y sirve."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "mantequilla",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "carne-picada-ternera",
+    "quantity": "900 g"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "2 cdtas"
+   },
+   {
+    "ingredient_id": "pimienta-jamaica",
+    "quantity": "½ cdta"
+   },
+   {
+    "ingredient_id": "canela",
+    "quantity": "½ cdta"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "½ cdta"
+   },
+   {
+    "ingredient_id": "caldo-pollo",
+    "quantity": "1,2 l"
+   },
+   {
+    "ingredient_id": "arroz",
+    "quantity": "370 g"
+   },
+   {
+    "ingredient_id": "pinon",
+    "quantity": "70 g"
+   }
+  ]
+ },
+ {
+  "id": "banh-mi-de-pavo-53249",
+  "title_es": "Bánh mì de pavo",
+  "summary": "Bocadillo vietnamita con paté, pavo, ensalada encurtida de zanahoria y lombarda, menta y guindilla.",
+  "minutes": 25,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/1wj8w31763781990.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53249",
+  "steps": [
+   "Ralla la zanahoria y corta la lombarda fina. Mézclalas con el jengibre, el vinagre de arroz, el azúcar y un par de pizcas de sal y deja reposar al menos 15 minutos.",
+   "Abre las baguettes y unta la base con el paté de hígado.",
+   "Pon encima la ensalada encurtida escurrida, el pepino y el pavo.",
+   "Mezcla la mayonesa con parte de la guindilla picada, repártela por encima y termina con la menta y el resto de la guindilla."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "pan",
+    "quantity": "2 baguettes pequeñas"
+   },
+   {
+    "ingredient_id": "higado-pollo",
+    "quantity": "50 g",
+    "note": "en paté"
+   },
+   {
+    "ingredient_id": "pepino",
+    "quantity": "¼"
+   },
+   {
+    "ingredient_id": "pavo",
+    "quantity": "140 g",
+    "note": "asado o en fiambre"
+   },
+   {
+    "ingredient_id": "mayonesa",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "guindilla-fresca",
+    "quantity": "1 roja"
+   },
+   {
+    "ingredient_id": "hierbabuena",
+    "quantity": "1 puñado",
+    "note": "menta"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "2 pequeñas"
+   },
+   {
+    "ingredient_id": "lombarda",
+    "quantity": "75 g"
+   },
+   {
+    "ingredient_id": "jengibre-molido",
+    "quantity": "¼ cdta"
+   },
+   {
+    "ingredient_id": "vinagre-arroz",
+    "quantity": "½ cda"
+   },
+   {
+    "ingredient_id": "azucar",
+    "quantity": "½ cdta"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "porotos-granados-guiso-chileno-de-alubias-53521",
+  "title_es": "Porotos granados (guiso chileno de alubias)",
+  "summary": "Guiso de alubias, judiones, calabaza y maíz con albahaca: cuchara de verano, suave y saciante.",
+  "minutes": 70,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "para-dejar-hecho"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/nimml81782855200.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53521",
+  "steps": [
+   "Pocha la cebolla picada en el aceite, tapada, unos 5 minutos.",
+   "Añade la calabaza en dados, las alubias y los judiones escurridos y cubre con el caldo.",
+   "Tapa y cuece 30-45 minutos, hasta que la calabaza esté tierna y empiece a deshacerse.",
+   "Incorpora el maíz y la albahaca y cocina 10 minutos más, hasta que espese.",
+   "Sirve con el pimiento picado por encima."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "calabaza",
+    "quantity": "300 g"
+   },
+   {
+    "ingredient_id": "alubia-blanca",
+    "quantity": "1 bote (400 g)",
+    "note": "cocidas"
+   },
+   {
+    "ingredient_id": "judion",
+    "quantity": "170 g",
+    "note": "cocidos"
+   },
+   {
+    "ingredient_id": "caldo-pollo",
+    "quantity": "700 ml"
+   },
+   {
+    "ingredient_id": "maiz-dulce",
+    "quantity": "300 g"
+   },
+   {
+    "ingredient_id": "albahaca",
+    "quantity": "2 cdas",
+    "note": "picada"
+   },
+   {
+    "ingredient_id": "pimiento-italiano",
+    "quantity": "1",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "linguine-con-langostinos-y-guindilla-52839",
+  "title_es": "Linguine con langostinos y guindilla",
+  "summary": "Pasta con langostinos salteados con ajo y guindilla, tirabeques y cherrys, con ensalada aliñada con lima.",
+  "minutes": 25,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/usywpp1511189717.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/52839",
+  "steps": [
+   "Mezcla el queso fresco batido con la ralladura de lima y el azúcar, salpimienta y reserva como aliño.",
+   "Cuece la pasta según el paquete y añade los tirabeques el último minuto.",
+   "Mientras, en un wok con el aceite, sofríe el ajo y la guindilla 30 segundos sin que se doren.",
+   "Añade los langostinos y saltea a fuego fuerte unos 3 minutos; incorpora los tomates y cocina 3 minutos más.",
+   "Escurre la pasta, mézclala con los langostinos, añade la albahaca y salpimienta. Sirve con lechuga aliñada y pan."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "espagueti",
+    "quantity": "280 g",
+    "note": "o linguine"
+   },
+   {
+    "ingredient_id": "tirabeque",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "guindilla-fresca",
+    "quantity": "1 grande"
+   },
+   {
+    "ingredient_id": "langostino",
+    "quantity": "24",
+    "note": "pelados"
+   },
+   {
+    "ingredient_id": "tomate-cherry",
+    "quantity": "12"
+   },
+   {
+    "ingredient_id": "albahaca",
+    "quantity": "1 puñado"
+   },
+   {
+    "ingredient_id": "lechuga",
+    "quantity": "unas hojas"
+   },
+   {
+    "ingredient_id": "pan",
+    "quantity": "al gusto",
+    "optional": true
+   },
+   {
+    "ingredient_id": "queso-fresco-batido",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "lima",
+    "quantity": "2",
+    "note": "la ralladura"
+   },
+   {
+    "ingredient_id": "azucar",
+    "quantity": "2 cdtas"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "chuletas-de-cerdo-con-manzana-boniato-y-calabacin-52994",
+  "title_es": "Chuletas de cerdo con manzana, boniato y calabacín asados",
+  "summary": "Chuletas a la sartén con salsa de manzana y limón, y guarnición de boniato y calabacín al horno.",
+  "minutes": 45,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/h3ijwo1581013377.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/52994",
+  "steps": [
+   "Precalienta el horno a 230 °C. Corta el boniato en dados, mézclalo con aceite, sal y pimienta y ásalo 12 minutos.",
+   "Corta la manzana en medias lunas finas, pica el ajo y corta el calabacín en medias lunas; aliña el calabacín con aceite y sal en otra bandeja.",
+   "Mete el calabacín al horno con el boniato y asa ambos 12-15 minutos más.",
+   "Seca y salpimienta las chuletas y dóralas en la sartén 4-5 minutos por lado. Resérvalas.",
+   "En la misma sartén funde la mantequilla, saltea la manzana y el ajo, añade el caldo, el azúcar y un chorrito de limón y deja reducir. Sirve las chuletas con la salsa y las verduras."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "boniato",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "manzana",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "chuleta-cerdo",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "calabacin",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "caldo-pollo",
+    "quantity": "100 ml"
+   },
+   {
+    "ingredient_id": "aceite-girasol",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "azucar",
+    "quantity": "1½ cdta"
+   },
+   {
+    "ingredient_id": "mantequilla",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "chuletas-de-cerdo-a-la-sidra-con-verduras-53037",
+  "title_es": "Chuletas de cerdo a la sidra con verduras",
+  "summary": "Guiso irlandés en una cazuela: chuletas, bacon, patata, zanahoria, nabo y repollo cocidos en sidra.",
+  "minutes": 40,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/7vpsfp1608588991.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53037",
+  "steps": [
+   "Calienta la mantequilla en una cazuela y dora las chuletas 2-3 minutos por lado. Sácalas.",
+   "Rehoga en la misma cazuela el bacon, la zanahoria, las patatas y el nabo troceados hasta que cojan algo de color.",
+   "Añade el repollo en tiras, coloca las chuletas encima con el laurel y vierte la sidra y el caldo.",
+   "Tapa y cuece a fuego suave unos 20 minutos, hasta que la carne esté hecha y las verduras tiernas. Sirve directamente de la cazuela."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "mantequilla",
+    "quantity": "1 nuez"
+   },
+   {
+    "ingredient_id": "chuleta-cerdo",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "bacon",
+    "quantity": "4 lonchas"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "nabo",
+    "quantity": "½"
+   },
+   {
+    "ingredient_id": "repollo",
+    "quantity": "½"
+   },
+   {
+    "ingredient_id": "laurel",
+    "quantity": "1 hoja"
+   },
+   {
+    "ingredient_id": "sidra",
+    "quantity": "100 ml"
+   },
+   {
+    "ingredient_id": "caldo-pollo",
+    "quantity": "100 ml"
+   }
+  ]
+ },
+ {
+  "id": "tortilla-francesa-de-chorizo-patata-y-queso-53159",
+  "title_es": "Tortilla francesa de chorizo, patata y queso",
+  "summary": "Tortilla doblada rellena de patata crujiente, chorizo y queso fundido; cena rápida para uno.",
+  "minutes": 20,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "rapida"
+  ],
+  "servings": 1,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/0y6uvc1763258983.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53159",
+  "steps": [
+   "Cuece la patata en dados 8-10 minutos, escúrrela y deja que se seque.",
+   "Calienta el aceite en una sartén, sofríe el chorizo 2 minutos, añade la patata y cocina 5 minutos hasta que se tueste. Sácalo.",
+   "Limpia la sartén y cuaja los huevos batidos.",
+   "Cuando casi esté hecha, reparte el chorizo con la patata, el perejil y el queso, dóblala y cocina 1 minuto más para que se funda el queso."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "patata",
+    "quantity": "1 pequeña"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "chorizo",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "3"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "al gusto",
+    "optional": true
+   },
+   {
+    "ingredient_id": "queso-cheddar",
+    "quantity": "25 g"
+   }
+  ]
+ },
+ {
+  "id": "paleta-de-cerdo-asada-lentamente-con-limon-ajo-y-salvia-53302",
+  "title_es": "Paleta de cerdo asada lentamente con limón, ajo y salvia",
+  "summary": "Paleta al horno durante horas con pasta de ajo, salvia y limón y la piel crujiente al final; da para varios días.",
+  "minutes": 330,
+  "difficulty": "elaborada",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina",
+   "para-dejar-hecho"
+  ],
+  "servings": 8,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/w36ets1764362474.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53302",
+  "steps": [
+   "Precalienta el horno a 200 °C. Machaca en el mortero el ajo, la salvia, la ralladura de limón, la sal y la pimienta hasta hacer una pasta y mézclala con el aceite.",
+   "Unta la carne con la pasta (sin tocar la piel), haz cortes en la piel, frótala con sal y ata la pieza con cuerda.",
+   "Ponla sobre doble papel de aluminio en una bandeja, sube los bordes formando un paquete y vierte el vino alrededor. Mete al horno, baja a 140 °C y asa 4-5 horas.",
+   "Pasa los jugos a un cazo y redúcelos un tercio a fuego medio.",
+   "Sube el horno a 240 °C, deja solo la piel al descubierto y hornea 10-15 minutos hasta que esté crujiente. Sirve con la salsa."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "ajo",
+    "quantity": "5 dientes"
+   },
+   {
+    "ingredient_id": "salvia",
+    "quantity": "1 manojo"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1",
+    "note": "la ralladura"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "15 g"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "10 g"
+   },
+   {
+    "ingredient_id": "aceite-girasol",
+    "quantity": "50 ml"
+   },
+   {
+    "ingredient_id": "paleta-cerdo",
+    "quantity": "2 kg"
+   },
+   {
+    "ingredient_id": "vino-blanco",
+    "quantity": "500 ml"
+   }
+  ]
+ },
+ {
+  "id": "chuletas-de-cerdo-a-la-criolla-53528",
+  "title_es": "Chuletas de cerdo a la criolla",
+  "summary": "Chuletas marinadas con mostaza y comino, guisadas en una salsa de tomate y cebolla con cilantro.",
+  "minutes": 40,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/087fu71783802698.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53528",
+  "steps": [
+   "Marina las chuletas con la mostaza, el comino, el ajo, sal y pimienta al menos 1 hora en la nevera.",
+   "Dóralas en una sartén con el aceite 3 minutos por lado y resérvalas.",
+   "En la misma sartén cocina la cebolla y el tomate a fuego fuerte 5-7 minutos, removiendo, hasta que se ablanden.",
+   "Devuelve las chuletas, tapa y cuece a fuego medio-bajo unos 15 minutos.",
+   "Sirve con la salsa por encima y el cilantro picado."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "chuleta-cerdo",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "aceite-girasol",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "3 dientes"
+   },
+   {
+    "ingredient_id": "mostaza",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "comino",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "tomate",
+    "quantity": "3"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "cilantro",
+    "quantity": "1 puñado"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "caballa-rellena-de-masala-recheado-52809",
+  "title_es": "Caballa rellena de masala recheado",
+  "summary": "Caballas rellenas y cubiertas con una pasta goana de guindillas, especias, tamarindo y vinagre, doradas en sartén.",
+  "minutes": 90,
+  "difficulty": "elaborada",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/uwxusv1487344500.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/52809",
+  "steps": [
+   "Remoja en el vinagre las guindillas, el jengibre, el ajo, la pimienta, el comino, la cúrcuma, la canela, el clavo, el cardamomo y el tamarindo, con el azúcar y sal. Deja 35-40 minutos.",
+   "Tritura hasta obtener una pasta espesa (añade vinagre solo si hace falta).",
+   "Limpia las caballas, ábrelas por el centro y haz cortes por encima. Rellénalas y cúbrelas con la pasta y deja marinar 30 minutos.",
+   "Dóralas en una sartén con un poco de aceite bien caliente por ambos lados. Sirve con ensalada, lima y arroz."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "caballa",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "guindilla-seca",
+    "quantity": "18"
+   },
+   {
+    "ingredient_id": "jengibre",
+    "quantity": "1 trozo (2 cm)"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "8 dientes"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "1½ cdta"
+   },
+   {
+    "ingredient_id": "comino",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "curcuma",
+    "quantity": "½ cdta"
+   },
+   {
+    "ingredient_id": "canela",
+    "quantity": "1 trocito"
+   },
+   {
+    "ingredient_id": "clavo",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "cardamomo",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "azucar",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "tamarindo",
+    "quantity": "2 bolitas"
+   },
+   {
+    "ingredient_id": "vinagre",
+    "quantity": "2½ cdas"
+   },
+   {
+    "ingredient_id": "aceite-girasol",
+    "quantity": "3 cdas"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "guiso-de-pescado-y-marisco-a-la-provenzal-52918",
+  "title_es": "Guiso de pescado y marisco a la provenzal",
+  "summary": "Guiso de gambas, mejillones y pescado blanco con hinojo, naranja, anís estrellado y harissa.",
+  "minutes": 60,
+  "difficulty": "elaborada",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/vptqpw1511798500.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/52918",
+  "steps": [
+   "Pela las gambas dejando la cola. Fríe las cáscaras en 1 cda de aceite 5 minutos, añade el vino, reduce dos tercios, vierte el caldo y cuela.",
+   "En una cazuela con el resto del aceite pocha tapados el hinojo, la cebolla y el ajo 10 minutos. Cuece aparte la patata en dados 5 minutos.",
+   "Añade a la cazuela una tira de piel de naranja, el anís, el laurel y la harissa y rehoga 5-10 minutos. Incorpora el concentrado, luego el tomate y el caldo, y cuece 10 minutos.",
+   "Agrega la patata, los mejillones limpios, el pescado en trozos y las gambas; tapa y cocina 5 minutos hasta que se abran los mejillones.",
+   "Sirve con tomillo y pan tostado."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "gamba",
+    "quantity": "6 grandes"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "3 cdas"
+   },
+   {
+    "ingredient_id": "vino-blanco",
+    "quantity": "150 ml"
+   },
+   {
+    "ingredient_id": "caldo-pescado",
+    "quantity": "200 ml"
+   },
+   {
+    "ingredient_id": "hinojo",
+    "quantity": "1 pequeño"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1 pequeña"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "3 dientes"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "1 grande"
+   },
+   {
+    "ingredient_id": "naranja",
+    "quantity": "1",
+    "note": "una tira de piel"
+   },
+   {
+    "ingredient_id": "anis-estrellado",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "laurel",
+    "quantity": "1 hoja"
+   },
+   {
+    "ingredient_id": "harissa",
+    "quantity": "1½ cdta"
+   },
+   {
+    "ingredient_id": "tomate-concentrado",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "tomate-triturado",
+    "quantity": "400 g"
+   },
+   {
+    "ingredient_id": "mejillon",
+    "quantity": "1 puñado"
+   },
+   {
+    "ingredient_id": "pescado-blanco",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "tomillo",
+    "quantity": "2 ramitas"
+   },
+   {
+    "ingredient_id": "pan",
+    "quantity": "al gusto",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "ukha-sopa-rusa-de-pescado-53079",
+  "title_es": "Ukha (sopa rusa de pescado)",
+  "summary": "Sopa limpia de bacalao y salmón con patata, zanahoria y laurel.",
+  "minutes": 45,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/7n8su21699013057.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53079",
+  "steps": [
+   "Pocha la cebolla en el aceite hasta que empiece a caramelizarse y añade la zanahoria en rodajas 4 minutos.",
+   "Vierte el caldo y el agua, añade las patatas en dados, el laurel y unos granos de pimienta, sala y lleva a ebullición.",
+   "Tapa y cuece a fuego suave unos 25 minutos, hasta que la patata esté hecha.",
+   "Añade el pescado en dados y cocina solo hasta que esté opaco, 3-4 minutos. Sirve con eneldo o perejil."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "caldo-pescado",
+    "quantity": "700 ml"
+   },
+   {
+    "ingredient_id": "agua",
+    "quantity": "700 ml"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "4 grandes"
+   },
+   {
+    "ingredient_id": "laurel",
+    "quantity": "3 hojas"
+   },
+   {
+    "ingredient_id": "bacalao",
+    "quantity": "250 g",
+    "note": "fresco"
+   },
+   {
+    "ingredient_id": "salmon",
+    "quantity": "250 g"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto",
+    "note": "en grano"
+   },
+   {
+    "ingredient_id": "eneldo",
+    "quantity": "al gusto",
+    "optional": true
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "merluza-con-caldo-de-alubias-y-chorizo-53152",
+  "title_es": "Merluza con caldo de alubias blancas y chorizo",
+  "summary": "Lomos de merluza con la piel crujiente sobre un caldo de alubias con pimentón, chorizo y picatostes.",
+  "minutes": 60,
+  "difficulty": "elaborada",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/4yjart1763248459.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53152",
+  "steps": [
+   "Escurre las alubias remojadas y cuécelas en 2 l de agua con 3 dientes de ajo enteros, el laurel y el tomillo unos 30 minutos o hasta que estén tiernas (con alubias de bote, sáltate este paso). Hiérvelas fuerte los primeros 10 minutos (las alubias secas lo necesitan para ser seguras) y luego baja el fuego.",
+   "Dora el pan en dados con 2 cdas de aceite y el ajo restante; sácalo. Fríe el chorizo hasta que esté crujiente y resérvalo con el pan.",
+   "Pocha la cebolla con otras 2 cdas de aceite 5 minutos, añade el pimentón, las alubias escurridas, el caldo y sal y cuece 5-10 minutos. Añade el perejil.",
+   "Salpimienta la merluza y dórala con el aceite restante 3-5 minutos por el lado de la piel y otros 3-5 por el otro.",
+   "Sirve las alubias en platos hondos con la merluza encima, los picatostes y el chorizo."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "alubia-blanca",
+    "quantity": "450 g",
+    "note": "secas, en remojo la noche antes"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "4 dientes"
+   },
+   {
+    "ingredient_id": "laurel",
+    "quantity": "2 hojas"
+   },
+   {
+    "ingredient_id": "tomillo",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "6 cdas"
+   },
+   {
+    "ingredient_id": "pan",
+    "quantity": "100 g"
+   },
+   {
+    "ingredient_id": "chorizo",
+    "quantity": "100 g"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pimenton",
+    "quantity": "3 cdtas"
+   },
+   {
+    "ingredient_id": "caldo-pollo",
+    "quantity": "1 l"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "1 puñado"
+   },
+   {
+    "ingredient_id": "merluza",
+    "quantity": "6 lomos"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "arroz-con-gambas-y-chorizo-en-una-olla-53184",
+  "title_es": "Arroz con gambas y chorizo en una olla",
+  "summary": "Arroz con pimientos, tomate, chorizo y gambas hecho en una sola sartén en 20 minutos.",
+  "minutes": 20,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "rapida"
+  ],
+  "servings": 3,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/sl6vqv1763335988.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53184",
+  "steps": [
+   "Pon agua a hervir. En una sartén honda con tapa, sofríe a fuego fuerte la cebolla, los pimientos, el chorizo y el ajo en el aceite 3 minutos.",
+   "Añade el arroz, el tomate y 500 ml de agua hirviendo, tapa y cuece a fuego fuerte 12 minutos.",
+   "Destapa, remueve e incorpora las gambas (con un chorrito de agua si está seco). Cocina 1 minuto más, hasta que estén rosadas y el arroz tierno."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pimiento-rojo",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "pimiento-verde",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "chorizo",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "arroz-basmati",
+    "quantity": "250 g"
+   },
+   {
+    "ingredient_id": "tomate-triturado",
+    "quantity": "400 g"
+   },
+   {
+    "ingredient_id": "gamba",
+    "quantity": "200 g",
+    "note": "peladas"
+   },
+   {
+    "ingredient_id": "agua",
+    "quantity": "500 ml"
+   }
+  ]
+ },
+ {
+  "id": "curry-rojo-thai-de-gambas-53205",
+  "title_es": "Curry rojo thai de gambas",
+  "summary": "Curry rápido de gambas con tomate y un toque de crema de coco; listo en 20 minutos.",
+  "minutes": 20,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina",
+   "rapida"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/qqlwv91763501559.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53205",
+  "steps": [
+   "Pocha la cebolla y el jengibre en el aceite unos minutos.",
+   "Añade la pasta de curry y rehoga 1 minuto.",
+   "Vierte el tomate y la crema de coco, lleva a ebullición y cuece 5 minutos (con un chorrito de agua si espesa demasiado).",
+   "Añade las gambas y cocina 5-10 minutos según su tamaño. Sirve con arroz y cilantro."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "aceite-girasol",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "jengibre",
+    "quantity": "1 cdta",
+    "note": "rallado"
+   },
+   {
+    "ingredient_id": "pasta-curry",
+    "quantity": "2 cdtas",
+    "note": "roja"
+   },
+   {
+    "ingredient_id": "tomate-triturado",
+    "quantity": "400 g"
+   },
+   {
+    "ingredient_id": "crema-coco",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "gamba",
+    "quantity": "400 g",
+    "note": "crudas, congeladas"
+   },
+   {
+    "ingredient_id": "cilantro",
+    "quantity": "al gusto",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "ensalada-de-fideos-de-arroz-con-gambas-53244",
+  "title_es": "Ensalada de fideos de arroz con gambas",
+  "summary": "Ensalada vietnamita fresca de fideos, gambas, pepino y hierbas con aliño de lima y salsa de pescado.",
+  "minutes": 25,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/0iryz91763778419.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53244",
+  "steps": [
+   "Si quieres chalota crujiente, enharínala ligeramente y fríela 1 minuto en aceite caliente; escurre y sala.",
+   "Mezcla el zumo de lima, el azúcar, la salsa de pescado y el ajo para el aliño.",
+   "Cubre los fideos con agua hirviendo 2 minutos, enjuágalos con agua fría y escúrrelos muy bien.",
+   "Mezcla los fideos con las gambas cocidas, la cebolla morada, la guindilla, el pepino, el cilantro y la menta.",
+   "Aliña y termina con los cacahuetes y la chalota."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "fideos-arroz",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "gamba",
+    "quantity": "200 g",
+    "note": "cocidas"
+   },
+   {
+    "ingredient_id": "cebolla-morada",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "guindilla-fresca",
+    "quantity": "1 roja"
+   },
+   {
+    "ingredient_id": "pepino",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "cilantro",
+    "quantity": "1 puñado"
+   },
+   {
+    "ingredient_id": "hierbabuena",
+    "quantity": "1 puñado",
+    "note": "menta"
+   },
+   {
+    "ingredient_id": "cacahuete",
+    "quantity": "2 cdas",
+    "note": "tostados"
+   },
+   {
+    "ingredient_id": "lima",
+    "quantity": "3",
+    "note": "el zumo"
+   },
+   {
+    "ingredient_id": "azucar-moreno",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "salsa-pescado",
+    "quantity": "2 cdtas"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente"
+   },
+   {
+    "ingredient_id": "chalota",
+    "quantity": "1",
+    "optional": true
+   },
+   {
+    "ingredient_id": "aceite-girasol",
+    "quantity": "para freír",
+    "optional": true
+   },
+   {
+    "ingredient_id": "harina-trigo",
+    "quantity": "1 cda",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "gambas-salteadas-con-tirabeques-53375",
+  "title_es": "Gambas salteadas con tirabeques",
+  "summary": "Salteado chino al wok de gambas y tirabeques con jengibre, ajo y sésamo; 10 minutos de fuego.",
+  "minutes": 30,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "alto-proteina"
+  ],
+  "servings": 3,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/fpl3mv1766433431.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53375",
+  "steps": [
+   "Mezcla la maicena, el jerez y la sal, añade las gambas peladas y deja marinar 15-20 minutos.",
+   "Calienta el wok 1 minuto a fuego fuerte, añade el aceite y saltea el jengibre y el ajo 30 segundos.",
+   "Incorpora las gambas con su marinada, los tirabeques, la soja y el caldo y saltea unos 2 minutos, hasta que las gambas estén rosadas.",
+   "Añade la cebolleta, saltea 1 minuto, apaga el fuego y riega con el aceite de sésamo. Sirve con arroz."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "maicena",
+    "quantity": "2 cdtas"
+   },
+   {
+    "ingredient_id": "vino-jerez",
+    "quantity": "1 cda",
+    "note": "seco"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "½ cdta"
+   },
+   {
+    "ingredient_id": "gamba",
+    "quantity": "450 g",
+    "note": "peladas"
+   },
+   {
+    "ingredient_id": "aceite-cacahuete",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "jengibre",
+    "quantity": "1 cda",
+    "note": "picado"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "3 dientes"
+   },
+   {
+    "ingredient_id": "tirabeque",
+    "quantity": "225 g"
+   },
+   {
+    "ingredient_id": "salsa-soja",
+    "quantity": "2 cdtas"
+   },
+   {
+    "ingredient_id": "caldo-pollo",
+    "quantity": "60 ml"
+   },
+   {
+    "ingredient_id": "cebolleta",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "aceite-sesamo",
+    "quantity": "2 cdtas"
+   }
+  ]
+ },
+ {
+  "id": "sopa-de-cebolla-francesa-52903",
+  "title_es": "Sopa de cebolla francesa",
+  "summary": "Cebolla caramelizada despacio, vino blanco y caldo, gratinada con pan y gruyère.",
+  "minutes": 70,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/xvrrux1511783685.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/52903",
+  "steps": [
+   "Funde la mantequilla con el aceite en una olla, añade la cebolla en juliana y pócha tapada 10 minutos.",
+   "Añade el azúcar y cocina 20 minutos más, removiendo a menudo, hasta que esté bien caramelizada. Incorpora el ajo al final.",
+   "Espolvorea la harina, remueve y añade poco a poco el vino y después el caldo caliente. Tapa y cuece 15-20 minutos.",
+   "Sirve en cuencos aptos para horno, pon encima el pan tostado y el queso rallado y gratina hasta que se funda."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "mantequilla",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1 kg"
+   },
+   {
+    "ingredient_id": "azucar",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "4 dientes"
+   },
+   {
+    "ingredient_id": "harina-trigo",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "vino-blanco",
+    "quantity": "250 ml"
+   },
+   {
+    "ingredient_id": "caldo-carne",
+    "quantity": "1 l"
+   },
+   {
+    "ingredient_id": "pan",
+    "quantity": "4 rebanadas"
+   },
+   {
+    "ingredient_id": "queso-gruyere",
+    "quantity": "140 g"
+   }
+  ]
+ },
+ {
+  "id": "snert-sopa-holandesa-de-guisantes-52981",
+  "title_es": "Snert (sopa holandesa de guisantes)",
+  "summary": "Potaje espeso de guisante seco con verduras, cerdo y salchicha ahumada; mejor al día siguiente.",
+  "minutes": 100,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "alto-proteina",
+   "para-dejar-hecho"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/9ptx0a1565090843.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/52981",
+  "steps": [
+   "Pon en una olla el agua, los guisantes secos, el cerdo y la pastilla de caldo. Lleva a ebullición y cuece tapado 45 minutos, desespumando.",
+   "Saca la carne, deshuésala y córtala fina.",
+   "Añade a la olla el apio, la zanahoria, la patata, la cebolla, el puerro y el apionabo troceados y cuece destapado 30 minutos (añade agua si se pega).",
+   "Mete la salchicha los últimos 15 minutos; luego sácala y córtala en rodajas.",
+   "Tritura la sopa si la quieres fina, salpimienta y vuelve a añadir la carne y la salchicha."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "agua",
+    "quantity": "2 l"
+   },
+   {
+    "ingredient_id": "guisante-partido",
+    "quantity": "300 g"
+   },
+   {
+    "ingredient_id": "chuleta-cerdo",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "bacon",
+    "quantity": "100 g",
+    "note": "en un trozo"
+   },
+   {
+    "ingredient_id": "caldo-verduras",
+    "quantity": "1 pastilla"
+   },
+   {
+    "ingredient_id": "apio",
+    "quantity": "2 ramas"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "1 grande"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1 pequeña"
+   },
+   {
+    "ingredient_id": "puerro",
+    "quantity": "1 pequeño"
+   },
+   {
+    "ingredient_id": "apionabo",
+    "quantity": "150 g"
+   },
+   {
+    "ingredient_id": "salchicha",
+    "quantity": "450 g",
+    "note": "ahumada"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "blinis-de-trigo-sarraceno-53080",
+  "title_es": "Blinis de trigo sarraceno",
+  "summary": "Tortitas rusas pequeñas y esponjosas de trigo sarraceno, para tomar con salmón ahumado o yogur.",
+  "minutes": 110,
+  "difficulty": "elaborada",
+  "meal": "desayuno",
+  "tags": [
+   "veggie"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/0206h11699013358.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53080",
+  "steps": [
+   "Mezcla las dos harinas con la sal y la levadura, haz un hueco y añade la leche templada batiendo hasta que no haya grumos. Tapa y deja que doble volumen, 1 hora.",
+   "Incorpora la mantequilla fundida y la yema. Monta la clara a punto de nieve y añádela con movimientos envolventes. Deja reposar 20 minutos.",
+   "Engrasa ligeramente una sartén antiadherente a fuego medio y echa cucharadas pequeñas de masa sin amontonarlas.",
+   "Cuando salgan burbujas (1 minuto), dales la vuelta y cocina 30 segundos más. Tápalos con un paño mientras haces el resto."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "harina-trigo-sarraceno",
+    "quantity": "60 g"
+   },
+   {
+    "ingredient_id": "harina-trigo",
+    "quantity": "85 g"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "½ cdta"
+   },
+   {
+    "ingredient_id": "levadura-panadero",
+    "quantity": "1 cdta",
+    "note": "seca"
+   },
+   {
+    "ingredient_id": "leche",
+    "quantity": "240 ml"
+   },
+   {
+    "ingredient_id": "mantequilla",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "1"
+   }
+  ]
+ },
+ {
+  "id": "hummus-con-yogur-griego-53269",
+  "title_es": "Hummus con yogur griego",
+  "summary": "Hummus cremoso en 5 minutos con un toque de yogur griego y poco tahini.",
+  "minutes": 10,
+  "difficulty": "sencilla",
+  "meal": "snack",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida",
+   "para-dejar-hecho"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/gpon5u1763801180.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53269",
+  "steps": [
+   "Escurre los garbanzos guardando el líquido del bote.",
+   "Tritura los garbanzos con el tahini, el ajo y el yogur hasta que quede fino.",
+   "Añade el líquido de los garbanzos cucharada a cucharada hasta lograr la textura que te guste.",
+   "Pasa a un cuenco, añade un chorrito de limón y ajusta de sal."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "garbanzo",
+    "quantity": "1 bote (400 g)"
+   },
+   {
+    "ingredient_id": "tahini",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente grande"
+   },
+   {
+    "ingredient_id": "yogur-griego",
+    "quantity": "3 cdas"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "½",
+    "note": "el zumo"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "rollitos-de-cerdo-y-col-en-freidora-de-aire-53373",
+  "title_es": "Rollitos de cerdo y col en freidora de aire",
+  "summary": "Rollitos tipo egg roll rellenos de cerdo, col y zanahoria, crujientes sin freír en aceite.",
+  "minutes": 40,
+  "difficulty": "elaborada",
+  "meal": "snack",
+  "tags": [],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/grhn401765687086.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53373",
+  "steps": [
+   "Dora la carne picada en una sartén con el aceite, desmenuzándola, 6-8 minutos.",
+   "Añade el ajo, el jengibre, la zanahoria rallada, la cebolleta y la col en tiras y cocina 3-4 minutos hasta que la col se ablande. Aliña con la soja y el vinagre de arroz y deja templar.",
+   "Pon una cucharada de relleno en cada lámina, dobla los lados y enrolla apretando; sella el borde con un poco de agua.",
+   "Pinta los rollitos con un poco de aceite y cocínalos en la freidora de aire a 200 °C unos 10 minutos, girándolos a mitad.",
+   "Sirve con salsa de ciruela o soja para mojar."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "1 cda + para pintar"
+   },
+   {
+    "ingredient_id": "carne-picada-cerdo",
+    "quantity": "450 g"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente"
+   },
+   {
+    "ingredient_id": "jengibre",
+    "quantity": "1 cda",
+    "note": "rallado"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "cebolleta",
+    "quantity": "3"
+   },
+   {
+    "ingredient_id": "repollo",
+    "quantity": "250 g"
+   },
+   {
+    "ingredient_id": "salsa-soja",
+    "quantity": "1 cda + para mojar"
+   },
+   {
+    "ingredient_id": "vinagre-arroz",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "masa-wonton",
+    "quantity": "12 láminas grandes"
+   },
+   {
+    "ingredient_id": "salsa-ciruela",
+    "quantity": "al gusto",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "salsa-ahumada-de-tomate-y-pimiento-53479",
+  "title_es": "Salsa ahumada de tomate y pimiento",
+  "summary": "Salsa fresca picada de cherrys, pimiento rojo, cebolla morada y pimentón para mojar o acompañar.",
+  "minutes": 10,
+  "difficulty": "sencilla",
+  "meal": "snack",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/hkz4k71782590338.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53479",
+  "steps": [
+   "Pon todos los ingredientes en la picadora.",
+   "Pulsa varias veces hasta que esté picado pero no hecho puré.",
+   "Pasa a un cuenco, sazona y añade una pizca de azúcar."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "cebolla-morada",
+    "quantity": "1 pequeña"
+   },
+   {
+    "ingredient_id": "cilantro",
+    "quantity": "1 manojo"
+   },
+   {
+    "ingredient_id": "tomate-cherry",
+    "quantity": "125 g"
+   },
+   {
+    "ingredient_id": "pimiento-rojo",
+    "quantity": "½"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "3 cdas",
+    "note": "virgen extra"
+   },
+   {
+    "ingredient_id": "vinagre-tinto",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "pimenton",
+    "quantity": "1½ cdta",
+    "note": "ahumado"
+   },
+   {
+    "ingredient_id": "azucar",
+    "quantity": "1 pizca"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "almojabanas-colombianas-de-queso-53529",
+  "title_es": "Almojábanas colombianas de queso",
+  "summary": "Panecillos de harina de maíz y queso, esponjosos y sin gluten, para merendar.",
+  "minutes": 40,
+  "difficulty": "sencilla",
+  "meal": "snack",
+  "tags": [
+   "veggie"
+  ],
+  "servings": 8,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/ymk7gt1783803106.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53529",
+  "steps": [
+   "Precalienta el horno a 200 °C.",
+   "Mezcla en la picadora la harina de maíz con el queso fresco y la mozzarella.",
+   "Añade la mantequilla, la levadura, la sal, los huevos y la leche y mezcla bien.",
+   "Divide en 8 bolas y colócalas en una bandeja engrasada.",
+   "Hornea 25-30 minutos hasta que estén doradas. Sírvelas templadas."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "harina-maiz-precocida",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "queso-fresco",
+    "quantity": "400 g"
+   },
+   {
+    "ingredient_id": "mozzarella",
+    "quantity": "120 g"
+   },
+   {
+    "ingredient_id": "mantequilla",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "levadura-quimica",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "¼ cdta"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "leche",
+    "quantity": "4 cdas"
+   }
+  ]
+ },
+ {
+  "id": "ajoblanco-53169",
+  "title_es": "Ajoblanco",
+  "summary": "Sopa fría andaluza de almendra, pan, ajo y aceite: refrescante y lista en minutos.",
+  "minutes": 80,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/5jdtie1763289302.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53169",
+  "steps": [
+   "Pon el pan en un bol con 350 ml de agua y déjalo 10 minutos.",
+   "Tritura el pan con su agua, las almendras, el ajo, el aceite, el vinagre, otros 350 ml de agua y 1 cdta de sal hasta que quede muy fino.",
+   "Enfría en la nevera al menos 1 hora y sirve con un hilo de aceite y pimienta negra."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "pan",
+    "quantity": "150 g",
+    "note": "blanco, del día anterior"
+   },
+   {
+    "ingredient_id": "almendra",
+    "quantity": "200 g",
+    "note": "crudas y peladas"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "50 ml",
+    "note": "virgen extra"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente"
+   },
+   {
+    "ingredient_id": "vinagre-tinto",
+    "quantity": "1½ cda"
+   },
+   {
+    "ingredient_id": "agua",
+    "quantity": "700 ml"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto",
+    "optional": true
+   }
+  ]
+ },
+ {
+  "id": "banh-mi-vegano-de-tempeh-53250",
+  "title_es": "Bánh mì vegano de tempeh",
+  "summary": "Baguette con hummus, tempeh, verduras encurtidas al momento, hierbas y salsa picante.",
+  "minutes": 20,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/sonirb1763782831.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53250",
+  "steps": [
+   "Mezcla las verduras en tiras con el vinagre, el azúcar y 1 cdta de sal y déjalas encurtir mientras preparas el resto.",
+   "Calienta el horno a 180 °C. Corta la baguette en cuatro trozos, ábrelos y tuéstalos 5 minutos.",
+   "Unta todas las piezas con hummus y pon el tempeh en lonchas sobre la mitad de ellas.",
+   "Añade las verduras escurridas, el cilantro, la menta y salsa picante, y cierra los bocadillos."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "verduras-variadas",
+    "quantity": "150 g",
+    "note": "zanahoria, pepino, rábano… en tiras"
+   },
+   {
+    "ingredient_id": "vinagre",
+    "quantity": "3 cdas"
+   },
+   {
+    "ingredient_id": "azucar",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "pan",
+    "quantity": "1 baguette grande"
+   },
+   {
+    "ingredient_id": "hummus",
+    "quantity": "100 g"
+   },
+   {
+    "ingredient_id": "tempeh",
+    "quantity": "175 g",
+    "note": "o tofu firme"
+   },
+   {
+    "ingredient_id": "cilantro",
+    "quantity": "1 puñado"
+   },
+   {
+    "ingredient_id": "hierbabuena",
+    "quantity": "1 puñado",
+    "note": "menta"
+   },
+   {
+    "ingredient_id": "salsa-picante",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "berenjenas-con-harissa-garbanzos-y-yogur-al-comino-52817",
+  "title_es": "Berenjenas con harissa, garbanzos y yogur al comino",
+  "summary": "Berenjenas pequeñas enteras a la sartén, con garbanzos, cherrys y harissa, servidas con yogur.",
+  "minutes": 40,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/yqwtvu1487426027.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/52817",
+  "steps": [
+   "Calienta el aceite en una sartén grande a fuego fuerte, añade las berenjenas y baja a medio. Salpimienta y dóralas por todos los lados.",
+   "Sigue cocinándolas unos 20 minutos, girándolas, hasta que estén tiernas; si se queman, baja el fuego y añade un chorrito de agua.",
+   "Mezcla la harissa con los garbanzos y los tomates, añádelos a la sartén y cocina 5 minutos hasta que el tomate se rompa. Ajusta con agua para que quede jugoso.",
+   "Mezcla el yogur con el comino, sal y pimienta. Sirve las berenjenas con perejil y el yogur al lado."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "4 cdas"
+   },
+   {
+    "ingredient_id": "berenjena",
+    "quantity": "6 pequeñas"
+   },
+   {
+    "ingredient_id": "harissa",
+    "quantity": "½ cda"
+   },
+   {
+    "ingredient_id": "garbanzo",
+    "quantity": "1 bote (400 g)"
+   },
+   {
+    "ingredient_id": "tomate-cherry",
+    "quantity": "300 g"
+   },
+   {
+    "ingredient_id": "yogur-griego",
+    "quantity": "350 g"
+   },
+   {
+    "ingredient_id": "comino",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "1 puñado"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "lentejas-salteadas-con-verduras-y-tahini-52869",
+  "title_es": "Lentejas salteadas con verduras y tahini",
+  "summary": "Salteado de lentejas cocidas con judías verdes, calabacín, pimiento y kale en una salsa cremosa de tahini y limón.",
+  "minutes": 20,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/vpxyqt1511464175.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/52869",
+  "steps": [
+   "Mezcla el tahini con la ralladura y el zumo de limón y 50 ml de agua fría; sazona.",
+   "Saltea la cebolla morada con el aceite y una pizca de sal 2 minutos en un wok.",
+   "Añade el ajo, el pimiento, las judías verdes y el calabacín y saltea 5 minutos.",
+   "Incorpora el kale, las lentejas y la salsa de tahini y remueve un par de minutos hasta que el kale se ablande."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "tahini",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "cebolla-morada",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "1 diente"
+   },
+   {
+    "ingredient_id": "pimiento-amarillo",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "judia-verde",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "calabacin",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "kale",
+    "quantity": "100 g"
+   },
+   {
+    "ingredient_id": "lenteja",
+    "quantity": "250 g",
+    "note": "cocidas"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "sopa-china-de-huevo-52955",
+  "title_es": "Sopa china de huevo",
+  "summary": "Caldo ligero con guisantes, champiñones y hebras de huevo; en 10 minutos.",
+  "minutes": 10,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "rapida"
+  ],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/1529446137.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/52955",
+  "steps": [
+   "Lleva el caldo a ebullición en un wok o cazo con la sal, el azúcar, la pimienta y el aceite de sésamo.",
+   "Añade los guisantes y los champiñones laminados.",
+   "Disuelve la maicena en el agua y añádela poco a poco hasta que el caldo espese ligeramente.",
+   "Vierte el huevo batido en hilo removiendo unos segundos y sirve con la cebolleta."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "caldo-pollo",
+    "quantity": "720 ml"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "¼ cdta"
+   },
+   {
+    "ingredient_id": "azucar",
+    "quantity": "¼ cdta"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "1 pizca",
+    "note": "mejor blanca"
+   },
+   {
+    "ingredient_id": "aceite-sesamo",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "guisante",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "champinon",
+    "quantity": "50 g"
+   },
+   {
+    "ingredient_id": "maicena",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "agua",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "cebolleta",
+    "quantity": "2 cdas",
+    "note": "picada"
+   }
+  ]
+ },
+ {
+  "id": "crema-marroqui-de-zanahoria-53047",
+  "title_es": "Crema marroquí de zanahoria",
+  "summary": "Zanahoria asada con comino y cilantro, triturada y perfumada con garam masala y limón.",
+  "minutes": 35,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie",
+   "para-dejar-hecho"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/jcr46d1614763831.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53047",
+  "steps": [
+   "Precalienta el horno a 180 °C.",
+   "Mezcla la zanahoria, la cebolla, el ajo, el comino, el cilantro molido, sal y el aceite y ásalo en una bandeja 10-12 minutos, hasta que la zanahoria se ablande.",
+   "Tritura con un poco de agua hasta que esté fino y cuela si lo quieres muy suave.",
+   "Calienta en un cazo con 500 ml de agua, lleva a ebullición y añade el garam masala y sal.",
+   "Retira del fuego, añade el zumo de limón y sirve caliente."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "6"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "4 dientes"
+   },
+   {
+    "ingredient_id": "comino",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "cilantro-molido",
+    "quantity": "½ cdta"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "garam-masala",
+    "quantity": "¼ cdta"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1 cdta",
+    "note": "zumo"
+   },
+   {
+    "ingredient_id": "agua",
+    "quantity": "600 ml"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "ensalada-olivier-ensaladilla-rusa-53081",
+  "title_es": "Ensalada Olivier (ensaladilla rusa)",
+  "summary": "La ensaladilla rusa original: patata, zanahoria, huevo, salchicha, guisantes y eneldo con mayonesa.",
+  "minutes": 40,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "para-dejar-hecho"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/ebvuir1699013665.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53081",
+  "steps": [
+   "Corta la patata y la zanahoria en dados iguales y cuécelos en agua con sal y vinagre unos 15 minutos. Escurre y deja enfriar.",
+   "Cuece los huevos 10 minutos, enfríalos y córtalos en dados.",
+   "Corta la salchicha en dados y pica la cebolleta y el eneldo.",
+   "Mezcla todo con los guisantes, añade la mayonesa y el eneldo y salpimienta.",
+   "Tapa y refrigera al menos 1 hora antes de servir."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "patata",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "3"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "vinagre",
+    "quantity": "½ cda"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "salchicha",
+    "quantity": "200 g",
+    "note": "cocida tipo frankfurt"
+   },
+   {
+    "ingredient_id": "eneldo",
+    "quantity": "1 manojo"
+   },
+   {
+    "ingredient_id": "guisante",
+    "quantity": "1 lata (250 g)"
+   },
+   {
+    "ingredient_id": "cebolleta",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "mayonesa",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "patatas-bravas-al-horno-53172",
+  "title_es": "Patatas bravas al horno",
+  "summary": "Patatas asadas crujientes con salsa brava casera de tomate y pimentón, sin freír.",
+  "minutes": 65,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "veggie"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/bvg8sn1763298713.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53172",
+  "steps": [
+   "Pocha la cebolla en 3 cdas de aceite unos 5 minutos.",
+   "Añade el ajo, el tomate, el concentrado, el pimentón, el chile, el azúcar y sal; lleva a ebullición y cuece 10 minutos a fuego suave hasta que espese.",
+   "Precalienta el horno a 200 °C. Seca las patatas troceadas, mézclalas con 2 cdas de aceite, sal y pimienta y ásalas 40-50 minutos hasta que estén doradas y crujientes.",
+   "Sirve las patatas con la salsa por encima y perejil picado."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "5 cdas"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1 pequeña"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "tomate-triturado",
+    "quantity": "225 g"
+   },
+   {
+    "ingredient_id": "tomate-concentrado",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "pimenton",
+    "quantity": "2 cdtas",
+    "note": "dulce"
+   },
+   {
+    "ingredient_id": "chile-polvo",
+    "quantity": "1 pizca"
+   },
+   {
+    "ingredient_id": "azucar",
+    "quantity": "1 pizca"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "al gusto",
+    "optional": true
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "900 g"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "ensalada-vietnamita-de-zanahoria-y-lombarda-53246",
+  "title_es": "Ensalada vietnamita de zanahoria y lombarda",
+  "summary": "Ensalada crujiente de zanahoria, lombarda y cebolla morada con lima, menta, cilantro y cacahuete.",
+  "minutes": 15,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie",
+   "rapida"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/dbazbg1763779999.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53246",
+  "steps": [
+   "Corta fino la zanahoria, la lombarda y la cebolla y ponlas en un bol.",
+   "Mezcla el zumo de lima, el aceite, la guindilla y el azúcar hasta que se disuelva.",
+   "Aliña las verduras, añade las hierbas y mezcla de nuevo.",
+   "Termina con los cacahuetes por encima."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "4"
+   },
+   {
+    "ingredient_id": "lombarda",
+    "quantity": "½"
+   },
+   {
+    "ingredient_id": "cebolla-morada",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "hierbabuena",
+    "quantity": "1 puñado",
+    "note": "menta"
+   },
+   {
+    "ingredient_id": "cilantro",
+    "quantity": "1 puñado"
+   },
+   {
+    "ingredient_id": "cacahuete",
+    "quantity": "1 puñado",
+    "note": "tostados"
+   },
+   {
+    "ingredient_id": "lima",
+    "quantity": "2",
+    "note": "el zumo"
+   },
+   {
+    "ingredient_id": "aceite-cacahuete",
+    "quantity": "1 cda"
+   },
+   {
+    "ingredient_id": "guindilla-fresca",
+    "quantity": "1 roja"
+   },
+   {
+    "ingredient_id": "azucar-moreno",
+    "quantity": "1 cda"
+   }
+  ]
+ },
+ {
+  "id": "berenjena-gratinada-con-hummus-y-ensalada-de-nueces-53278",
+  "title_es": "Berenjena gratinada con hummus y ensalada de nueces",
+  "summary": "Rodajas de berenjena al grill cubiertas de hummus y pan rallado crujiente, con ensalada de cherrys, nueces y perejil.",
+  "minutes": 30,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "sano",
+   "veggie"
+  ],
+  "servings": 3,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/zub3s91764110535.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53278",
+  "steps": [
+   "Corta la berenjena en rodajas, ponlas en una bandeja, píntalas con poco aceite y salpimienta. Gratínalas 15 minutos, girándolas dos veces.",
+   "Tritura el pan en migas y mézclalo con 2 cdtas de aceite.",
+   "Unta cada rodaja con hummus, presiona ese lado sobre las migas y gratina otros 3 minutos hasta que se doren.",
+   "Mezcla las nueces, el perejil y los cherrys con sal, el limón y el aceite de oliva. Sirve con el resto del hummus."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "berenjena",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "aceite-girasol",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "pan",
+    "quantity": "3 rebanadas finas"
+   },
+   {
+    "ingredient_id": "hummus",
+    "quantity": "300 g"
+   },
+   {
+    "ingredient_id": "nuez",
+    "quantity": "100 g"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "40 g"
+   },
+   {
+    "ingredient_id": "tomate-cherry",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "½",
+    "note": "el zumo"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "1 chorrito",
+    "note": "virgen extra"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "ensalada-de-col-con-mostaza-y-limon-53312",
+  "title_es": "Ensalada de col con mostaza y limón",
+  "summary": "Coleslaw de dos coles, zanahoria y apio con aliño de mostaza en grano y limón; aquí con menos mayonesa.",
+  "minutes": 15,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "veggie",
+   "rapida",
+   "para-dejar-hecho"
+  ],
+  "servings": 6,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/e2g2r21764367568.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53312",
+  "steps": [
+   "Bate la mayonesa con la ralladura y el zumo de limón, el vinagre, la mostaza y la sal de apio y salpimienta bien.",
+   "Corta fino el repollo y la lombarda, ralla la zanahoria y pica la cebolla y el apio.",
+   "Mezcla todo con el aliño y guarda en la nevera. Se puede hacer el día antes."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "mayonesa",
+    "quantity": "150 g"
+   },
+   {
+    "ingredient_id": "limon",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "vinagre-manzana",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "mostaza",
+    "quantity": "2 cdas",
+    "note": "a la antigua"
+   },
+   {
+    "ingredient_id": "sazonador",
+    "quantity": "1 cdta",
+    "note": "sal de apio"
+   },
+   {
+    "ingredient_id": "repollo",
+    "quantity": "¼"
+   },
+   {
+    "ingredient_id": "lombarda",
+    "quantity": "¼"
+   },
+   {
+    "ingredient_id": "zanahoria",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "1"
+   },
+   {
+    "ingredient_id": "apio",
+    "quantity": "2 ramas"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "al gusto"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "al gusto"
+   }
+  ]
+ },
+ {
+  "id": "ensalada-liegeoise-de-patata-judias-y-bacon-53467",
+  "title_es": "Ensalada liegeoise de patata, judías verdes y bacon",
+  "summary": "Ensalada templada belga de patata con piel, judías verdes crujientes y bacon con vinagreta de mostaza.",
+  "minutes": 35,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [],
+  "servings": 2,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/ji3mho1782499823.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53467",
+  "steps": [
+   "Cuece las patatas sin pelar en trozos en agua con sal hasta que estén tiernas y sácalas con una espumadera.",
+   "En la misma agua cuece las judías verdes hasta que estén casi hechas y enfríalas bajo el grifo.",
+   "Dora el bacon en una sartén antiadherente un par de minutos y deja que se temple.",
+   "Mezcla el aceite, el vinagre y la mostaza. Junta patatas, judías, bacon, cebolla, perejil y la vinagreta; salpimienta y sirve (con huevo cocido si quieres)."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "patata",
+    "quantity": "350 g"
+   },
+   {
+    "ingredient_id": "judia-verde",
+    "quantity": "200 g"
+   },
+   {
+    "ingredient_id": "huevo",
+    "quantity": "2",
+    "optional": true,
+    "note": "cocidos"
+   },
+   {
+    "ingredient_id": "bacon",
+    "quantity": "125 g"
+   },
+   {
+    "ingredient_id": "cebolla",
+    "quantity": "2 cdas",
+    "note": "picada"
+   },
+   {
+    "ingredient_id": "aceite-oliva",
+    "quantity": "3 cdas"
+   },
+   {
+    "ingredient_id": "vinagre",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "mostaza",
+    "quantity": "1 cdta"
+   },
+   {
+    "ingredient_id": "perejil",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "1 pizca"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "1 pizca"
+   }
+  ]
+ },
+ {
+  "id": "crema-de-maiz-53532",
+  "title_es": "Crema de maíz",
+  "summary": "Crema suave de maíz dulce con patata, ajo y cilantro; aquí con la nata reducida a la mitad.",
+  "minutes": 30,
+  "difficulty": "sencilla",
+  "meal": "comida",
+  "tags": [
+   "para-dejar-hecho"
+  ],
+  "servings": 4,
+  "protein_g": null,
+  "image_url": "https://www.themealdb.com/images/media/meals/yf5eyw1783804464.jpg",
+  "image_credit": "TheMealDB",
+  "source_name": "TheMealDB",
+  "source_url": "https://www.themealdb.com/meal/53532",
+  "steps": [
+   "Pon en una olla el maíz desgranado, el agua, las pastillas de caldo, el ajo, la sal, la pimienta, el cilantro, la patata y la cebolleta. Lleva a ebullición.",
+   "Baja a fuego medio-bajo y cuece unos minutos hasta que el maíz esté tierno.",
+   "Tritura en la batidora y vuelve a la olla.",
+   "Añade la nata y calienta a fuego medio unos 15 minutos, removiendo de vez en cuando. Sirve con cilantro."
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "maiz-dulce",
+    "quantity": "4 mazorcas",
+    "note": "o 500 g en grano"
+   },
+   {
+    "ingredient_id": "agua",
+    "quantity": "1,4 l"
+   },
+   {
+    "ingredient_id": "caldo-pollo",
+    "quantity": "2 pastillas",
+    "note": "o de verduras"
+   },
+   {
+    "ingredient_id": "ajo",
+    "quantity": "2 dientes"
+   },
+   {
+    "ingredient_id": "sal",
+    "quantity": "½ cdta"
+   },
+   {
+    "ingredient_id": "pimienta-negra",
+    "quantity": "½ cdta"
+   },
+   {
+    "ingredient_id": "cilantro",
+    "quantity": "2 cdas"
+   },
+   {
+    "ingredient_id": "patata",
+    "quantity": "1 pequeña"
+   },
+   {
+    "ingredient_id": "cebolleta",
+    "quantity": "2"
+   },
+   {
+    "ingredient_id": "nata",
+    "quantity": "120 ml"
+   }
+  ]
+ }
+]

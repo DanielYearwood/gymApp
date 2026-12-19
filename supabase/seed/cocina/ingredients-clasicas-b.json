@@ -1,0 +1,9 @@
+[
+  {
+    "id": "salsa-teriyaki",
+    "name_es": "Salsa teriyaki",
+    "aliases": ["teriyaki", "salsa teriyaki casera"],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  }
+]

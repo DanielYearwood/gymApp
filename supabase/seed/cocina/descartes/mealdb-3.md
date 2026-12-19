@@ -1,0 +1,31 @@
+- 52803 Beef Wellington — envuelto en hojaldre, pesado y muy elaborado
+- 52876 Minced Beef Pie — pastel de carne con masa quebrada
+- 53068 Beef Mechado — las instrucciones de la fuente no corresponden a los ingredientes (describen brochetas)
+- 53335 Jiggs Dinner — casi igual que el corned beef con repollo (52998)
+- 52767 Bakewell tart — tarta de masa quebrada, mantequilla y azúcar
+- 52793 Sticky Toffee Pudding Ultimate — postre muy azucarado y con mucha mantequilla
+- 52859 Key Lime Pie — tarta con leche condensada y base de galleta con mantequilla
+- 52890 Jam Roly-Poly — pudin de masa con sebo y mermelada
+- 52900 Madeira Cake — bizcocho de mantequilla y azúcar
+- 52923 Canadian Butter Tarts — tartaletas de mantequilla y azúcar
+- 52966 Chocolate Caramel Crispy — barritas de chocolate y caramelo, muy azucaradas
+- 53007 Honey Yogurt Cheesecake — tarta con 750 g de mascarpone, mantequilla y mucha miel
+- 53082 Strawberries Romanoff — fresas con nata montada azucarada y licor, no es ligero
+- 53128 Kvæfjord Cake “Verdens Beste” (World’s Best Cake) — tarta de merengue, mantequilla y crema
+- 53149 Ensaimada — bollería con manteca y azúcar
+- 53271 Walnut, date & honey cake — bizcocho azucarado
+- 53298 Polish doughnuts (Pączki) — rosquillas fritas
+- 53324 Chocolate empanadas — empanadillas dulces de chocolate
+- 53346 Grape Nut Ice Cream — helado con nata y azúcar; cereal difícil de encontrar en España
+- 53385 Boterkoek (Dutch Butter Cake) — bizcocho de mantequilla
+- 53396 Baghlaw-e-Khanagi — baklava de hojaldre con almíbar
+- 53493 Bulgarian Honey Cookies — galletas azucaradas
+- 53571 Dominica’s coconut rough cake — galletas/bizcocho de coco muy azucarados
+- 53354 Jamaican Curry Goat — basado en cabra
+- 52880 McSinghs Scotch pie — pastel de carne con masa
+- 52912 Three-cheese souffles — muy cargado de mantequilla, nata y queso
+- 53097 Yorkshire Puddings — masa horneada en grasa caliente, guarnición sin interés nutricional
+- 52936 Saltfish and Ackee — el ackee no se encuentra en España; buñuelos fritos
+- 52913 Brie wrapped in prosciutto & brioche — brioche con mucha mantequilla y queso brie
+- 53563 Dominica mastiff bread — pan blanco con manteca; ya hay otros panes en el lote
+- 53567 Dominican Bakes — masa frita en aceite abundante

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "alga-nori-mealdb1",
+    "name_es": "Alga nori",
+    "aliases": ["nori", "hojas de nori", "alga para sushi"],
+    "is_staple": false,
+    "category": "conservas"
+  },
+  {
+    "id": "wasabi-mealdb1",
+    "name_es": "Wasabi",
+    "aliases": ["pasta de wasabi", "rábano picante japonés"],
+    "is_staple": false,
+    "category": "salsas-condimentos"
+  }
+]

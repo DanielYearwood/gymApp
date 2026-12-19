@@ -1,0 +1,39 @@
+- 52881 Steak and Kidney Pie — pastel de hojaldre contundente con riñones
+- 53317 Beef Empanadas — empanadas de masa, plato de masa pesado
+- 53533 Breaded Steak Recipe (Lomo de Res Apanado) — filete empanado y frito
+- 52820 Katsu Chicken curry — pollo rebozado y frito
+- 52776 Chocolate Gateau — tarta de chocolate con mucha mantequilla y azúcar
+- 52861 Peanut Butter Cheesecake — tarta de queso muy azucarada
+- 52892 Treacle Tart — tarta de masa con almíbar
+- 52902 Parkin Cake — bizcocho con melaza, azúcar y mantequilla
+- 52928 BeaverTails — masa frita con azúcar
+- 52976 Cashew Ghoriba Biscuits — galletas azucaradas
+- 53022 Polskie Nalesniki (Polish Pancakes) — crepes básicos de postre sin relleno definido, poco interés
+- 53101 Chocolate Coconut Squares — dulce de chocolate con mucho azúcar
+- 53130 Suksessterte (Norwegian almond “success cake”) — tarta con crema de mantequilla y azúcar
+- 53279 Baklava with spiced nuts, ricotta & chocolate — pastelería de masa filo con almíbar
+- 53304 Mini bundt cakes — bizcochos azucarados
+- 53337 Saskatoon Pie — tarta de masa; bayas saskatoon imposibles de encontrar
+- 53348 Jamaican Spice Bun Recipe — bollo dulce con mucho azúcar
+- 53387 Dutch Spiced Breakfast Cake (Ontbijtkoek) — bizcocho dulce con mucho azúcar/sirope
+- 53454 Breadfruit in Butter Sauce Recipe — fruta del pan imposible en Mercadona y duplicado de 53458
+- 53515 Manjar (Dulce de Leche) — dulce de leche, solo azúcar
+- 53544 CAFE LA LLAVE ESPRESSO ICE CREAM — helado azucarado con nata
+- 53574 Quark and Rhubarb Pie — tarta de masa con azúcar
+- 52804 Poutine — patatas fritas con salsa y queso
+- 53403 Muraba-E-Kadu (Pumpkin Jam) — mermelada, casi todo azúcar
+- 52987 Lasagna Sandwiches — sándwich frito poco saludable
+- 52926 Tourtiere — pastel de carne con masa quebrada
+- 53318 Torta de fiambre — pastel de masa relleno de fiambre
+- 53554 Open-faced Sandwich With Potato — lleva cebolla rebozada y frita en abundante aceite
+- 53043 Fish fofos — croquetas de pescado rebozadas y fritas
+- 53423 Meang Nem — ingredientes difíciles (galanga, cebolleta encurtida, naranja amarga)
+- 53509 Fried Crab — cangrejo frito
+- 53353 Jamaican Boiled Dumplings — solo bolas de harina y agua, sin interés como receta
+- 53458 Breadfruit in Butter Sauce — fruta del pan imposible en Mercadona
+- 53500 Num Ansom – Sticky Rice Cake — arroz glutinoso, hojas de plátano y pasta de mungo difíciles; dulce
+- 53552 Hveder - Danish Wheat Buns — bollos dulces de panadería
+- 53566 plantain rolls — plátano macho frito en abundante aceite
+- 53429 Paracuca (Roasted Peanuts) — cacahuetes garrapiñados, mucho azúcar
+- 52794 Vegan Chocolate Cake — bizcocho de chocolate azucarado
+- 53398 Kadu Borani — calabaza y cebolla fritas en abundante aceite y mucho azúcar
