@@ -60,6 +60,7 @@ export function scoreRecipe(
   return { coverage: (needed.length - missing.length) / needed.length, missing };
 }
 
+/** Recetas posibles: cobertura ≥ min, o tenéis algo y faltan como mucho 2 cosas. */
 export function rankRecipes<T extends { id: string; ingredients: RecipeIngredientRef[] }>(
   recipes: T[],
   have: Set<string>,
@@ -68,6 +69,6 @@ export function rankRecipes<T extends { id: string; ingredients: RecipeIngredien
 ): Array<T & { coverage: number; missing: string[] }> {
   return recipes
     .map((r) => ({ ...r, ...scoreRecipe(r.ingredients, have, staples) }))
-    .filter((r) => r.coverage >= min)
+    .filter((r) => r.coverage >= min || (r.coverage > 0 && r.missing.length <= 2))
     .sort((a, b) => b.coverage - a.coverage || a.missing.length - b.missing.length);
 }

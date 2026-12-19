@@ -16,7 +16,7 @@ const MEALS = [
 ];
 
 const COLLECTIONS: { title: string; test: (r: Recipe) => boolean }[] = [
-  { title: "Altas en proteína", test: (r) => r.tags.includes("alto-proteina") && r.meal === "comida" },
+  { title: "Altas en proteína", test: (r) => r.tags.includes("alto-proteina") && r.tags.includes("sano") && r.meal === "comida" },
   { title: "Para dejar hechas", test: (r) => r.tags.includes("para-dejar-hecho") },
   { title: "Rápidas, menos de 20 min", test: (r) => r.minutes < 20 && r.meal !== "postre" },
   { title: "Desayunos", test: (r) => r.meal === "desayuno" },
@@ -24,6 +24,14 @@ const COLLECTIONS: { title: string; test: (r: Recipe) => boolean }[] = [
 ];
 
 const PAGE = 24;
+
+/** Orden que cambia cada día (igual para los dos): así las colecciones dan ideas nuevas. */
+function dailyRank(id: string, day: string) {
+  let h = 2166136261;
+  for (const c of day + id) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+  h ^= h >>> 15;
+  return Math.imul(h, 2246822507) >>> 0;
+}
 
 export default function CocinaPage() {
   const recipes = useRecipes();
@@ -62,6 +70,12 @@ export default function CocinaPage() {
       return normalize(r.title_es).includes(nq) || r.ingredients.some((i) => ingIds.has(i.ingredient_id));
     });
   }, [recipes.data, ingredients.data, favorites.data, debounced, meal, difficulty, onlyHealthy, onlyFavs]);
+
+  const collections = useMemo(() => {
+    const day = new Date().toLocaleDateString("sv-SE");
+    const shuffled = [...(recipes.data ?? [])].sort((a, b) => dailyRank(a.id, day) - dailyRank(b.id, day));
+    return COLLECTIONS.map((c) => ({ title: c.title, items: shuffled.filter(c.test).slice(0, 12) }));
+  }, [recipes.data]);
 
   return (
     <div className="flex flex-col gap-6">
@@ -108,8 +122,8 @@ export default function CocinaPage() {
       {recipes.error && <p className="text-[15px] text-danger">No se han podido cargar las recetas.</p>}
 
       {recipes.data && !filtering &&
-        COLLECTIONS.map((c) => {
-          const items = recipes.data.filter(c.test).slice(0, 12);
+        collections.map((c) => {
+          const { items } = c;
           if (!items.length) return null;
           return (
             <section key={c.title} className="flex flex-col gap-3">

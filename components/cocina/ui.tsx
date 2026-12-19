@@ -112,8 +112,9 @@ export function RecipeCard({
       <Link href={`/cocina/${recipe.id}`} className="group flex flex-col">
         <RecipeImage src={photo ?? recipe.image_url} alt="" className="aspect-[4/3] w-full rounded-sm" />
         <p className="mt-2 text-[11px] font-semibold uppercase tracking-[0.08em] text-ink-faint">
-          {MEAL_LABEL[recipe.meal]}
-          {tag ? ` · ${TAG_LABEL[tag]}` : ""}
+          {[recipe.meal === "comida" && tag ? null : MEAL_LABEL[recipe.meal], tag && TAG_LABEL[tag]]
+            .filter(Boolean)
+            .join(" · ")}
         </p>
         <h3 className="mt-0.5 font-display text-[18px] leading-[1.2] text-ink group-hover:underline">
           {recipe.title_es}

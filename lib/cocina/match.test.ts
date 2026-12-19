@@ -44,11 +44,20 @@ test("un opcional que falta no cuenta", () => {
   });
 });
 
-test("rankRecipes filtra < 0.6 y ordena", () => {
+test("rankRecipes incluye las que les falta poco (1 o 2) si ya tenéis algo", () => {
+  const recipes = [
+    { id: "falta2", ingredients: [r("patata"), r("huevo"), r("limon")] }, // 1/3, faltan 2
+    { id: "nada", ingredients: [r("huevo"), r("limon")] }, // 0/2
+    { id: "falta3", ingredients: [r("patata"), r("huevo"), r("limon"), r("x")] }, // 1/4, faltan 3
+  ];
+  assert.deepEqual(rankRecipes(recipes, new Set(["patata"]), staples).map((x) => x.id), ["falta2"]);
+});
+
+test("rankRecipes descarta las lejanas y ordena", () => {
   const recipes = [
     { id: "a", ingredients: [r("patata"), r("huevo"), r("limon"), r("sal")] }, // 2/3
     { id: "b", ingredients: [r("patata"), r("huevo")] }, // 1
-    { id: "c", ingredients: [r("limon"), r("huevo")] }, // 0.5
+    { id: "c", ingredients: [r("limon"), r("x"), r("y"), r("huevo")] }, // 0.25, faltan 3
   ];
   const out = rankRecipes(recipes, new Set(["patata", "huevo"]), staples);
   assert.deepEqual(out.map((x) => x.id), ["b", "a"]);
